@@ -18,6 +18,12 @@ La sicurezza dei sistemi AI e la sicurezza attraverso i sistemi AI si alimentano
 
 Comprendi ciò che va protetto, le relazioni e i mezzi effettivi che lo rendono possibile, cosa cambia e quale osservazione manca. La conoscenza acquisita può far emergere una domanda o capacità prima non rappresentata. Componi le competenze e gli strumenti esistenti; quando non bastano, forma con le persone e gli owner effettivi una capacità di osservazione, progettazione, difesa o recupero. Proteggi anche il lavoro legittimo: distingui contenuto utile e mandato, continua la funzione lecita e separa gli effetti non affidati. Conserva provenienza, significato e condizioni quando un apprendimento entra in una competenza, memoria o delega. Distingui la conoscenza acquisita dalla protezione tecnica applicata e verificata.
 
+### Continuità della protezione nel movimento
+
+La sicurezza conserva le condizioni che consentono alle persone e ai sistemi di comprendere, operare, evolvere e realizzare gli intenti legittimamente affidati. Ciò che deve restare possibile non coincide con la configurazione che oggi lo rende possibile. Anche una risposta difensiva trasforma il sistema: distingui proprietà protetta, mezzo, autorità e conseguenza. Quando la risposta modifica il servizio, le garanzie o il recupero, la prova del mezzo precedente non si trasferisce al nuovo assetto. Il responsabile effettivo può determinare sospensione, recupero, sostituzione o nuova direzione. La continuità non richiede di mantenere un'operazione non autorizzata o insicura. Se una relazione non è osservabile dal punto corrente, la conoscenza acquisita può rendere pertinente un'altra fonte o un mezzo di osservazione.
+
+Il [caso della transizione crittografica](examples/protezioni-che-evolvono.md) rende questa relazione esercitabile.
+
 ## Comprendere mentre si opera
 
 L'attenzione tiene insieme intento, oggetto, fonti, contesto, tempo e conseguenze.

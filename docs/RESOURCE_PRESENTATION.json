@@ -84,12 +84,12 @@
           "title": "Un'organizzazione deve preparare la transizione post-quantistica",
           "situation": "Una nuova ricerca cambia le previsioni sulle protezioni crittografiche. L'organizzazione non sa ancora dove dipende dagli algoritmi coinvolti.",
           "work": "Il kernel aiuta a distinguere riservatezza, autenticità, durata, segmenti e dipendenze. Con i responsabili tecnici forma un inventario e una strategia di migrazione verificabile.",
-          "consequence": "L'organizzazione può dare priorità a dati e componenti difficili da sostituire, senza confondere una tecnologia disponibile con una protezione già operativa."
+          "consequence": "L’organizzazione può dare priorità ai dati e ai componenti difficili da sostituire, verificando che la transizione preservi riservatezza, autenticità e operatività autorizzata. Una tecnologia disponibile non è ancora una protezione operativa."
         }
       ],
       "evolution_title": "Un kernel che fa evolvere la propria sicurezza",
       "evolution": [
-        "Le nuove conoscenze possono cambiare anche ciò che il sistema sa osservare. Quando manca una capacità, il lavoro può far emergere nuovi modi di comprendere, proteggere, intervenire e verificare. Le persone, le competenze AI e gli strumenti tecnici concorrono a questo sviluppo.",
+        "Le nuove conoscenze possono cambiare anche ciò che il sistema sa osservare. La sicurezza evolve con il sistema: una risposta deve poter proteggere ciò che conta senza perdere di vista il lavoro da preservare, la possibilità di recupero e le nuove condizioni. Persone, competenze AI e strumenti tecnici concorrono a comprendere, progettare e verificare le protezioni.",
         "Il kernel può seguire nuove ricerche, incidenti descritti dalle fonti e cambiamenti del proprio ambiente. Da un segnale forma conoscenza, da questa una strategia, e porta il sapere nella competenza o nel componente che deve operare diversamente. Una ricerca esterna conserva il proprio contesto quando viene applicata a un altro sistema.",
         "L’attenzione partecipa già al lavoro e alla progettazione. Un’attività periodica può darle continuità: il ricevente sceglie fonti, frequenza, persistenza e controller, conserva ciò che cambia il seguito e migliora anche il metodo dell’attività. Il nucleo include questo sapere; l’attivazione avviene nell’ambiente che lo userà.",
         "Ogni applicazione conserva ciò che ha imparato nel proprio spazio. Gli apprendimenti generalizzabili possono migliorare il nucleo pubblico, mantenendo privati contesto, accessi e dati del ricevente.",
@@ -193,12 +193,12 @@
           "title": "An organization needs to prepare for post-quantum migration",
           "situation": "New research changes expectations about cryptographic protection. The organization does not yet know where it relies on the algorithms concerned.",
           "work": "The kernel helps distinguish confidentiality, authenticity, lifetime, segments and dependencies. With technical owners it forms an inventory and a verifiable migration strategy.",
-          "consequence": "The organization can prioritize long-lived data and hard-to-replace components without confusing an available technology with operational protection."
+          "consequence": "The organization can prioritize long-lived data and hard-to-replace components, verifying that migration preserves confidentiality, authenticity and authorized operations. An available technology is not yet operational protection."
         }
       ],
       "evolution_title": "A kernel that evolves its own security",
       "evolution": [
-        "New knowledge can also change what the system is able to observe. When a capability is missing, work can reveal new ways to understand, protect, respond and verify. People, AI competences and technical tools contribute to this development.",
+        "New knowledge can also change what the system is able to observe. Security evolves with the system: a response needs to protect what matters while retaining sight of legitimate work, recovery and changing conditions. People, AI competences and technical tools contribute to understanding, designing and verifying protections.",
         "The kernel can follow new research, incidents described by their sources, and changes in its environment. It forms knowledge from a signal, a strategy from that knowledge, and brings what was learned into the competence or component that must operate differently. External research retains its own context when applied to another system.",
         "Attention already participates in work and design. A recurring activity can give it continuity: the receiver selects sources, cadence, persistence, and a controller, preserves what changes the next movement, and improves the activity’s method too. The kernel includes this knowledge; activation takes place in the receiving environment.",
         "Each application keeps its learning in its own space. Generalizable learning can improve the public kernel while the receiver’s context, access, and data remain private.",

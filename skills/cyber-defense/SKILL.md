@@ -133,3 +133,9 @@ Una protezione può perdere adeguatezza anche a codice e configurazione invariat
 Un input strutturato può rispettare il limite di byte e consumare troppe risorse durante parsing o validazione. Quando l'oggetto è un endpoint, l'owner del parser distingue volume, cardinalità, costo computazionale, autenticazione e controlli effettivamente attivati. Una patch disponibile non attesta configurazione, copertura o efficacia. Un client HTTP può inoltre seguire redirect e trasferire dati a un destinatario diverso senza una nuova scelta dell'agente: osserva policy, destinazione e dati propagati a ogni passaggio, compresi gli override di libreria. La richiesta iniziale autorizzata non dimostra l'autorità degli effetti derivati.
 
 Approfondisci i [casi crittografico](../../examples/protezioni-che-evolvono.md) e [HTTP](../../examples/input-e-destinatari-http.md) quando cambiano la risposta del caso.
+
+## Continuità della protezione durante la risposta
+
+La sicurezza conserva le condizioni che consentono alle persone e ai sistemi di comprendere, operare, evolvere e realizzare gli intenti legittimamente affidati. Ciò che deve restare possibile non coincide con la configurazione che oggi lo rende possibile. Anche una risposta difensiva trasforma il sistema: distingui proprietà protetta, mezzo, autorità e conseguenza. Quando la risposta modifica il servizio, le garanzie o il recupero, la prova del mezzo precedente non si trasferisce al nuovo assetto. Il responsabile effettivo può determinare sospensione, recupero, sostituzione o nuova direzione. La continuità non richiede di mantenere un'operazione non autorizzata o insicura. Se una relazione non è osservabile dal punto corrente, la conoscenza acquisita può rendere pertinente un'altra fonte o un mezzo di osservazione.
+
+[Esercizio illustrativo](../../examples/protezioni-che-evolvono.md).

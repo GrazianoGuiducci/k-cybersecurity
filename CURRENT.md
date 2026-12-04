@@ -2,6 +2,8 @@
 
 Aggiornato: 4 dicembre 2026. **0.2.6 candidata**, non rilasciata su main, sito o runtime.
 
+**R3 — continuità della protezione.** R2 preservata; il nucleo, difesa, metodo, guide e caso crittografico approfondiscono come una risposta può cambiare ciò che protegge, la disponibilità e le possibilità di recupero. Le proprietà da preservare restano distinte dal mezzo e dalle prove precedenti. La presentazione IT/EN esprime il significato senza aggiungere un nuovo caso o una promessa. Esercizio analitico sintetico, nessuna prova tecnica o nuova release.
+
 **R2 — composizione generativa.** La candidata esplicita la reciprocità fra sicurezza dei sistemi AI e sicurezza attraverso AI. Nucleo, consapevolezza, formazione, guida comune e guide IT/EN incorporano il sapere che cambia ciò che diventa necessario conoscere e preserva il lavoro legittimo. README e presentazione derivano da questo significato; nessun nuovo effetto tecnico o prova. Conservate le acquisizioni R1.
 
 Tre relazioni ricevono sapere: assunzioni crittografiche che cambiano nel tempo e agilità, complessità computazionale degli input, destinatari/dati delle richieste HTTP derivate. Il nucleo, la difesa, la consapevolezza e il metodo incorporano il sapere. I casi [crittografico](examples/protezioni-che-evolvono.md) e [HTTP](examples/input-e-destinatari-http.md) sono illustrativi e qualificano le fonti. Manifesto, licenza e casi precedenti preservati. La presentazione IT/EN aggiunge il caso della transizione e l'invito a contribuire. Nessuna difesa installata, prova LLM o diagnosi di un host.

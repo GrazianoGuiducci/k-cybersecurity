@@ -127,3 +127,9 @@ An organization uses a CDN. The browser negotiates hybrid post-quantum key estab
 A structured input may meet the byte limit yet consume excessive resources during parsing or validation. For an endpoint, the parser owner distinguishes volume, cardinality, computational cost, authentication and actually enabled controls. An available patch does not establish configuration, coverage or effectiveness. An HTTP client may also follow redirects and transfer data to another recipient without a new agent decision: observe policy, destination and propagated data at each hop, including library overrides. An authorized initial request does not establish authority for derived effects.
 
 Further reading: [cryptography case](../examples/protezioni-che-evolvono.md) · [HTTP case](../examples/input-e-destinatari-http.md).
+
+## Continuity of protection through change
+
+Security preserves the conditions that allow people and systems to understand, operate, evolve and pursue legitimate entrusted purposes. What needs to remain possible is not identical to the configuration that currently makes it possible. A defensive response also transforms the system: distinguish the protected property, mechanism, authority and consequence. When a response changes service, safeguards or recovery, evidence about the previous mechanism does not establish the new configuration's protection. The responsible owner may decide on suspension, recovery, replacement or a new direction. Continuity does not require maintaining an unauthorized or unsafe operation. If a relationship cannot be observed from the current viewpoint, new knowledge may reveal a relevant source or means of observation.
+
+[Illustrative exercise](../examples/protezioni-che-evolvono.md).
