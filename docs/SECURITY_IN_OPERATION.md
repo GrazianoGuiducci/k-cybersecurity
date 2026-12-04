@@ -177,3 +177,9 @@ Casi bilingui: [protezioni che evolvono](../examples/protezioni-che-evolvono.md)
 La sicurezza conserva le condizioni che consentono alle persone e ai sistemi di comprendere, operare, evolvere e realizzare gli intenti legittimamente affidati. Ciò che deve restare possibile non coincide con la configurazione che oggi lo rende possibile. Anche una risposta difensiva trasforma il sistema: distingui proprietà protetta, mezzo, autorità e conseguenza. Quando la risposta modifica il servizio, le garanzie o il recupero, la prova del mezzo precedente non si trasferisce al nuovo assetto. Il responsabile effettivo può determinare sospensione, recupero, sostituzione o nuova direzione. La continuità non richiede di mantenere un'operazione non autorizzata o insicura. Se una relazione non è osservabile dal punto corrente, la conoscenza acquisita può rendere pertinente un'altra fonte o un mezzo di osservazione.
 
 [Esercizio illustrativo](../examples/protezioni-che-evolvono.md).
+
+## Sviluppare protezioni e custodire le relazioni informative
+
+La conoscenza del sistema può far emergere possibilità di protezione prima che un incidente o una lacuna siano riconosciuti. Forma con i responsabili le capacità di osservazione, progettazione, difesa e recupero che il lavoro rende possibili. Nei sistemi che delegano elaborazioni, proteggi anche le relazioni fra informazioni: contributi singolarmente ammessi possono diventare sensibili se correlati fra loro o con metadati. Distingui la formazione della delega dal controllo tecnico di accessi, destinazioni e uscita dei dati. La minimizzazione non dimostra anonimato; il modello non è da solo il confine di sicurezza.
+
+[Caso illustrativo](../examples/delegazione-e-conoscenza.md).

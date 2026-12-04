@@ -1,5 +1,7 @@
 # 0.2.6 — 4 December 2026, candidate
 
+R4: generative recognition of protective possibilities, information relationships across delegated tasks, cumulative exposure, manual continuity and an additional bilingual illustrative case. R3: continuity of protection through defensive transformations; distinguish protected property, means, authority and consequence. No runtime, privacy or technical protection evidence.
+
 R2: reciprocal AI security and AI for security; progressive observation and capability formation; preserve legitimate work and distinguish technical evidence. Refine public description and bilingual guides. No new runtime or test evidence.
 
 Develop cryptographic assumptions over time and crypto agility, computational input complexity and recipients of automatic HTTP requests. Bilingual cases and guidance; preserve manifesto, license and existing examples. No host inspection, runtime change or new independent LLM evidence. Source candidate, not an installed or published release.

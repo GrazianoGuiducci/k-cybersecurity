@@ -115,3 +115,5 @@ controlli durante modifiche e deleghe.
 ## 0.2.6 — edizione candidata
 
 [Protezioni che evolvono](examples/protezioni-che-evolvono.md) e [input e destinatari HTTP](examples/input-e-destinatari-http.md): nuove relazioni operative. K-Cybersecurity è in sviluppo; sono benvenuti contributi, sperimentazioni e sostegno da chi opera nella sicurezza, crittografia, infrastrutture e ricerca AI. L'uso commerciale resta soggetto alla licenza separata.
+
+[Delegazione e conoscenza](examples/delegazione-e-conoscenza.md) approfondisce come sviluppare nuove protezioni e custodire anche le relazioni fra informazioni nei sistemi che cooperano con altri modelli.

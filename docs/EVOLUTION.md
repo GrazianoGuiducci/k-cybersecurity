@@ -96,3 +96,9 @@ consequences and decisions through the means actually available.
 La conoscenza sulle assunzioni di sicurezza può cambiare prima che si osservi un attacco. La strategia può anticipare l'effetto quando durata della protezione e tempo di sostituzione lo rendono utile. La [transizione crittografica](../examples/protezioni-che-evolvono.md) è un esempio concreto.
 
 Knowledge about security assumptions can change before an attack is observed. A strategy may anticipate an effect when protection lifetime and replacement time make this useful. The [cryptographic transition](../examples/protezioni-che-evolvono.md) is a practical example.
+
+## Possibilità prima dell'incidente / Possibilities before an incident
+
+Il sapere messo a sistema può far emergere nuove protezioni e modi di lavorare anche senza un incidente. La continuità del kernel può essere esercitata nel lavoro manuale: un'attività programmata è un'incarnazione possibile, non una condizione del metodo. Nel passaggio fra riceventi, conserva ragioni, fonti, capacità e portata delle prove nella guida locale; il nuovo ricevente forma la propria comprensione senza ereditare mandati o credenziali.
+
+Organized knowledge may reveal new protective capabilities and ways of working without an incident. The kernel can continue learning through manual work: scheduling is an optional incarnation, not a condition of the method. When work moves between receivers, preserve reasons, sources, capabilities and evidence scope in the local guide; the new receiver develops its own understanding without inheriting authority or credentials.

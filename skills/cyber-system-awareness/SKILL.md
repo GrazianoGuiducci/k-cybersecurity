@@ -97,3 +97,7 @@ distinguono completamento, proposta ed effetto realmente osservato.
 ## Relazioni di protezione che cambiano nel tempo
 
 Quando la sicurezza dipende da assunzioni tecniche, rendi riconoscibili proprietà protetta, assunzione, implementazione, capacità avversarie, durata e sostituibilità. Un cambiamento conoscitivo può cambiare la sicurezza senza alterare la configurazione. Osserva anche risorse effettivamente consumate dagli input e destinatari realmente raggiunti attraverso effetti automatici. [Metodo comune](../../docs/SECURITY_IN_OPERATION.md) e [caso crittografico](../../examples/protezioni-che-evolvono.md).
+
+## Riconoscimento positivo e relazioni informative
+
+Non attendere una lacuna nominata per riconoscere una possibilità protettiva: il patrimonio conosciuto e le relazioni fra capacità possono rendere osservabile ciò che il sistema non aveva rappresentato. Nei flussi di delega osserva anche il valore informativo della composizione, i metadati e i destinatari che possono correlare contributi. Un frammento minimizzato non prova l'adeguatezza dell'insieme. [Caso](../../examples/delegazione-e-conoscenza.md).

@@ -85,3 +85,8 @@ The 2 December statement reports discoveries without disclosing technical detail
 - [MCP TypeScript SDK, redirects, 2 October 2026](https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-6prh-2h8m-c8cw)
 
 Gli advisory riguardano configurazioni e versioni specifiche; non provano esposizioni nel ricevente.
+
+## Confini informativi e delegazione — 4 dicembre 2026
+
+- [OWASP LLM02:2026](https://genai.owasp.org/llm2026/llm022026-sensitive-information-disclosure/), [ASI02](https://genai.owasp.org/agentic-applications-2026/asi02-tool-misuse-and-exploitation/), [ASI03](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/): confini applicativi, identità, privilegi e conseguenze delle chiamate.
+- [NIST Privacy Engineering](https://www.nist.gov/privacy-engineering), [NISTIR 8062](https://csrc.nist.gov/pubs/ir/8062/final), [NCCoE SP 1800-29 Vol B](https://www.nccoe.nist.gov/publication/1800-29/VolB/index.html): proprietà di privacy, minimizzazione, disassociabilità e rischi della raccolta. Fonti per progettare e verificare, non certificazione del kernel.

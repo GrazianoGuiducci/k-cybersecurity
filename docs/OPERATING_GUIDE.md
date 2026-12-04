@@ -133,3 +133,9 @@ Further reading: [cryptography case](../examples/protezioni-che-evolvono.md) · 
 Security preserves the conditions that allow people and systems to understand, operate, evolve and pursue legitimate entrusted purposes. What needs to remain possible is not identical to the configuration that currently makes it possible. A defensive response also transforms the system: distinguish the protected property, mechanism, authority and consequence. When a response changes service, safeguards or recovery, evidence about the previous mechanism does not establish the new configuration's protection. The responsible owner may decide on suspension, recovery, replacement or a new direction. Continuity does not require maintaining an unauthorized or unsafe operation. If a relationship cannot be observed from the current viewpoint, new knowledge may reveal a relevant source or means of observation.
 
 [Illustrative exercise](../examples/protezioni-che-evolvono.md).
+
+## Developing protection and safeguarding information relationships
+
+Knowledge of a system can reveal protective possibilities before an incident or gap is recognized. Work with responsible owners to develop observation, design, defense and recovery capabilities. In systems that delegate tasks, protect relationships between information as well: individually permitted contributions may become sensitive when correlated with one another or metadata. Distinguish forming a delegation from technical enforcement of access, destinations and data egress. Minimization does not establish anonymity; the model alone is not the security boundary.
+
+[Illustrative case](../examples/delegazione-e-conoscenza.md).

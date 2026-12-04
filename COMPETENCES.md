@@ -23,3 +23,5 @@ Il ritorno segue ciò che deve agire diversamente. Un errore, un risultato
 riuscito, un'intuizione o una possibilità possono tutti insegnare.
 
 Quando la validità delle protezioni cambia nel tempo o il mezzo produce effetti automatici, [consapevolezza](skills/cyber-system-awareness/SKILL.md), [difesa](skills/cyber-defense/SKILL.md) e [metodo comune](docs/SECURITY_IN_OPERATION.md) compongono l'indagine attraverso gli owner pertinenti.
+
+Il [caso di delegazione e conoscenza](examples/delegazione-e-conoscenza.md) compone consapevolezza, difesa e formazione per riconoscere nuove possibilità di protezione e proteggere relazioni informative. Non è una nuova competenza autonoma.

@@ -84,3 +84,7 @@ gli usi nel proprio spazio e rende raggiungibile il sapere ancora causale.
 Quando una lezione cambia la formazione stessa, evolve questo metodo oltre
 alla competenza nata dal suo uso. Il nucleo può riorganizzarsi mantenendo
 la capacità di comprendere, agire e continuare che ha acquisito.
+
+## Far emergere capacità prima dell'incidente
+
+L'organizzazione del sapere rende percepibili relazioni e possibilità, non soltanto fonti per una domanda già formulata. La conoscenza acquisita può far nascere un mezzo di osservazione, una protezione o un diverso modo di lavorare. Formane il saper fare, distingui il contributo semantico dalla protezione esercitata e conserva prove circoscritte alla risultante. [Esempio](../../examples/delegazione-e-conoscenza.md).

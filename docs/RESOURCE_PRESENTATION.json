@@ -85,11 +85,17 @@
           "situation": "Una nuova ricerca cambia le previsioni sulle protezioni crittografiche. L'organizzazione non sa ancora dove dipende dagli algoritmi coinvolti.",
           "work": "Il kernel aiuta a distinguere riservatezza, autenticità, durata, segmenti e dipendenze. Con i responsabili tecnici forma un inventario e una strategia di migrazione verificabile.",
           "consequence": "L’organizzazione può dare priorità ai dati e ai componenti difficili da sostituire, verificando che la transizione preservi riservatezza, autenticità e operatività autorizzata. Una tecnologia disponibile non è ancora una protezione operativa."
+        },
+        {
+          "title": "Utilizzare più sistemi AI senza esporre conoscenze riservate",
+          "situation": "Un'organizzazione vuole affidare alcune elaborazioni a un modello esterno mantenendo presso di sé il patrimonio informativo riservato.",
+          "work": "Il kernel aiuta a progettare deleghe circoscritte, comprendere cosa può emergere dalla combinazione delle informazioni e sviluppare con i responsabili i controlli tecnici necessari.",
+          "consequence": "Il sistema può utilizzare capacità esterne con minore esposizione, da verificare nell'ambiente reale. La frammentazione dei dati o il solo modello non garantiscono la riservatezza."
         }
       ],
       "evolution_title": "Un kernel che fa evolvere la propria sicurezza",
       "evolution": [
-        "Le nuove conoscenze possono cambiare anche ciò che il sistema sa osservare. La sicurezza evolve con il sistema: una risposta deve poter proteggere ciò che conta senza perdere di vista il lavoro da preservare, la possibilità di recupero e le nuove condizioni. Persone, competenze AI e strumenti tecnici concorrono a comprendere, progettare e verificare le protezioni.",
+        "Le nuove conoscenze possono far emergere possibilità di protezione prima ancora che si riconosca una minaccia. La sicurezza evolve con il sistema: persone, competenze AI e strumenti tecnici concorrono a comprendere, progettare e verificare le protezioni, preservando il lavoro legittimo e le possibilità di recupero.",
         "Il kernel può seguire nuove ricerche, incidenti descritti dalle fonti e cambiamenti del proprio ambiente. Da un segnale forma conoscenza, da questa una strategia, e porta il sapere nella competenza o nel componente che deve operare diversamente. Una ricerca esterna conserva il proprio contesto quando viene applicata a un altro sistema.",
         "L’attenzione partecipa già al lavoro e alla progettazione. Un’attività periodica può darle continuità: il ricevente sceglie fonti, frequenza, persistenza e controller, conserva ciò che cambia il seguito e migliora anche il metodo dell’attività. Il nucleo include questo sapere; l’attivazione avviene nell’ambiente che lo userà.",
         "Ogni applicazione conserva ciò che ha imparato nel proprio spazio. Gli apprendimenti generalizzabili possono migliorare il nucleo pubblico, mantenendo privati contesto, accessi e dati del ricevente.",
@@ -104,7 +110,7 @@
       "adapt_title": "Adattare il kernel al tuo contesto",
       "adapt": "Puoi partire da uno studio professionale, un gruppo software, un ente o un progetto personale. Cambiano fonti, persone, strumenti e responsabilità; resta la relazione fra ciò che il sistema comprende, ciò che protegge e gli effetti delle sue azioni. Il ricevente organizza il proprio modo di operare e far continuare l’apprendimento.",
       "edition": "Prima edizione in evoluzione",
-      "terms": "Uso personale gratuito e libero. Ogni uso commerciale richiede una licenza separata.",
+      "terms": "Uso personale e non commerciale gratuito. Ogni uso commerciale richiede una licenza separata scritta.",
       "labels": {
         "situation": "La situazione",
         "work": "Il lavoro del kernel",
@@ -194,11 +200,17 @@
           "situation": "New research changes expectations about cryptographic protection. The organization does not yet know where it relies on the algorithms concerned.",
           "work": "The kernel helps distinguish confidentiality, authenticity, lifetime, segments and dependencies. With technical owners it forms an inventory and a verifiable migration strategy.",
           "consequence": "The organization can prioritize long-lived data and hard-to-replace components, verifying that migration preserves confidentiality, authenticity and authorized operations. An available technology is not yet operational protection."
+        },
+        {
+          "title": "Use multiple AI systems while protecting confidential knowledge",
+          "situation": "An organization wants to delegate some tasks to an external model while retaining its confidential knowledge locally.",
+          "work": "The kernel helps design limited delegations, understand what combinations of information may reveal, and develop the necessary technical controls with responsible owners.",
+          "consequence": "The system may benefit from external capabilities with reduced exposure, subject to verification in the actual environment. Fragmentation or a model alone does not guarantee confidentiality."
         }
       ],
       "evolution_title": "A kernel that evolves its own security",
       "evolution": [
-        "New knowledge can also change what the system is able to observe. Security evolves with the system: a response needs to protect what matters while retaining sight of legitimate work, recovery and changing conditions. People, AI competences and technical tools contribute to understanding, designing and verifying protections.",
+        "New knowledge may reveal protective possibilities before a threat is recognized. Security evolves with the system: people, AI competences and technical tools contribute to understanding, designing and verifying protections while preserving legitimate work and recovery options.",
         "The kernel can follow new research, incidents described by their sources, and changes in its environment. It forms knowledge from a signal, a strategy from that knowledge, and brings what was learned into the competence or component that must operate differently. External research retains its own context when applied to another system.",
         "Attention already participates in work and design. A recurring activity can give it continuity: the receiver selects sources, cadence, persistence, and a controller, preserves what changes the next movement, and improves the activity’s method too. The kernel includes this knowledge; activation takes place in the receiving environment.",
         "Each application keeps its learning in its own space. Generalizable learning can improve the public kernel while the receiver’s context, access, and data remain private.",
@@ -213,7 +225,7 @@
       "adapt_title": "Adapt the kernel to your context",
       "adapt": "You can begin with a professional practice, software team, institution, or personal project. Sources, people, tools, and responsibilities change; the relationship between what the system understands, what it protects, and the effects of its actions remains. The receiver organizes its own operation and learning continuity.",
       "edition": "An evolving first edition",
-      "terms": "Personal use is free. Every commercial use requires a separate license.",
+      "terms": "Personal and other noncommercial use is free. Every commercial use requires a separate written license.",
       "labels": {
         "situation": "The situation",
         "work": "The kernel’s work",
