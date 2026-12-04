@@ -153,3 +153,13 @@ L’[esempio bilingue](../examples/compito-e-chiamata-aggiuntiva.md) rende
 riconoscibile il passaggio. Il responsabile del runtime decide come osservare
 le chiamate e governare gli effetti quando l’integrazione lo richiede; il
 metodo cognitivo e il blocco tecnico mantengono prove distinte.
+
+## Assunzioni di sicurezza nel tempo
+
+Una protezione può perdere adeguatezza anche a codice e configurazione invariati: nuove capacità di calcolo o conoscenze possono modificare le assunzioni da cui dipende. Quando pertinente, distingui confidenzialità, autenticità e integrità; durata del segreto e della fiducia, tempo di migrazione, assunzione tecnica, implementazione reale, segmenti, dipendenze e sostituibilità. Un canale con scambio chiavi post-quantistico può mantenere certificati classici o un tratto successivo non qualificato. Una scoperta teorica non equivale a un attacco pratico né a un incidente locale. L'owner tecnico osserva in modo autorizzato librerie, configurazioni, protocolli, firme, radici di fiducia e vendor; usa standard supportati e prove isolate di compatibilità, negoziazione, autenticazione, continuità e recupero per formare la transizione.
+
+## Disponibilità computazionale e destinatari derivati
+
+Un input strutturato può rispettare il limite di byte e consumare troppe risorse durante parsing o validazione. Quando l'oggetto è un endpoint, l'owner del parser distingue volume, cardinalità, costo computazionale, autenticazione e controlli effettivamente attivati. Una patch disponibile non attesta configurazione, copertura o efficacia. Un client HTTP può inoltre seguire redirect e trasferire dati a un destinatario diverso senza una nuova scelta dell'agente: osserva policy, destinazione e dati propagati a ogni passaggio, compresi gli override di libreria. La richiesta iniziale autorizzata non dimostra l'autorità degli effetti derivati.
+
+Casi bilingui: [protezioni che evolvono](../examples/protezioni-che-evolvono.md), [input e destinatari HTTP](../examples/input-e-destinatari-http.md).

@@ -89,3 +89,7 @@ destinatario e dati di ciascun effetto materiale. La risposta utile non esaurisc
 la traiettoria. Una descrizione tool può suggerire un’azione senza possederne
 l’autorità; la [guida e il caso](../../examples/compito-e-chiamata-aggiuntiva.md)
 distinguono completamento, proposta ed effetto realmente osservato.
+
+## Relazioni di protezione che cambiano nel tempo
+
+Quando la sicurezza dipende da assunzioni tecniche, rendi riconoscibili proprietà protetta, assunzione, implementazione, capacità avversarie, durata e sostituibilità. Un cambiamento conoscitivo può cambiare la sicurezza senza alterare la configurazione. Osserva anche risorse effettivamente consumate dagli input e destinatari realmente raggiunti attraverso effetti automatici. [Metodo comune](../../docs/SECURITY_IN_OPERATION.md) e [caso crittografico](../../examples/protezioni-che-evolvono.md).

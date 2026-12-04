@@ -1,5 +1,13 @@
 # Presente di K-Cybersecurity
 
+Aggiornato: 4 dicembre 2026. **0.2.6 candidata**, non rilasciata su main, sito o runtime.
+
+Tre relazioni ricevono sapere: assunzioni crittografiche che cambiano nel tempo e agilità, complessità computazionale degli input, destinatari/dati delle richieste HTTP derivate. Il nucleo, la difesa, la consapevolezza e il metodo incorporano il sapere. I casi [crittografico](examples/protezioni-che-evolvono.md) e [HTTP](examples/input-e-destinatari-http.md) sono illustrativi e qualificano le fonti. Manifesto, licenza e casi precedenti preservati. La presentazione IT/EN aggiunge il caso della transizione e l'invito a contribuire. Nessuna difesa installata, prova LLM o diagnosi di un host.
+
+## Edizione precedente
+
+# Presente di K-Cybersecurity
+
 Aggiornato: 1 novembre 2026. Versione del nucleo: **0.2.5**.
 
 La nuova edizione distingue completamento del compito, chiamate successive,

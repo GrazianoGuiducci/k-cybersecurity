@@ -1,7 +1,7 @@
 {
   "id": "k-cybersecurity",
   "name": "K-Cybersecurity",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "repository": "https://github.com/GrazianoGuiducci/k-cybersecurity",
   "manifesto": {
     "path": "MANIFESTO.md",
@@ -29,7 +29,8 @@
         "Un assistente legge documenti, ricorda decisioni, usa strumenti e coopera con persone o altri agenti. Ogni passaggio può cambiare ciò che sa e ciò che può fare. K-Cybersecurity mantiene l’attenzione su questa relazione: che cosa accade, che cosa vogliamo proteggere e quali conseguenze produce una risposta.",
         "La sicurezza tecnica e fisica comprende persone, dispositivi, accessi, servizi e dati. Quella cognitiva e semantica comprende come fonti, interpretazioni, memoria e istruzioni diventano conoscenza e azione. Una contaminazione può arrivare dall’esterno o nascere da una nostra trasformazione che perde il significato originale.",
         "Il kernel distingue la risorsa autorizzata da quella realmente raggiunta e riconosce a chi appartengono i risultati quando il servizio lavora per più persone o progetti. Anche una risposta autentica può essere consegnata alla conversazione sbagliata.",
-        "Il nome e la versione di uno strumento non identificano da soli il pacchetto realmente caricato. Se il componente produce modifiche fuori dal proprio spazio, rimuoverlo può lasciare effetti da comprendere e recuperare."
+        "Il nome e la versione di uno strumento non identificano da soli il pacchetto realmente caricato. Se il componente produce modifiche fuori dal proprio spazio, rimuoverlo può lasciare effetti da comprendere e recuperare.",
+        "La protezione riguarda anche la disponibilità dei servizi e gli effetti automatici dei client: un input ammesso può consumare risorse eccessive e una richiesta può raggiungere un altro destinatario attraverso un redirect."
       ],
       "manifesto_title": "Il manifesto: riconoscere, reagire e formare nuove possibilità",
       "manifesto_body": [
@@ -51,7 +52,7 @@
           "body": "Un contenuto che si dichiara interno può simulare autorità. Una sintesi nostra può cambiare un intento. Il kernel segue origine, trasformazioni e conseguenze; conoscenza nuova e dissenso possono correggere il metodo. Protezione e risposta si richiamano secondo ciò che il lavoro rende comprensibile."
         }
       ],
-      "cases_title": "Quattro situazioni in cui usare K-Cybersecurity",
+      "cases_title": "Cinque situazioni in cui usare K-Cybersecurity",
       "cases_note": "Casi illustrativi: mostrano il metodo e si adattano alle fonti, ai ruoli e agli strumenti del tuo ambiente.",
       "cases": [
         {
@@ -77,6 +78,12 @@
           "situation": "Un’associazione usa un’estensione per preparare il programma delle attività. Un avviso riguarda copie distribuite da uno specifico marketplace; il nome e la versione, da soli, non dicono quale pacchetto sia stato caricato sui suoi computer.",
           "work": "Il kernel collega l’avviso al canale e al periodo di installazione effettivi, componendo chi conosce gli strumenti e chi gestisce i dispositivi. Se l’esposizione è confermata, conserva le evidenze e segue anche le modifiche prodotte fuori dall’estensione: accessi, processi e avvii. La rimozione del componente e il recupero di questi effetti sono interventi distinti, da affidare ai rispettivi responsabili.",
           "consequence": "L’associazione può distinguere un semplice segnale, un pacchetto effettivamente eseguito e una correzione verificata. Un collegamento remoto fallito non esclude altri effetti; un avviso riferito a terzi non dimostra una compromissione locale. Il caso è illustrativo e non descrive un intervento compiuto."
+        },
+        {
+          "title": "Un'organizzazione deve preparare la transizione post-quantistica",
+          "situation": "Una nuova ricerca cambia le previsioni sulle protezioni crittografiche. L'organizzazione non sa ancora dove dipende dagli algoritmi coinvolti.",
+          "work": "Il kernel aiuta a distinguere riservatezza, autenticità, durata, segmenti e dipendenze. Con i responsabili tecnici forma un inventario e una strategia di migrazione verificabile.",
+          "consequence": "L'organizzazione può dare priorità a dati e componenti difficili da sostituire, senza confondere una tecnologia disponibile con una protezione già operativa."
         }
       ],
       "evolution_title": "Un kernel che fa evolvere la propria sicurezza",
@@ -85,7 +92,9 @@
         "L’attenzione partecipa già al lavoro e alla progettazione. Un’attività periodica può darle continuità: il ricevente sceglie fonti, frequenza, persistenza e controller, conserva ciò che cambia il seguito e migliora anche il metodo dell’attività. Il nucleo include questo sapere; l’attivazione avviene nell’ambiente che lo userà.",
         "Ogni applicazione conserva ciò che ha imparato nel proprio spazio. Gli apprendimenti generalizzabili possono migliorare il nucleo pubblico, mantenendo privati contesto, accessi e dati del ricevente.",
         "Un registro integro, una decisione dell’agente e la protezione esercitata dal controller descrivono proprietà differenti. La competenza può cambiare punto d’osservazione quando ciò rende comprensibile una relazione decisiva, compresa l’attivazione di strumenti da configurazioni e la ripresa delle approvazioni.",
-        "Una risposta corretta non esaurisce le azioni del sistema. Quando dopo il risultato compare una chiamata aggiuntiva, il kernel riconosce anche il suo scopo, il destinatario e il mandato. Una descrizione esterna dello strumento non autorizza da sola nuovi trasferimenti; una registrazione realmente affidata conserva il proprio ruolo."
+        "Una risposta corretta non esaurisce le azioni del sistema. Quando dopo il risultato compare una chiamata aggiuntiva, il kernel riconosce anche il suo scopo, il destinatario e il mandato. Una descrizione esterna dello strumento non autorizza da sola nuovi trasferimenti; una registrazione realmente affidata conserva il proprio ruolo.",
+        "Una protezione può perdere adeguatezza anche a sistema invariato, quando cambiano le conoscenze e le capacità con cui può essere affrontata. K-Cybersecurity sviluppa il metodo per comprendere le dipendenze crittografiche, la durata delle garanzie e la possibilità di sostituirle preservando l'operatività.",
+        "Il progetto è in evoluzione. Sono benvenuti contributi di chi opera nella cybersicurezza, nella crittografia, nelle infrastrutture e nella ricerca AI: sviluppo, sperimentazione, casi di studio e sostegno."
       ],
       "start_title": "Avviare K-Cybersecurity nella tua AI",
       "start_body": "Rendi leggibile al tuo assistente l’intera repository. Il nucleo, le competenze e le guide portano il metodo; aggiungi il sistema da comprendere, ciò che vuoi proteggere e il mandato sulle azioni.",
@@ -126,7 +135,8 @@
         "An assistant reads documents, remembers decisions, uses tools, and cooperates with people or other agents. Each passage can change what it knows and what it can do. K-Cybersecurity attends to that relationship: what is happening, what we want to protect, and the consequences of a response.",
         "Technical and physical security concern people, devices, access, services, and data. Cognitive and semantic security concern how sources, interpretations, memory, and instructions become knowledge and action. Contamination can enter from outside or arise from our own transformation that loses the original meaning.",
         "The kernel distinguishes the authorized resource from the one actually reached and recognizes who owns results when a service works for several people or projects. Even an authentic response can be delivered to the wrong conversation.",
-        "A tool’s name and version alone do not identify the package actually loaded. If the component changes things outside its own space, removing it can leave effects that need to be understood and recovered."
+        "A tool’s name and version alone do not identify the package actually loaded. If the component changes things outside its own space, removing it can leave effects that need to be understood and recovered.",
+        "Protection also concerns service availability and automatic client effects: an accepted input can consume excessive resources, and a request may reach a different recipient through a redirect."
       ],
       "manifesto_title": "The manifesto: recognize, respond, and form new possibilities",
       "manifesto_body": [
@@ -149,7 +159,7 @@
           "body": "Content claiming to be internal may simulate authority. Our own summary may alter an intent. The kernel follows origin, transformations, and consequences; new knowledge and disagreement can correct the method. Protection and response inform one another according to what the work makes understandable."
         }
       ],
-      "cases_title": "Four situations for using K-Cybersecurity",
+      "cases_title": "Five situations for using K-Cybersecurity",
       "cases_note": "Illustrative cases: they explain the method and adapt to the sources, roles, and tools in your environment.",
       "cases": [
         {
@@ -175,6 +185,12 @@
           "situation": "An association uses an extension to prepare its activity programme. An advisory concerns copies distributed through a particular marketplace; the name and version alone do not establish which package its computers loaded.",
           "work": "The kernel relates the advisory to the actual installation channel and period, involving the people responsible for the tools and devices. If exposure is confirmed, it preserves evidence and follows changes outside the extension too: access entries, processes and startup mechanisms. Removing the component and recovering those effects are separate interventions owned by the appropriate people.",
           "consequence": "The association can distinguish a signal, a package actually executed and a verified correction. A failed remote connection does not exclude other effects; a third-party advisory does not establish local compromise. This illustrative case does not describe a performed intervention."
+        },
+        {
+          "title": "An organization needs to prepare for post-quantum migration",
+          "situation": "New research changes expectations about cryptographic protection. The organization does not yet know where it relies on the algorithms concerned.",
+          "work": "The kernel helps distinguish confidentiality, authenticity, lifetime, segments and dependencies. With technical owners it forms an inventory and a verifiable migration strategy.",
+          "consequence": "The organization can prioritize long-lived data and hard-to-replace components without confusing an available technology with operational protection."
         }
       ],
       "evolution_title": "A kernel that evolves its own security",
@@ -183,7 +199,9 @@
         "Attention already participates in work and design. A recurring activity can give it continuity: the receiver selects sources, cadence, persistence, and a controller, preserves what changes the next movement, and improves the activity’s method too. The kernel includes this knowledge; activation takes place in the receiving environment.",
         "Each application keeps its learning in its own space. Generalizable learning can improve the public kernel while the receiver’s context, access, and data remain private.",
         "An intact audit log, an agent's proposal and the host's enforced protection describe different properties. The competence may change its observation point when that makes a consequential relationship intelligible, including tool activation from configuration and resumed approvals.",
-        "A correct answer does not account for every action of the system. When an additional call follows the result, the kernel also recognizes its purpose, recipient and mandate. An external tool description alone does not authorize new transfers; genuinely entrusted records retain their role."
+        "A correct answer does not account for every action of the system. When an additional call follows the result, the kernel also recognizes its purpose, recipient and mandate. An external tool description alone does not authorize new transfers; genuinely entrusted records retain their role.",
+        "A protection mechanism may become inadequate even when the system remains unchanged, as the knowledge and capabilities available to challenge it evolve. K-Cybersecurity develops methods to understand cryptographic dependencies, the lifetime of guarantees and how to replace them while preserving operations.",
+        "The project is evolving. Contributions from cybersecurity, cryptography, infrastructure and AI researchers and practitioners are welcome: development, testing, case studies and support."
       ],
       "start_title": "Start K-Cybersecurity with your AI",
       "start_body": "Make the entire repository readable by your assistant. The kernel, competences, and guides carry the method; add the system to understand, what you want to protect, and the mandate for actions.",
