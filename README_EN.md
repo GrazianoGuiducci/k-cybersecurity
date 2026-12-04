@@ -81,3 +81,7 @@ legitimate links and cooperation.
 [Executed package and persistent effects: example and sources](examples/artefatto-ed-effetti.md).
 
 [Successful task and additional call: example and source](examples/compito-e-chiamata-aggiuntiva.md).
+
+## 0.2.6 — candidate edition
+
+[Evolving protections](examples/protezioni-che-evolvono.md) and [HTTP inputs and recipients](examples/input-e-destinatari-http.md) develop new operational relationships. K-Cybersecurity is in development; contributions, testing and support from security, cryptography, infrastructure and AI practitioners are welcome. Commercial use remains subject to a separate license.

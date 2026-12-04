@@ -21,3 +21,5 @@ non sono dipendenze private necessarie per comprendere il nucleo.
 Un nuovo evento può cambiare più competenze e la relazione fra i loro owner.
 Il ritorno segue ciò che deve agire diversamente. Un errore, un risultato
 riuscito, un'intuizione o una possibilità possono tutti insegnare.
+
+Quando la validità delle protezioni cambia nel tempo o il mezzo produce effetti automatici, [consapevolezza](skills/cyber-system-awareness/SKILL.md), [difesa](skills/cyber-defense/SKILL.md) e [metodo comune](docs/SECURITY_IN_OPERATION.md) compongono l'indagine attraverso gli owner pertinenti.

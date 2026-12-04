@@ -107,3 +107,7 @@ controlli durante modifiche e deleghe.
 [Pacchetto eseguito ed effetti persistenti: caso e fonti](examples/artefatto-ed-effetti.md).
 
 [Compito riuscito e chiamata aggiuntiva: caso e fonte](examples/compito-e-chiamata-aggiuntiva.md).
+
+## 0.2.6 — edizione candidata
+
+[Protezioni che evolvono](examples/protezioni-che-evolvono.md) e [input e destinatari HTTP](examples/input-e-destinatari-http.md): nuove relazioni operative. K-Cybersecurity è in sviluppo; sono benvenuti contributi, sperimentazioni e sostegno da chi opera nella sicurezza, crittografia, infrastrutture e ricerca AI. L'uso commerciale resta soggetto alla licenza separata.

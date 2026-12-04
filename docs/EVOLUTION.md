@@ -90,3 +90,9 @@ execution, persisted learning and later use each show their own effect.
 If a run lacks a means, return the useful delta to a receiver that can
 continue it, preserving concurrent contributions. Communicate meaningful
 consequences and decisions through the means actually available.
+
+## Apprendere anche quando il sistema rimane invariato / Learning when the system remains unchanged
+
+La conoscenza sulle assunzioni di sicurezza può cambiare prima che si osservi un attacco. La strategia può anticipare l'effetto quando durata della protezione e tempo di sostituzione lo rendono utile. La [transizione crittografica](../examples/protezioni-che-evolvono.md) è un esempio concreto.
+
+Knowledge about security assumptions can change before an attack is observed. A strategy may anticipate an effect when protection lifetime and replacement time make this useful. The [cryptographic transition](../examples/protezioni-che-evolvono.md) is a practical example.

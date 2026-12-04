@@ -66,3 +66,22 @@ fra incidente di terzi, caso illustrativo e osservazione di un ricevente.
 il 26 ottobre e riletta il 1 novembre. L’[esempio](../examples/compito-e-chiamata-aggiuntiva.md)
 conserva la differenza fra chiamata proposta, mandato e effetto; non attribuisce
 risultati del paper a un altro ricevente o a ogni modello futuro.
+
+## Assunzioni crittografiche e agilità — 4 dicembre 2026
+
+The 2 December statement reports discoveries without disclosing technical details or establishing an immediate widespread threat. Cloudflare's figures concern connections to its own network, not all segments. The EU target concerns high-risk use cases; the NSA advice targets national security systems. These are external findings and guidance, not evidence about the receiving host.
+
+- [NSA/CISA/ONCD, 2 December 2026](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/)
+- [NSA, transition guidance, 2 December](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- [Cloudflare, 3 December](https://blog.cloudflare.com/project-quantum-leap/)
+- [NIST FIPS 203/204/205](https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved/)
+- [NIST CSWP 39 upd1](https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final)
+- [EU roadmap](https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography)
+
+## Input e trasporto HTTP — fonti dei manutentori
+
+- [MCP TypeScript SDK, input complexity, 15 October 2026](https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-46jr-4wx8-v453)
+- [MCP Python SDK, redirects, 2 October 2026](https://github.com/modelcontextprotocol/python-sdk/security/advisories/GHSA-5h93-6whr-6q8j)
+- [MCP TypeScript SDK, redirects, 2 October 2026](https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-6prh-2h8m-c8cw)
+
+Gli advisory riguardano configurazioni e versioni specifiche; non provano esposizioni nel ricevente.

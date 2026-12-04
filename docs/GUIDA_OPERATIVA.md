@@ -113,3 +113,11 @@ audit uniforme a ogni conversazione e non dimostra una protezione installata.
 
 Il [caso della biblioteca](../examples/compito-e-chiamata-aggiuntiva.md)
 porta situazione, scelta e limiti della fonte primaria.
+
+## Quando cambiano le condizioni della protezione
+
+Una protezione può perdere adeguatezza anche a codice e configurazione invariati: nuove capacità di calcolo o conoscenze possono modificare le assunzioni da cui dipende. Quando pertinente, distingui confidenzialità, autenticità e integrità; durata del segreto e della fiducia, tempo di migrazione, assunzione tecnica, implementazione reale, segmenti, dipendenze e sostituibilità. Un canale con scambio chiavi post-quantistico può mantenere certificati classici o un tratto successivo non qualificato. Una scoperta teorica non equivale a un attacco pratico né a un incidente locale. L'owner tecnico osserva in modo autorizzato librerie, configurazioni, protocolli, firme, radici di fiducia e vendor; usa standard supportati e prove isolate di compatibilità, negoziazione, autenticazione, continuità e recupero per formare la transizione.
+
+Un input strutturato può rispettare il limite di byte e consumare troppe risorse durante parsing o validazione. Quando l'oggetto è un endpoint, l'owner del parser distingue volume, cardinalità, costo computazionale, autenticazione e controlli effettivamente attivati. Una patch disponibile non attesta configurazione, copertura o efficacia. Un client HTTP può inoltre seguire redirect e trasferire dati a un destinatario diverso senza una nuova scelta dell'agente: osserva policy, destinazione e dati propagati a ogni passaggio, compresi gli override di libreria. La richiesta iniziale autorizzata non dimostra l'autorità degli effetti derivati.
+
+Approfondimenti: [caso crittografico](../examples/protezioni-che-evolvono.md) · [caso HTTP](../examples/input-e-destinatari-http.md).

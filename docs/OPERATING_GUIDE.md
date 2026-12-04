@@ -113,3 +113,11 @@ conversation or establish an installed protection.
 
 The [library case](../examples/compito-e-chiamata-aggiuntiva.md) explains
 the situation, choice and limits of the primary source.
+
+## When the conditions for protection change
+
+An organization uses a CDN. The browser negotiates hybrid post-quantum key establishment; the certificate is classical and the CDN-origin transport is unknown. Do not label the entire service post-quantum. A protection mechanism may become inadequate even if code and configuration do not change: new computational capabilities or knowledge can alter its assumptions. Where relevant, distinguish confidentiality, authenticity and integrity; the lifetime of secrets and trust, migration time, technical assumptions, actual implementation, segments, dependencies and replaceability. Post-quantum key establishment can coexist with classical certificates or an unverified subsequent connection. A theoretical discovery is not a practical attack or evidence of a local incident. The technical owner makes authorized observations of libraries, configurations, protocols, signatures, trust roots and vendors; uses supported standards and isolated interoperability, negotiation, authentication, continuity and recovery tests to shape a transition.
+
+A structured input may meet the byte limit yet consume excessive resources during parsing or validation. For an endpoint, the parser owner distinguishes volume, cardinality, computational cost, authentication and actually enabled controls. An available patch does not establish configuration, coverage or effectiveness. An HTTP client may also follow redirects and transfer data to another recipient without a new agent decision: observe policy, destination and propagated data at each hop, including library overrides. An authorized initial request does not establish authority for derived effects.
+
+Further reading: [cryptography case](../examples/protezioni-che-evolvono.md) · [HTTP case](../examples/input-e-destinatari-http.md).
