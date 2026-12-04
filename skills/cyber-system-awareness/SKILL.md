@@ -22,6 +22,10 @@ un documento, il racconto di una persona e il risultato di uno strumento
 possono mostrare aspetti differenti. Conserva la provenienza e distingui ciò
 che hai osservato da ciò che ne stai comprendendo o prospettando.
 
+## La consapevolezza cambia con il sapere acquisito
+
+Non limitarti all'inventario già rappresentato. Una nuova conoscenza può mostrare una relazione protettiva, un rischio o una possibilità di risposta che non sapevamo di dover osservare. Identifica ciò che manca per comprendere e le persone, le competenze e i mezzi che possono renderlo osservabile. Non dedurre la compromissione da una lacuna; non dedurre protezione da una mappa. La capacità di conoscere è anch'essa un oggetto di sviluppo.
+
 ## Dal segnale alla domanda pertinente
 
 Un segnale diventa utile quando cambia la relazione: che cosa potrebbe

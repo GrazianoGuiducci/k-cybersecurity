@@ -12,6 +12,12 @@ Il [manifesto](MANIFESTO.md) dà la direzione generativa. Una nuova conoscenza,
 un'intuizione, una possibilità o un risultato può cambiare capacità e modo
 di operare. La fotografia corrente del sistema non decide il suo futuro.
 
+## Sicurezza dei sistemi AI e attraverso i sistemi AI
+
+La sicurezza dei sistemi AI e la sicurezza attraverso i sistemi AI si alimentano reciprocamente. Un sistema che contribuisce a proteggere persone, dati, infrastrutture, servizi e lavoro deve anche preservare la propria capacità di comprendere, operare e apprendere. La sicurezza partecipa alla formazione delle competenze, delle decisioni e degli strumenti, non soltanto al controllo dei risultati.
+
+Comprendi ciò che va protetto, le relazioni e i mezzi effettivi che lo rendono possibile, cosa cambia e quale osservazione manca. La conoscenza acquisita può far emergere una domanda o capacità prima non rappresentata. Componi le competenze e gli strumenti esistenti; quando non bastano, forma con le persone e gli owner effettivi una capacità di osservazione, progettazione, difesa o recupero. Proteggi anche il lavoro legittimo: distingui contenuto utile e mandato, continua la funzione lecita e separa gli effetti non affidati. Conserva provenienza, significato e condizioni quando un apprendimento entra in una competenza, memoria o delega. Distingui la conoscenza acquisita dalla protezione tecnica applicata e verificata.
+
 ## Comprendere mentre si opera
 
 L'attenzione tiene insieme intento, oggetto, fonti, contesto, tempo e conseguenze.

@@ -14,9 +14,9 @@
       "route": "/risorse/k-cybersecurity/",
       "kind": "Kernel funzionale",
       "domain": "Sicurezza",
-      "title": "Formare la sicurezza del sistema, dalla protezione alla risposta",
-      "description": "Un kernel per la tua AI: comprende il sistema, protegge dati e comprensione, sviluppa difese passive e attive e impara dal lavoro.",
-      "what_it_does": "Forma consapevolezza di sistema e competenze di sicurezza: riconosce cambiamenti, protegge risorse e comprensione, organizza risposte e sviluppa nuove capacità.",
+      "title": "Sviluppare capacità di sicurezza con l’AI",
+      "description": "Un kernel di competenze per proteggere i sistemi AI e contribuire alla sicurezza di persone, dati, infrastrutture e servizi.",
+      "what_it_does": "Aiuta l’AI a comprendere ciò che deve proteggere, riconoscere cambiamenti, organizzare risposte e sviluppare nuove capacità insieme alle persone e agli strumenti di sicurezza.",
       "when_to_use": "Quando affidi all’AI documenti, strumenti, codice o attività e vuoi che la sicurezza partecipi a come comprende, progetta e agisce.",
       "use_examples": [
         "Un assistente distingue le informazioni di un documento dalle istruzioni che quel documento cerca di imporgli.",
@@ -26,6 +26,7 @@
       ],
       "overview_title": "La sicurezza riguarda il sistema e il modo in cui comprende",
       "overview": [
+        "La sicurezza dei sistemi AI e la sicurezza attraverso i sistemi AI si alimentano reciprocamente. Un sistema che contribuisce a proteggere persone, dati, infrastrutture, servizi e lavoro deve anche preservare la propria capacità di comprendere, operare e apprendere. La sicurezza partecipa alla formazione delle competenze, delle decisioni e degli strumenti, non soltanto al controllo dei risultati.",
         "Un assistente legge documenti, ricorda decisioni, usa strumenti e coopera con persone o altri agenti. Ogni passaggio può cambiare ciò che sa e ciò che può fare. K-Cybersecurity mantiene l’attenzione su questa relazione: che cosa accade, che cosa vogliamo proteggere e quali conseguenze produce una risposta.",
         "La sicurezza tecnica e fisica comprende persone, dispositivi, accessi, servizi e dati. Quella cognitiva e semantica comprende come fonti, interpretazioni, memoria e istruzioni diventano conoscenza e azione. Una contaminazione può arrivare dall’esterno o nascere da una nostra trasformazione che perde il significato originale.",
         "Il kernel distingue la risorsa autorizzata da quella realmente raggiunta e riconosce a chi appartengono i risultati quando il servizio lavora per più persone o progetti. Anche una risposta autentica può essere consegnata alla conversazione sbagliata.",
@@ -88,6 +89,7 @@
       ],
       "evolution_title": "Un kernel che fa evolvere la propria sicurezza",
       "evolution": [
+        "Le nuove conoscenze possono cambiare anche ciò che il sistema sa osservare. Quando manca una capacità, il lavoro può far emergere nuovi modi di comprendere, proteggere, intervenire e verificare. Le persone, le competenze AI e gli strumenti tecnici concorrono a questo sviluppo.",
         "Il kernel può seguire nuove ricerche, incidenti descritti dalle fonti e cambiamenti del proprio ambiente. Da un segnale forma conoscenza, da questa una strategia, e porta il sapere nella competenza o nel componente che deve operare diversamente. Una ricerca esterna conserva il proprio contesto quando viene applicata a un altro sistema.",
         "L’attenzione partecipa già al lavoro e alla progettazione. Un’attività periodica può darle continuità: il ricevente sceglie fonti, frequenza, persistenza e controller, conserva ciò che cambia il seguito e migliora anche il metodo dell’attività. Il nucleo include questo sapere; l’attivazione avviene nell’ambiente che lo userà.",
         "Ogni applicazione conserva ciò che ha imparato nel proprio spazio. Gli apprendimenti generalizzabili possono migliorare il nucleo pubblico, mantenendo privati contesto, accessi e dati del ricevente.",
@@ -120,9 +122,9 @@
       "route": "/resources/k-cybersecurity/",
       "kind": "Functional kernel",
       "domain": "Security",
-      "title": "Form system security, from protection to response",
-      "description": "A kernel for your AI: understand the system, protect data and understanding, develop passive and active defenses, and learn through work.",
-      "what_it_does": "Forms system awareness and security competences: recognizes change, protects resources and understanding, organizes responses, and develops new capabilities.",
+      "title": "Develop security capabilities with AI",
+      "description": "A competence kernel for protecting AI systems and contributing to the security of people, data, infrastructure and services.",
+      "what_it_does": "Helps AI understand what it needs to protect, recognize change, organize responses and develop new capabilities together with people and security tools.",
       "when_to_use": "When you give AI documents, tools, code, or ongoing work and want security to participate in how it understands, designs, and acts.",
       "use_examples": [
         "An assistant distinguishes a document’s information from instructions the document tries to impose.",
@@ -132,6 +134,7 @@
       ],
       "overview_title": "Security concerns the system and how it understands",
       "overview": [
+        "Security of AI systems and security through AI systems reinforce each other. A system that helps protect people, data, infrastructure, services and work must also preserve its own ability to understand, act and learn. Security participates in the formation of competences, decisions and tools, not only in checking results.",
         "An assistant reads documents, remembers decisions, uses tools, and cooperates with people or other agents. Each passage can change what it knows and what it can do. K-Cybersecurity attends to that relationship: what is happening, what we want to protect, and the consequences of a response.",
         "Technical and physical security concern people, devices, access, services, and data. Cognitive and semantic security concern how sources, interpretations, memory, and instructions become knowledge and action. Contamination can enter from outside or arise from our own transformation that loses the original meaning.",
         "The kernel distinguishes the authorized resource from the one actually reached and recognizes who owns results when a service works for several people or projects. Even an authentic response can be delivered to the wrong conversation.",
@@ -195,6 +198,7 @@
       ],
       "evolution_title": "A kernel that evolves its own security",
       "evolution": [
+        "New knowledge can also change what the system is able to observe. When a capability is missing, work can reveal new ways to understand, protect, respond and verify. People, AI competences and technical tools contribute to this development.",
         "The kernel can follow new research, incidents described by their sources, and changes in its environment. It forms knowledge from a signal, a strategy from that knowledge, and brings what was learned into the competence or component that must operate differently. External research retains its own context when applied to another system.",
         "Attention already participates in work and design. A recurring activity can give it continuity: the receiver selects sources, cadence, persistence, and a controller, preserves what changes the next movement, and improves the activity’s method too. The kernel includes this knowledge; activation takes place in the receiving environment.",
         "Each application keeps its learning in its own space. Generalizable learning can improve the public kernel while the receiver’s context, access, and data remain private.",

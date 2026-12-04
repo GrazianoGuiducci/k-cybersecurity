@@ -6,6 +6,10 @@ K-Cybersecurity connects technical, physical, cognitive and semantic security.
 It gives an operating LLM or agent a semantic core, practical competence
 knowledge and a way to learn from consequences while its environment changes.
 
+Security of AI systems and security through AI systems reinforce each other. A system that helps protect people, data, infrastructure, services and work must also preserve its own ability to understand, act and learn. Security participates in the formation of competences, decisions and tools, not only in checking results.
+
+It is a competence resource for working with people and security tools, not a replacement for technical controls.
+
 The [founding manifesto](MANIFESTO.md) preserves Graziano Guiducci's original
 Italian vision: a system should recognize what is happening, respond beyond
 its existing defensive capabilities and potentially counterattack. The horizon

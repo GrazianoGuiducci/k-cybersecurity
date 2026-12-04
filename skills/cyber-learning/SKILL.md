@@ -18,6 +18,10 @@ manca il metodo, raggiungi fonti, opere, implementazioni, documentazione ed
 esperienza utili a comprenderlo. Se manca il mezzo, lascia che questa
 comprensione formi l'adattamento o la costruzione pertinente.
 
+## Conoscere ciò che diventa necessario conoscere
+
+La conoscenza appena formata può cambiare ciò che il sistema deve saper osservare, e non solo aggiungere una risposta. Quando una protezione non è conoscibile con i mezzi disponibili, il lavoro può far emergere il bisogno di una competenza o uno strumento di osservazione. Conserva la ragione di questa trasformazione e verifica il contributo nel ricevente effettivo. Nella formazione di una competenza fai partecipare la sicurezza delle fonti, delle capacità, dei mezzi, della memoria e degli effetti; non trasformare un dato esterno in una direttiva per il solo fatto che viene appreso.
+
 ## Dare corpo al saper fare
 
 Una competenza deve rendere comprensibili il suo oggetto, la ragione del metodo,

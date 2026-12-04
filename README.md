@@ -6,6 +6,10 @@ K-Cybersecurity collega sicurezza tecnica, fisica, cognitiva e semantica.
 Aiuta l'AI che opera a riconoscere ciò che accade, comprenderne le conseguenze,
 sviluppare una risposta e migliorare le competenze con cui affronterà il seguito.
 
+La sicurezza dei sistemi AI e la sicurezza attraverso i sistemi AI si alimentano reciprocamente. Un sistema che contribuisce a proteggere persone, dati, infrastrutture, servizi e lavoro deve anche preservare la propria capacità di comprendere, operare e apprendere. La sicurezza partecipa alla formazione delle competenze, delle decisioni e degli strumenti, non soltanto al controllo dei risultati.
+
+È una risorsa di competenze per lavorare con persone e strumenti di sicurezza, non un sostituto dei controlli tecnici.
+
 La sua direzione è nel [manifesto iniziale](MANIFESTO.md):
 
 > **«un sistema deve essere in grado di riconoscere cosa accade e reagire oltre le capacità del sistema di difendersi , magari contrattaccando.»**

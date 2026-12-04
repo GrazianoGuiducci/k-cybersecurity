@@ -1,5 +1,7 @@
 # 0.2.6 — 4 December 2026, candidate
 
+R2: reciprocal AI security and AI for security; progressive observation and capability formation; preserve legitimate work and distinguish technical evidence. Refine public description and bilingual guides. No new runtime or test evidence.
+
 Develop cryptographic assumptions over time and crypto agility, computational input complexity and recipients of automatic HTTP requests. Bilingual cases and guidance; preserve manifesto, license and existing examples. No host inspection, runtime change or new independent LLM evidence. Source candidate, not an installed or published release.
 
 # 0.2.5 — 1 November 2026

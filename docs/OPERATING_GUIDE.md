@@ -4,6 +4,12 @@ An assistant reads documents, remembers decisions, uses tools, and cooperates wi
 
 Technical and physical security concern people, devices, access, services, and data. Cognitive and semantic security concern how sources, interpretations, memory, and instructions become knowledge and action. Contamination can enter from outside or arise from our own transformation that loses the original meaning.
 
+## Security through AI and security of AI
+
+Security of AI systems and security through AI systems reinforce each other. A system that helps protect people, data, infrastructure, services and work must also preserve its own ability to understand, act and learn. Security participates in the formation of competences, decisions and tools, not only in checking results.
+
+Understand what needs protection, the actual relationships and means that make it possible, what is changing and which observations are missing. New knowledge can reveal a previously unrepresented question or capability. Compose existing competences and tools; when they are insufficient, work with the responsible people and technical owners to develop observation, design, defense or recovery capabilities. Preserve legitimate work: distinguish useful information from authority, continue the legitimate function and separate unentrusted effects. Preserve provenance, meaning and conditions when learning enters a competence, memory or delegation. Distinguish acquired knowledge from implemented and verified technical protection.
+
 ## The manifesto: recognize, respond, and form new possibilities
 
 > A system should be able to recognize what is happening and respond beyond its existing capacity to defend itself, perhaps by counterattacking.
