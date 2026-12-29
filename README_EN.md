@@ -28,6 +28,20 @@ python tools/sorveglia.py --lang en
 
 [The case, how to use it and what it does not see](examples/app-che-si-aggiornano.md).
 
+## What changed in what steers the AI
+
+Instructions, memories, skills and automatic programs are files, and a line added
+there applies to all later work. The custody tool shows what changed since the
+person last looked, and names files that seem to hold a key in clear text.
+
+```bash
+python tools/custodia.py --lang en
+```
+
+[How to use it, and how to have one AI examined by another](examples/custodia-e-controllo-incrociato.md#english) ·
+[Observation limits](skills/cyber-observation-limits/SKILL.md#in-english) ·
+[Simple defences for everyone](docs/DIFESE_SEMPLICI.md#english)
+
 ## Start in your own environment
 
 Make this folder readable to your assistant and ask:
@@ -45,7 +59,7 @@ carries reusable knowledge and can learn from suitable contributions.
 
 - [BOOT](BOOT.md) restores the operating relation.
 - [KERNEL](KERNEL.md) connects awareness, protection, response and learning.
-- [COMPETENCES](COMPETENCES.md) reaches four substantive competence bodies.
+- [COMPETENCES](COMPETENCES.md) reaches five substantive competence bodies.
 - [Incarnation](docs/INCARNATION.md) helps an LLM organize its own operation.
 - [Companies and consulting](docs/COMPANIES.md) connects adoption to real work.
 - [Sources](sources/SOURCE_MAP.md) makes external resources reachable.
@@ -77,7 +91,7 @@ systems to improve their security. [Licensing guide](docs/LICENSING.md).
 
 ## Method and adaptable cases
 
-**0.2.5** includes actual provenance, content that changes over time,
+The kernel includes actual provenance, content that changes over time,
 propagation between assistants, and control integrity through changes
 and delegation.
 
@@ -98,7 +112,7 @@ legitimate links and cooperation.
 
 [Successful task and additional call: example and source](examples/compito-e-chiamata-aggiuntiva.md).
 
-## 0.2.6 — candidate edition
+## Evolving protections
 
 [Evolving protections](examples/protezioni-che-evolvono.md) and [HTTP inputs and recipients](examples/input-e-destinatari-http.md) develop new operational relationships. K-Cybersecurity is in development; contributions, testing and support from security, cryptography, infrastructure and AI practitioners are welcome. Commercial use remains subject to a separate license.
 

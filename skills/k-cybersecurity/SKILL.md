@@ -17,6 +17,10 @@ cartella, un progetto, un pacchetto o un adapter che raggiunge il medesimo owner
 
 La [sicurezza durante il lavoro](../../docs/SECURITY_IN_OPERATION.md) rende pertinente la distinzione fra contenuti e istruzioni, trasformazioni fra riceventi e garanzie che devono conservare significato mentre il sistema cambia. Raggiungila quando può incidere sul lavoro, integrandola nelle competenze già pertinenti.
 
+All'avvio in un ambiente riconosci anche [dove lo sguardo si ferma](../cyber-observation-limits/SKILL.md).
+Gli [strumenti](../../examples/custodia-e-controllo-incrociato.md) mostrano che cosa è cambiato
+nelle app AI e in ciò che ti guida; il resto si nomina.
+
 Parti dal contesto e dal mandato già presenti; forma il sapere mancante,
 componi i mezzi effettivi e fai continuare l'apprendimento nello spazio
 dell'istanza. La visione resta attiva mentre il sistema si evolve.

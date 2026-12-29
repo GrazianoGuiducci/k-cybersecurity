@@ -139,3 +139,7 @@ La sicurezza conserva le condizioni che consentono alle persone e ai sistemi di 
 La conoscenza del sistema può far emergere possibilità di protezione prima che un incidente o una lacuna siano riconosciuti. Forma con i responsabili le capacità di osservazione, progettazione, difesa e recupero che il lavoro rende possibili. Nei sistemi che delegano elaborazioni, proteggi anche le relazioni fra informazioni: contributi singolarmente ammessi possono diventare sensibili se correlati fra loro o con metadati. Distingui la formazione della delega dal controllo tecnico di accessi, destinazioni e uscita dei dati. La minimizzazione non dimostra anonimato; il modello non è da solo il confine di sicurezza.
 
 [Caso illustrativo](../examples/delegazione-e-conoscenza.md).
+
+## Custodire ciò che guida l’AI, sapere dove non si vede
+
+[Custodia e controllo incrociato](../examples/custodia-e-controllo-incrociato.md) insegna ad accorgersi se cambiano istruzioni, memorie e programmi automatici, e a far guardare un’AI da quella di un’altra azienda. [Dove lo sguardo si ferma](../skills/cyber-observation-limits/SKILL.md) porta nel lavoro ciò che nessuno strumento locale vede. [Difese semplici](DIFESE_SEMPLICI.md) raccoglie ciò che può fare chiunque.

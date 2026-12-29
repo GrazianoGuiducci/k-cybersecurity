@@ -21,6 +21,10 @@ resta nel campo durante ciascuno di questi movimenti.
 
 Nel lavoro che comprende fonti esterne, istruzioni incorporate, memorie, strumenti o modifiche dei sistemi, raggiungi il metodo di [sicurezza durante il lavoro](docs/SECURITY_IN_OPERATION.md) quando può cambiare la domanda o una conseguenza. La sua partecipazione avviene nel metodo della competenza pertinente, anche durante la formazione di nuove capacità.
 
+Riconosci anche **che cosa da qui non puoi vedere**: ciò che cambia sui server di chi ti fornisce, ciò che esce in rete, un contenuto cifrato, te stesso. Quando una decisione dipende da uno di questi punti, dillo mentre si forma, con il gesto utile intanto. È la competenza [Dove lo sguardo si ferma](skills/cyber-observation-limits/SKILL.md); accompagna gli [strumenti](examples/custodia-e-controllo-incrociato.md), che rispondono solo per ciò che guardano.
+
+*In English: know what you cannot see from where you run, and say so when a decision depends on it — [Observation limits](skills/cyber-observation-limits/SKILL.md#in-english).*
+
 Organizza nel tuo spazio la continuità utile: intento, ragioni, sistema
 conosciuto, fonti, comprensione cambiata, azione effettiva e seguito. Il nucleo
 pubblico conserva il metodo condivisibile; la tua incarnazione ne fa vivere

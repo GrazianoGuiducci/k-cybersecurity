@@ -19,8 +19,11 @@ takes a picture; later runs report what appeared. It sees what is on disk, not
 what an app downloads while running or what the vendor does on its servers.
 """
 import argparse
+import contextlib
 import datetime as dt
+import gzip
 import hashlib
+import io
 import json
 import math
 import os
@@ -28,6 +31,7 @@ import re
 import struct
 import subprocess
 import sys
+import traceback
 import zlib
 from collections import Counter
 from pathlib import Path
@@ -35,6 +39,11 @@ from pathlib import Path
 NOMI_APPX = ("Claude", "OpenAI", "ChatGPT", "Codex", "Antigravity", "Gemini", "Copilot")
 PROGRAMMI = ("AnthropicClaude", "Programs/Antigravity", "Programs/cursor", "Programs/ChatGPT",
              "Programs/Codex", "OpenAI")
+# Codice che le app scaricano ed eseguono fuori dalla propria installazione.
+SCARICATO = (("codex-plugin", "~/.codex/plugins"), ("codex-sandbox-bin", "~/.codex/.sandbox-bin"),
+             ("claude-code", "$APPDATA/Claude/claude-code"), ("claude-plugin", "~/.claude/plugins"))
+CODICE = {".js", ".cjs", ".mjs", ".ts", ".py", ".ps1", ".sh", ".cmd", ".bat", ".exe", ".dll", ".node", ".wasm"}
+MASSIMO_CONSERVATO = 40 * 1024 * 1024
 APP_MAC = ("Claude", "ChatGPT", "Codex", "Antigravity", "Cursor", "Copilot", "Gemini")
 
 TESTI = {
@@ -43,6 +52,8 @@ TESTI = {
         "gia": "già presenti e illeggibili", "versione": "versione", "uguale": "nessuna differenza",
         "conta": "file nuovi {n}, tolti {t}, cambiati {c}", "guarda": "DA GUARDARE, contenuto illeggibile comparso ora",
         "indirizzi": "indirizzi di rete mai visti prima", "nuovi": "file nuovi", "altri": "… e altri {n}",
+        "codice": "codice cambiato", "sparite": "DA GUARDARE, app viste prima e ora non trovate",
+        "indirizzi_g": "DA GUARDARE, indirizzi di rete mai visti prima", "illeggibili_n": "DA GUARDARE, file che non si riesce più a leggere",
         "byte": "byte", "nessuna_app": "Nessuna app trovata: indicala con --app NOME=CARTELLA.",
         "salvate": "Fotografie salvate in {d} (contengono i percorsi del tuo computer: non pubblicarle).",
     },
@@ -51,6 +62,8 @@ TESTI = {
         "gia": "already there and unreadable", "versione": "version", "uguale": "no difference",
         "conta": "files added {n}, removed {t}, changed {c}", "guarda": "LOOK AT THIS, unreadable content that just appeared",
         "indirizzi": "network addresses never seen before", "nuovi": "new files", "altri": "… and {n} more",
+        "codice": "code changed", "sparite": "LOOK AT THIS, apps seen before and now missing",
+        "indirizzi_g": "LOOK AT THIS, network addresses never seen before", "illeggibili_n": "LOOK AT THIS, files that can no longer be read",
         "byte": "bytes", "nessuna_app": "No app found: point to one with --app NAME=FOLDER.",
         "salvate": "Pictures saved in {d} (they contain paths from your computer: do not publish them).",
     },
@@ -101,12 +114,23 @@ def illeggibile(nome: str, dati: bytes) -> bool:
     return entropia(campione) >= soglia
 
 
-def scheda(nome: str, dati: bytes, indirizzi: set) -> dict:
+def conserva(deposito: Path, sha: str, dati: bytes) -> None:
+    """Il contenuto resta anche quando l'aggiornamento cancella la versione di prima."""
+    destinazione = deposito / sha[:2] / f"{sha}.gz"
+    if not destinazione.exists():
+        destinazione.parent.mkdir(parents=True, exist_ok=True)
+        destinazione.write_bytes(gzip.compress(dati, 1))
+
+
+def scheda(nome: str, dati: bytes, indirizzi: set, deposito=None) -> dict:
     voce = {"byte": len(dati), "sha256": hashlib.sha256(dati).hexdigest()}
     if illeggibile(nome, dati):
         voce["illeggibile"] = True
-    if os.path.splitext(nome)[1].lower() in TESTO:
+    est = os.path.splitext(nome)[1].lower()
+    if est in TESTO:
         indirizzi.update(m.decode("ascii").lower() for m in INDIRIZZO.findall(dati))
+    if deposito and (est in CODICE or voce.get("illeggibile")) and len(dati) <= MASSIMO_CONSERVATO:
+        conserva(deposito, voce["sha256"], dati)
     return voce
 
 
@@ -130,7 +154,7 @@ def leggi_asar(percorso: Path):
         yield from visita(albero, "")
 
 
-def fotografa(radice: Path) -> dict:
+def fotografa(radice: Path, deposito=None) -> dict:
     file, indirizzi, mancati = {}, set(), []
     for cartella, _, nomi in os.walk(radice, onerror=lambda e: mancati.append(str(e.filename))):
         for nome in nomi:
@@ -139,9 +163,9 @@ def fotografa(radice: Path) -> dict:
             try:
                 if nome.endswith(".asar"):
                     for interno, dati in leggi_asar(p):
-                        file[f"{rel}!/{interno}"] = scheda(interno, dati, indirizzi)
+                        file[f"{rel}!/{interno}"] = scheda(interno, dati, indirizzi, deposito)
                 else:
-                    file[rel] = scheda(nome, p.read_bytes(), indirizzi)
+                    file[rel] = scheda(nome, p.read_bytes(), indirizzi, deposito)
             except (OSError, ValueError, struct.error) as errore:
                 mancati.append(f"{rel}: {type(errore).__name__}")
     return {"file": file, "indirizzi": sorted(indirizzi), "non_letti": mancati}
@@ -161,7 +185,7 @@ def scopri_app() -> dict:
         for riga in uscita.splitlines():
             parti = riga.strip().split("|")
             if len(parti) == 3 and parti[2] and Path(parti[2]).is_dir():
-                trovate[parti[0]] = (parti[1], Path(parti[2]))
+                trovate[nome_stabile(parti[0])] = (parti[1], Path(parti[2]))
         locale = Path(os.environ.get("LOCALAPPDATA", ""))
         for rel in PROGRAMMI:
             p = locale / rel
@@ -173,7 +197,16 @@ def scopri_app() -> dict:
                 p = base / f"{nome}.app"
                 if p.is_dir():
                     trovate[nome] = ("", p)
+    for nome, percorso in SCARICATO:
+        p = Path(os.path.expandvars(os.path.expanduser(percorso)))
+        if p.is_dir():
+            trovate[nome] = ("", p)
     return trovate
+
+
+def nome_stabile(nome: str) -> str:
+    """Alcuni pacchetti portano la versione nel nome: l'app resta la stessa."""
+    return re.sub(r"\.v\d+(?:-\d+)+$", "", nome)
 
 
 def differenze(prima: dict, dopo: dict) -> dict:
@@ -200,11 +233,45 @@ def stampa_elenco(titolo, voci, testi, foto=None, massimo=25):
         print("    " + testi["altri"].format(n=len(voci) - massimo))
 
 
+def esegui(argv=None) -> int:
+    """Come main, raccogliendo ciò che viene detto per il rapporto e l'avviso."""
+    grezzi = list(sys.argv[1:] if argv is None else argv)
+    ap = argparse.ArgumentParser(add_help=False)
+    ap.add_argument("--rapporto")
+    ap.add_argument("--avviso")
+    scelte, _ = ap.parse_known_args(grezzi)
+    if not (scelte.rapporto or scelte.avviso):
+        return main(grezzi)
+    schermo, detto = sys.stdout, io.StringIO()
+    with contextlib.redirect_stdout(detto), contextlib.redirect_stderr(detto):
+        try:
+            codice = main(grezzi)
+        except Exception:
+            traceback.print_exc()
+            codice = 3
+    testo = detto.getvalue()
+    if schermo:
+        schermo.write(testo)
+    cambiato = any(x in testo for x in ("file nuovi", "files added", "versione:", "version:"))
+    ora = dt.datetime.now().strftime("%Y%m%d-%H%M%S")
+    if scelte.rapporto and (cambiato or codice):
+        cartella = Path(scelte.rapporto)
+        cartella.mkdir(parents=True, exist_ok=True)
+        (cartella / f"{ora}.txt").write_text(testo, encoding="utf-8")
+    if scelte.avviso and codice:
+        Path(scelte.avviso).write_text(testo, encoding="utf-8")
+    return codice
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dove", default=str(Path.home() / ".sorveglianza-ai"),
                     help="cartella delle fotografie / pictures folder")
     ap.add_argument("--lang", choices=("it", "en"), default="it")
+    ap.add_argument("--conserva", metavar="CARTELLA",
+                    help="tiene copia di codice e file illeggibili di ogni versione / keep a copy of code and unreadable files")
+    ap.add_argument("--rapporto", metavar="CARTELLA", help="scrive un rapporto quando qualcosa cambia / write a report on change")
+    ap.add_argument("--avviso", metavar="FILE", help="scrive questo file solo se c'e' qualcosa da guardare / alert file")
     ap.add_argument("--app", action="append", default=[], metavar="NOME=CARTELLA")
     ap.add_argument("--solo-indicate", action="store_true", help="non cercare le app installate")
     args = ap.parse_args(argv)
@@ -213,6 +280,7 @@ def main(argv=None):
             flusso.reconfigure(encoding="utf-8", errors="replace")
 
     testi = TESTI[args.lang]
+    deposito = Path(args.conserva) if args.conserva else None
     app = {} if args.solo_indicate else scopri_app()
     for voce in args.app:
         nome, _, cartella = voce.partition("=")
@@ -229,7 +297,7 @@ def main(argv=None):
         cartella = dove / re.sub(r"[^A-Za-z0-9._-]", "_", nome)
         cartella.mkdir(parents=True, exist_ok=True)
         precedenti = sorted(cartella.glob("*.json"))
-        foto = fotografa(radice)
+        foto = fotografa(radice, deposito)
         foto.update(app=nome, versione=versione, radice=str(radice),
                     quando=dt.datetime.now().astimezone().isoformat(timespec="seconds"))
         prima = json.loads(precedenti[-1].read_text(encoding="utf-8")) if precedenti else None
@@ -252,12 +320,22 @@ def main(argv=None):
             continue
         print("  " + testi["conta"].format(n=len(d["nuovi"]), t=len(d["tolti"]), c=len(d["cambiati"])))
         stampa_elenco(testi["guarda"], d["illeggibili_nuovi"], testi, foto)
-        stampa_elenco(testi["indirizzi"], d["indirizzi_nuovi"], testi)
+        stampa_elenco(testi["indirizzi_g"], d["indirizzi_nuovi"], testi)
+        persi = sorted(set(foto["non_letti"]) - set(prima.get("non_letti", [])))
+        stampa_elenco(testi["illeggibili_n"], persi, testi)
+        codice = [k for k in d["cambiati"] if os.path.splitext(k)[1].lower() in CODICE]
+        stampa_elenco(testi["codice"], codice, testi, foto, massimo=25)
         stampa_elenco(testi["nuovi"], d["nuovi"], testi, foto, massimo=15)
-        da_guardare = da_guardare or bool(d["illeggibili_nuovi"])
+        da_guardare = da_guardare or bool(d["illeggibili_nuovi"] or d["indirizzi_nuovi"] or persi)
+    viste = {p.parent.name for p in dove.glob("*/*.json")}
+    sparite = sorted(viste - {re.sub(r"[^A-Za-z0-9._-]", "_", n) for n in app})
+    if sparite:
+        print()
+        stampa_elenco(testi["sparite"], sparite, testi)
+        da_guardare = True
     print("\n" + testi["salvate"].format(d=dove))
     return 1 if da_guardare else 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(esegui())

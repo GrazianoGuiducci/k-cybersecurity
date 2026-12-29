@@ -1,3 +1,14 @@
+# 0.2.7 — 29 December 2026
+
+Add a custody tool for the files that steer an AI, with a seal code kept outside
+the computer; a competence on observation limits, reached at start; a cross-check
+method between AIs of different companies; simple defences for everyone. The app
+tool now compares packages that carry a version in their name, flags new network
+addresses, missing apps and files it can no longer read, watches some plugin
+folders and can keep every version. The first four corrections come from, or were
+found during, a read-only examination by another vendor's AI. Tested on Windows
+and on synthetic cases; not on macOS. License and manifesto unchanged.
+
 # 0.2.6 — 29 December 2026
 
 Add a read-only tool that reports what appeared inside installed AI apps after an

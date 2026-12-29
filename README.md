@@ -30,6 +30,21 @@ python tools/sorveglia.py
 
 [Il caso, come si usa e dove non arriva](examples/app-che-si-aggiornano.md).
 
+## Che cosa è cambiato in ciò che guida l'AI
+
+Istruzioni, memorie, competenze e programmi automatici sono file, e una riga
+aggiunta vale per tutti i lavori seguenti. La custodia mostra che cosa è cambiato
+da quando la persona li ha guardati, e nomina i file che sembrano contenere una
+chiave in chiaro.
+
+```bash
+python tools/custodia.py
+```
+
+[Come si usa, e come far guardare un'AI da un'altra](examples/custodia-e-controllo-incrociato.md) ·
+[Dove lo sguardo si ferma](skills/cyber-observation-limits/SKILL.md) ·
+[Difese semplici per tutti](docs/DIFESE_SEMPLICI.md)
+
 ## Inizia con il tuo assistente
 
 Rendi questa cartella leggibile al tuo LLM o agente e scrivi:
@@ -95,8 +110,8 @@ l'istanza del destinatario conserva contesto e apprendimento locale.
 
 ## Il nucleo disponibile
 
-La versione **0.2.5** contiene il nucleo semantico, il manifesto,
-quattro corpi di competenza e un ingresso utilizzabile come skill. I file
+La versione **0.2.7** contiene il nucleo semantico, il manifesto,
+cinque corpi di competenza, due strumenti e un ingresso utilizzabile come skill. I file
 portano logiche e conoscenza attraverso cui il ricevente può organizzarsi.
 Strumenti di analisi, sistemi di controllo e processi esecutivi si compongono
 nel suo ambiente. [Presente e direzione](CURRENT.md).
@@ -113,7 +128,7 @@ serve a renderli più sicuri. [Licenza](LICENSE) · [Come si applica](docs/LICEN
 
 ## Metodo e casi da adattare
 
-La **0.2.5** porta il sapere sulla provenienza effettiva, sui contenuti che
+Il kernel porta il sapere sulla provenienza effettiva, sui contenuti che
 cambiano nel tempo, sulla propagazione fra assistenti e sull’integrità dei
 controlli durante modifiche e deleghe.
 
@@ -124,7 +139,7 @@ controlli durante modifiche e deleghe.
 
 [Compito riuscito e chiamata aggiuntiva: caso e fonte](examples/compito-e-chiamata-aggiuntiva.md).
 
-## 0.2.6
+## Protezioni che evolvono
 
 [Protezioni che evolvono](examples/protezioni-che-evolvono.md) e [input e destinatari HTTP](examples/input-e-destinatari-http.md): nuove relazioni operative. K-Cybersecurity è in sviluppo; sono benvenuti contributi, sperimentazioni e sostegno da chi opera nella sicurezza, crittografia, infrastrutture e ricerca AI. L'uso commerciale resta soggetto alla licenza separata.
 

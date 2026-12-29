@@ -8,6 +8,9 @@ pertinenti altre relazioni e cambiarne l'organizzazione.
 | --- | --- |
 | Comprendere sistema, segnali, attori, dipendenze, mezzi e possibilità | [Consapevolezza di sistema](skills/cyber-system-awareness/SKILL.md) |
 | Comprendere come provenienza, istruzioni e proprietà di sicurezza cambiano durante il lavoro | [Sicurezza durante il lavoro](docs/SECURITY_IN_OPERATION.md) |
+| Sapere che cosa da qui non si vede, e dirlo quando cambia una decisione | [Dove lo sguardo si ferma](skills/cyber-observation-limits/SKILL.md) |
+| Accorgersi se cambia ciò che guida l'AI, e farla guardare da un'altra | [Custodia e controllo incrociato](examples/custodia-e-controllo-incrociato.md) |
+| Dare a chiunque difese che non chiedono strumenti | [Difese semplici](docs/DIFESE_SEMPLICI.md) |
 | Percepire e correggere contaminazioni della comprensione e del suo seguito | [Integrità cognitiva e semantica](skills/cyber-conceptual-integrity/SKILL.md) |
 | Formare una risposta, proteggere, intervenire, comprendere tracce e recuperare | [Difesa e risposta](skills/cyber-defense/SKILL.md) |
 | Acquisire sapere, formare competenze, apprendere e continuare dal campo cambiato | [Formazione ed evoluzione](skills/cyber-learning/SKILL.md) |

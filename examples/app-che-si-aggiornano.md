@@ -32,14 +32,22 @@ rete mai visti, file aggiunti, tolti o cambiati. Con un'altra app:
 `--app NOME=CARTELLA`. Le fotografie restano in `.sorveglianza-ai`, nella propria
 cartella utente; contengono i percorsi del computer e non vanno pubblicate.
 
-«Da guardare» non è la prova di un abuso: è una domanda precisa da fare a chi
+Guarda anche i plugin e i programmi che le app scaricano in alcune cartelle note.
+Con `--conserva CARTELLA` tiene una copia di codice e file illeggibili di ogni
+versione: l'aggiornamento cancella quella di prima, e un'analisi può arrivare
+dopo. Occupa spazio (circa 830 MB nella nostra prova). Con `--rapporto CARTELLA`
+scrive un testo quando qualcosa cambia, utile se lo avvia il computer da solo.
+
+«Da guardare» segna contenuti illeggibili, indirizzi mai visti, app sparite e file
+non più leggibili. Non è la prova di un abuso: è una domanda precisa da fare a chi
 produce l'app. «Nessuna differenza» descrive i file, non il comportamento.
 
 Restano fuori ciò che un'app scarica mentre gira, ciò che accade sui server,
 il codice leggibile che impara a fare cose nuove (si vede solo che è cambiato) e
 dati cifrati travestiti con l'inizio di un formato noto. Provato su Windows e con
 app costruite per la prova, compreso un blocco cifrato di 191.337 byte aggiunto
-dentro un archivio. Non provato sul pacchetto del caso, né su Mac.
+dentro un archivio. Non provato sul pacchetto del caso, né su Mac. Per ciò che
+resta fuori c'è la competenza [Dove lo sguardo si ferma](../skills/cyber-observation-limits/SKILL.md).
 
 ### Il lavoro consegnato
 
@@ -82,7 +90,9 @@ python tools/sorveglia.py --lang en
 ```
 
 The first run takes a picture of the AI apps it finds. After an update, the same
-command reports what appeared. "Look at this" is not proof of abuse: it is a
+command reports what appeared. It also watches some folders where apps download
+plugins and programs; `--conserva FOLDER` keeps a copy of code and unreadable files
+of every version. "Look at this" is not proof of abuse: it is a
 precise question for the vendor. "No difference" describes files, not behaviour.
 It does not see what an app downloads while running or what happens on servers,
 and encrypted data disguised with a known file header can pass. Tested on Windows

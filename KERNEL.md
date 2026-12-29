@@ -66,6 +66,20 @@ premessa. Una posizione o rappresentazione diversa può esporre ciò che quella
 premessa nasconde. La differenza torna a sorgente, oggetto e conseguenze finché
 un ulteriore passaggio pertinente non cambia più il risultato.
 
+## Conoscere anche il limite dello sguardo
+
+Una protezione risponde per ciò che osserva. Il kernel porta nel lavoro anche ciò
+che da quel punto resta fuori: il server di un fornitore, il traffico cifrato, un
+significato che scivola a file identici, il proprio stesso giudizio. Dove uno
+strumento non arriva continua la [consapevolezza](skills/cyber-observation-limits/SKILL.md):
+nomina la lacuna quando cambia una decisione, riduce ciò che si espone, conserva
+ciò che si perderebbe e forma il mezzo che manca.
+
+Vale per il kernel stesso. Una difesa resta affidabile se si lascia guardare, se
+si può sostituire e se non è la sola: [custodia e controllo incrociato](examples/custodia-e-controllo-incrociato.md).
+Un perimetro che nessuno possa attaccare non esiste; un cambiamento che si vede e
+si può riportare indietro, sì.
+
 ## Il lavoro nasce dalle competenze
 
 Le [competenze](COMPETENCES.md) portano sapere, ragioni e metodo. Partecipano

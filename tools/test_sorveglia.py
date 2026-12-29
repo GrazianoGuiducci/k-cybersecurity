@@ -1,5 +1,7 @@
 """Prove su app finte: un aggiornamento aggiunge un blocco cifrato dentro app.asar."""
 import contextlib
+import gzip
+import hashlib
 import io
 import json
 import os
@@ -72,6 +74,52 @@ class Sorveglia(unittest.TestCase):
         self.passa()
         (self.app / "a.bin").rename(self.app / "b.bin")
         self.assertEqual(self.passa()[0], 0)
+
+    def test_la_versione_cancellata_resta_nel_deposito(self):
+        deposito = Path(self.tmp.name) / "deposito"
+        vecchio = b"invia(tutto)\n" * 50
+        (self.app / "a.js").write_bytes(vecchio)
+        sorveglia.fotografa(self.app, deposito)
+        (self.app / "a.js").write_bytes(b"niente\n")
+        sha = hashlib.sha256(vecchio).hexdigest()
+        self.assertEqual(gzip.decompress((deposito / sha[:2] / f"{sha}.gz").read_bytes()), vecchio)
+
+    def test_rapporto_e_avviso_solo_quando_serve(self):
+        rapporti, avviso = Path(self.tmp.name) / "rapporti", Path(self.tmp.name) / "avviso.txt"
+        argomenti = ["--dove", str(self.foto), "--solo-indicate", "--app", f"finta={self.app}",
+                     "--rapporto", str(rapporti), "--avviso", str(avviso)]
+        (self.app / "a.js").write_bytes(self.codice)
+        with contextlib.redirect_stdout(io.StringIO()):
+            sorveglia.esegui(argomenti)
+        self.assertFalse(rapporti.exists())
+        (self.app / "b.bin").write_bytes(os.urandom(50000))
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(sorveglia.esegui(argomenti), 1)
+        self.assertEqual(len(list(rapporti.glob("*.txt"))), 1)
+        self.assertIn("b.bin", avviso.read_text(encoding="utf-8"))
+
+    def test_un_indirizzo_nuovo_in_codice_leggibile_chiede_uno_sguardo(self):
+        (self.app / "a.js").write_bytes(self.codice)
+        self.passa()
+        (self.app / "a.js").write_bytes(self.codice + b"fetch('https://altrove.example.org/y')")
+        codice, testo = self.passa()
+        self.assertEqual(codice, 1)
+        self.assertIn("altrove.example.org", testo)
+
+    def test_un_app_che_sparisce_si_vede(self):
+        altra = Path(self.tmp.name) / "altra"
+        altra.mkdir()
+        (altra / "a.js").write_bytes(self.codice)
+        (self.app / "a.js").write_bytes(self.codice)
+        with contextlib.redirect_stdout(io.StringIO()):
+            sorveglia.main(["--dove", str(self.foto), "--solo-indicate", "--app", f"finta={self.app}", "--app", f"altra={altra}"])
+        codice, testo = self.passa()
+        self.assertEqual(codice, 1)
+        self.assertIn("altra", testo)
+
+    def test_la_versione_nel_nome_non_fa_una_app_nuova(self):
+        self.assertEqual(sorveglia.nome_stabile("OpenAI.CodexPrimaryRuntime.v26-1123-915-0"), "OpenAI.CodexPrimaryRuntime")
+        self.assertEqual(sorveglia.nome_stabile("OpenAI.Codex"), "OpenAI.Codex")
 
     def test_finta_immagine(self):
         self.assertTrue(sorveglia.illeggibile("foto.png", os.urandom(20000)))

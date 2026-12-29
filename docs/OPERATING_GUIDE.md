@@ -139,3 +139,7 @@ Security preserves the conditions that allow people and systems to understand, o
 Knowledge of a system can reveal protective possibilities before an incident or gap is recognized. Work with responsible owners to develop observation, design, defense and recovery capabilities. In systems that delegate tasks, protect relationships between information as well: individually permitted contributions may become sensitive when correlated with one another or metadata. Distinguish forming a delegation from technical enforcement of access, destinations and data egress. Minimization does not establish anonymity; the model alone is not the security boundary.
 
 [Illustrative case](../examples/delegazione-e-conoscenza.md).
+
+## Keep watch over what steers the AI, know where the view stops
+
+[Custody and cross-check](../examples/custodia-e-controllo-incrociato.md#english) shows how to notice when instructions, memories and automatic programs change, and how to have one AI examined by another company’s. [Observation limits](../skills/cyber-observation-limits/SKILL.md#in-english) brings into the work what no local tool can see. [Simple defences](DIFESE_SEMPLICI.md#english) collects what anyone can do.

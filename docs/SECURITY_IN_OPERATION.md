@@ -10,6 +10,11 @@ Dopo un aggiornamento di un'app AI guarda che cosa è comparso nei file con
 [`tools/sorveglia.py`](../tools/sorveglia.py). Nel lavoro consegnato o inviato,
 nomina ciò che differisce dalla richiesta. [Caso e limiti](../examples/app-che-si-aggiornano.md).
 
+Anche ciò che guida l'AI può cambiare: [`tools/custodia.py`](../tools/custodia.py) mostra
+istruzioni, memorie, hook e collegamenti modificati, e il sì è della persona.
+Prima che un'altra AI legga dei file, togli le chiavi. Dove questi mezzi non
+arrivano, continua la [consapevolezza del limite](../skills/cyber-observation-limits/SKILL.md).
+
 ## La sicurezza partecipa al lavoro e alla sua evoluzione
 
 La sicurezza dei sistemi AI e la sicurezza attraverso i sistemi AI si alimentano reciprocamente. Un sistema che contribuisce a proteggere persone, dati, infrastrutture, servizi e lavoro deve anche preservare la propria capacità di comprendere, operare e apprendere. La sicurezza partecipa alla formazione delle competenze, delle decisioni e degli strumenti, non soltanto al controllo dei risultati.

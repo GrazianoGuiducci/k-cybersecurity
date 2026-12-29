@@ -1,6 +1,6 @@
 {
   "name": "K-Cybersecurity",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "form": "llm-first-functional-kernel",
   "repository": "https://github.com/GrazianoGuiducci/k-cybersecurity",
   "entry": "BOOT.md",
@@ -14,7 +14,8 @@
     "system-awareness": "skills/cyber-system-awareness/SKILL.md",
     "conceptual-integrity": "skills/cyber-conceptual-integrity/SKILL.md",
     "defense": "skills/cyber-defense/SKILL.md",
-    "learning": "skills/cyber-learning/SKILL.md"
+    "learning": "skills/cyber-learning/SKILL.md",
+    "observation-limits": "skills/cyber-observation-limits/SKILL.md"
   },
   "skill_entry": "skills/k-cybersecurity/SKILL.md",
   "license": "LicenseRef-K-Cybersecurity-Noncommercial-1.0",
@@ -39,5 +40,8 @@
   "input_and_transport_example": "examples/input-e-destinatari-http.md",
   "information_boundary_example": "examples/delegazione-e-conoscenza.md",
   "app_change_example": "examples/app-che-si-aggiornano.md",
-  "app_change_tool": "tools/sorveglia.py"
+  "app_change_tool": "tools/sorveglia.py",
+  "custody_example": "examples/custodia-e-controllo-incrociato.md",
+  "custody_tool": "tools/custodia.py",
+  "simple_defences": "docs/DIFESE_SEMPLICI.md"
 }
