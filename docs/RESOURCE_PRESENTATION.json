@@ -161,8 +161,8 @@
       "watch_steps_title": "Come si usa",
       "watch_steps": [
         "Installare Python 3.9 o successivo, da python.org.",
-        "Scaricare il file sorveglia.py con il pulsante qui sotto.",
-        "Aprire il terminale nella cartella del file e scrivere: python sorveglia.py",
+        "Scaricare lo strumento con il pulsante qui sotto ed estrarre i file.",
+        "Nella cartella estratta aprire il terminale (su Windows: clic destro, «Apri nel terminale») e scrivere: python sorveglia.py",
         "Dopo un aggiornamento di un’app AI, ripetere lo stesso comando."
       ],
       "watch_reading_title": "Come si legge il risultato",
@@ -171,9 +171,9 @@
         "«DA GUARDARE»: è comparso un contenuto che non si può leggere. Non è la prova di un abuso: è una domanda precisa da fare a chi produce l’app."
       ],
       "watch_limits": "Legge soltanto e non invia nulla in rete. Vede i file: non ciò che un’app scarica mentre gira, né ciò che accade sui server. Dati cifrati travestiti da un formato noto possono passare. È provato su Windows, non ancora su Mac. Aiuta a vedere e non è un antivirus.",
-      "watch_download": "Scaricare sorveglia.py",
+      "watch_download": "Scaricare lo strumento (.zip)",
       "watch_source": "Leggere il codice e il caso",
-      "watch_hash": "Impronta SHA-256 del file, per controllare che sia quello"
+      "watch_hash": "Impronta SHA-256 di sorveglia.py, per controllare che sia quello"
     },
     "en": {
       "route": "/resources/k-cybersecurity/",
@@ -327,8 +327,8 @@
       "watch_steps_title": "How to use it",
       "watch_steps": [
         "Install Python 3.9 or later from python.org.",
-        "Download sorveglia.py with the button below.",
-        "Open a terminal in the file’s folder and type: python sorveglia.py --lang en",
+        "Download the tool with the button below and extract the files.",
+        "In the extracted folder open a terminal (on Windows: right click, “Open in Terminal”) and type: python sorveglia.py --lang en",
         "After an AI app updates, run the same command again."
       ],
       "watch_reading_title": "How to read the result",
@@ -337,9 +337,9 @@
         "“LOOK AT THIS”: unreadable content appeared. It is not proof of abuse: it is a precise question to put to the vendor."
       ],
       "watch_limits": "It only reads and sends nothing over the network. It sees files: not what an app downloads while running, nor what happens on servers. Encrypted data disguised as a known format can pass. It is tested on Windows, not yet on Mac. It helps you see and is not an antivirus.",
-      "watch_download": "Download sorveglia.py",
+      "watch_download": "Download the tool (.zip)",
       "watch_source": "Read the code and the case",
-      "watch_hash": "SHA-256 of the file, to check it is the right one"
+      "watch_hash": "SHA-256 of sorveglia.py, to check it is the right one"
     }
   }
 }
