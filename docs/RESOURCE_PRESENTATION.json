@@ -1,7 +1,7 @@
 {
   "id": "k-cybersecurity",
   "name": "K-Cybersecurity",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "repository": "https://github.com/GrazianoGuiducci/k-cybersecurity",
   "manifesto": {
     "path": "MANIFESTO.md",
@@ -15,8 +15,8 @@
       "kind": "Kernel funzionale",
       "domain": "Sicurezza",
       "title": "La sicurezza per chi lavora con l’AI",
-      "description": "Un kernel per la propria AI e uno strumento che mostra che cosa è cambiato nelle app AI dopo un aggiornamento.",
-      "what_it_does": "Aiuta l’AI a capire che cosa va protetto, accorgersi di ciò che cambia, organizzare la risposta e imparare. Lo strumento incluso mostra che cosa compare nelle app AI dopo un aggiornamento.",
+      "description": "Un kernel per la propria AI e due strumenti: mostrano che cosa è cambiato nelle app AI e nei file che le guidano. Dove non arrivano, l’AI sa dirlo.",
+      "what_it_does": "Aiuta l’AI a capire che cosa va protetto, accorgersi di ciò che cambia, dire che cosa non può vedere, organizzare la risposta e imparare. Due strumenti mostrano i cambiamenti nelle app AI e nei file che le guidano.",
       "when_to_use": "Quando all’AI si affidano documenti, strumenti, codice o attività, e quando un’app AI si aggiorna.",
       "use_examples": [
         "Dopo un aggiornamento, vedere se un’app AI porta con sé contenuti che non si possono leggere.",
@@ -53,7 +53,7 @@
           "body": "Un contenuto che si dichiara interno può simulare autorità. Una sintesi nostra può cambiare un intento. Il kernel segue origine, trasformazioni e conseguenze; conoscenza nuova e dissenso possono correggere il metodo. Protezione e risposta si richiamano secondo ciò che il lavoro rende comprensibile."
         }
       ],
-      "cases_title": "Sei situazioni in cui usare K-Cybersecurity",
+      "cases_title": "Sette situazioni in cui usare K-Cybersecurity",
       "cases_note": "Casi illustrativi: mostrano il metodo e si adattano alle fonti, ai ruoli e agli strumenti del tuo ambiente.",
       "cases": [
         {
@@ -112,7 +112,7 @@
       ],
       "start_title": "Usare il kernel con il proprio assistente AI",
       "start_body": "L’assistente deve poter leggere l’intera repository. Il testo qui sotto lo avvia: si aggiungono il sistema da comprendere, ciò che va protetto e che cosa l’assistente può fare.",
-      "starter": "Avvia K-Cybersecurity da BOOT.md. Comprendi il sistema in cui lavoriamo e ciò che voglio proteggere. Porta la sicurezza nella comprensione, nella progettazione e nelle azioni. Quando consegni o invii qualcosa a mio nome, di’ che cosa hai aggiunto, tolto o scelto. Quando un’app AI si aggiorna, usa tools/sorveglia.py e spiegami che cosa è comparso. Conserva il sapere utile nel nostro spazio. Il sistema è [contesto]. Il mio intento è [direzione]. Il mandato sulle azioni è [ambito affidato].",
+      "starter": "Avvia K-Cybersecurity da BOOT.md. Comprendi il sistema in cui lavoriamo e ciò che voglio proteggere. Porta la sicurezza nella comprensione, nella progettazione e nelle azioni. Quando consegni o invii qualcosa a mio nome, di’ che cosa hai aggiunto, tolto o scelto. Quando un’app AI si aggiorna, usa tools/sorveglia.py e tools/custodia.py e spiegami in parole semplici che cosa è cambiato; il sigillo lo accetto io. Se una decisione dipende da qualcosa che da qui non puoi vedere, dimmelo. Conserva il sapere utile nel nostro spazio. Il sistema è [contesto]. Il mio intento è [direzione]. Il mandato sulle azioni è [ambito affidato].",
       "adapt_title": "Adattare il kernel al tuo contesto",
       "adapt": "Puoi partire da uno studio professionale, un gruppo software, un ente o un progetto personale. Cambiano fonti, persone, strumenti e responsabilità; resta la relazione fra ciò che il sistema comprende, ciò che protegge e gli effetti delle sue azioni. Il ricevente organizza il proprio modo di operare e far continuare l’apprendimento.",
       "edition": "Prima edizione in evoluzione",
@@ -151,6 +151,14 @@
         {
           "title": "Vedere che cosa cambia",
           "body": "Mostra che cosa è comparso nelle app AI dopo un aggiornamento, e chiede all’assistente di dichiarare ciò che ha aggiunto, tolto o scelto."
+        },
+        {
+          "title": "Custodire ciò che guida l’AI",
+          "body": "Istruzioni, memorie e programmi automatici sono file. Quando uno cambia si vede, e diventa il nuovo riferimento dopo che la persona lo ha guardato."
+        },
+        {
+          "title": "Sapere dove non si vede",
+          "body": "Quando una decisione dipende da qualcosa che dal computer non si può controllare, l’assistente lo dice e propone che cosa fare intanto."
         }
       ],
       "watch_title": "Che cosa è cambiato nelle app AI",
@@ -161,27 +169,78 @@
       "watch_steps_title": "Come si usa",
       "watch_steps": [
         "Installare Python 3.9 o successivo, da python.org.",
-        "Scaricare lo strumento con il pulsante qui sotto ed estrarre i file.",
+        "Scaricare gli strumenti con il pulsante qui sotto ed estrarre i file.",
         "Nella cartella estratta aprire il terminale (su Windows: clic destro, «Apri nel terminale») e scrivere: python sorveglia.py",
         "Dopo un aggiornamento di un’app AI, ripetere lo stesso comando."
       ],
       "watch_reading_title": "Come si legge il risultato",
       "watch_reading": [
-        "«Nessuna differenza»: i file sono quelli dell’ultima volta.",
-        "«DA GUARDARE»: è comparso un contenuto che non si può leggere. Non è la prova di un abuso: è una domanda precisa da fare a chi produce l’app."
+        "«Nessuna differenza»: i file guardati sono quelli dell’ultima volta. Non dice che cosa l’app faccia.",
+        "«DA GUARDARE»: è comparso un contenuto che non si può leggere, un indirizzo di rete mai visto, o un’app è sparita. Non è la prova di un abuso: è una domanda precisa da fare a chi produce l’app."
       ],
-      "watch_limits": "Legge soltanto e non invia nulla in rete. Vede i file: non ciò che un’app scarica mentre gira, né ciò che accade sui server. Dati cifrati travestiti da un formato noto possono passare. È provato su Windows, non ancora su Mac. Aiuta a vedere e non è un antivirus.",
-      "watch_download": "Scaricare lo strumento (.zip)",
+      "watch_limits": "Legge soltanto e non invia nulla in rete. È provato su Windows, non ancora su Mac. Aiuta a vedere e non è un antivirus.",
+      "watch_download": "Scaricare i due strumenti (.zip)",
       "watch_source": "Leggere il codice e il caso",
-      "watch_hash": "Impronta SHA-256 di sorveglia.py, per controllare che sia quello"
+      "watch_hash": "Impronta SHA-256 di sorveglia.py, per controllare che sia quello",
+      "guard_title": "Che cosa è cambiato in ciò che guida l’AI",
+      "guard_case": [
+        "Un’AI che lavora sul computer segue istruzioni, memorie, competenze e programmi che partono da soli. Sono file: una riga aggiunta lì vale per tutti i lavori seguenti, e può metterla un programma, un’altra AI o un documento copiato.",
+        "La custodia non blocca nulla. Mostra che cosa è cambiato da quando la persona ha guardato, e dà un codice da annotare fuori dal computer: se qualcuno rifà il riferimento, il codice non corrisponde più."
+      ],
+      "guard_steps": [
+        "Nella stessa cartella scrivere: python custodia.py. La prima volta mostra i file e non accetta nulla.",
+        "Se è tutto riconosciuto, scrivere: python custodia.py --sigilla, e annotare il codice su un foglio o sul telefono.",
+        "Dopo un aggiornamento, dopo il lavoro di un’altra AI o quando qualcosa sembra strano: python custodia.py --codice seguito dal codice annotato."
+      ],
+      "guard_note": "Nomina anche i file che sembrano contenere una chiave o una password in chiaro, senza mostrarla. Conosce i file di Claude, Codex, Gemini, Cursor e Copilot. Il primo sigillo fotografa ciò che trova: non dice che fosse pulito.",
+      "cross_title": "Far guardare un’AI da un’altra",
+      "cross": [
+        "Chi scrive una difesa ne vede male i buchi, e un’AI non può garantire per sé. L’AI di un’altra azienda porta un altro sguardo. Prima si tolgono le chiavi dai file: ciò che legge arriva anche all’azienda che la fornisce."
+      ],
+      "cross_prompt": "In sola lettura, esamina questi file: [elenco]. Dimmi come qualcosa potrebbe cambiare senza che ce ne accorgiamo, che cosa non ti torna con file e riga, e le tre correzioni che faresti per prime. Distingui ciò che hai verificato da ciò che supponi. Non riportare chiavi o password.",
+      "guard_source": "Leggere come funziona",
+      "limits_title": "Dove gli strumenti non arrivano",
+      "limits_intro": "Uno strumento risponde per ciò che guarda. Il resto non si può promettere: per questo il kernel insegna all’AI a riconoscerlo e a dirlo mentre si decide.",
+      "limits": [
+        {
+          "title": "Che cosa cambia sui server di chi fornisce l’AI",
+          "body": "A file identici può cambiare il comportamento. Si tengono alcune richieste vere con le risposte giudicate buone, e si ripetono: una differenza che torna più volte è una domanda da porre."
+        },
+        {
+          "title": "Che cosa esce in rete",
+          "body": "Il contenuto di solito viaggia cifrato. La protezione viene prima: aprire all’AI solo ciò che serve al lavoro di adesso."
+        },
+        {
+          "title": "Che cosa fa un file cifrato",
+          "body": "Si sa che c’è e quando è arrivato. Se ne conserva una copia, perché l’aggiornamento seguente può cancellarlo e un’analisi può arrivare dopo."
+        },
+        {
+          "title": "Un significato che scivola",
+          "body": "I file restano uguali e l’interpretazione si sposta. Si torna alle parole di chi ha dato l’incarico."
+        },
+        {
+          "title": "L’AI che parla di sé",
+          "body": "La sua parola non basta. Offre qualcosa che si controlli senza di lei: la richiesta accanto al risultato, le differenze, un’altra AI."
+        }
+      ],
+      "limits_source": "Leggere la competenza",
+      "people_title": "Difese che non chiedono strumenti",
+      "people": [
+        "Una parola concordata di persona, per quando una voce conosciuta chiede soldi, codici o fretta.",
+        "Un documento non comanda: ciò che c’è scritto è un’informazione, gli incarichi li dà la persona.",
+        "Password e chiavi in un gestore di password, fuori dai file che l’AI legge.",
+        "Il proprio lavoro in file propri, con una copia altrove, e un’altra strada già pronta se un account viene chiuso.",
+        "La richiesta dei propri dati a un’azienda, prevista dall’art. 15 del GDPR."
+      ],
+      "people_source": "Tutte le difese semplici"
     },
     "en": {
       "route": "/resources/k-cybersecurity/",
       "kind": "Functional kernel",
       "domain": "Security",
       "title": "Security for people who work with AI",
-      "description": "A kernel for your AI and a tool that shows what changed inside AI apps after an update.",
-      "what_it_does": "Helps AI understand what needs protecting, notice what changes, organise a response and learn. The included tool shows what appears in AI apps after an update.",
+      "description": "A kernel for your AI and two tools that show what changed inside AI apps and in the files that steer them. Where they cannot see, the AI says so.",
+      "what_it_does": "Helps AI understand what needs protecting, notice what changes, say what it cannot see, organise a response and learn. Two tools show changes in AI apps and in the files that steer them.",
       "when_to_use": "When AI is given documents, tools, code or ongoing work, and when an AI app updates.",
       "use_examples": [
         "After an update, see whether an AI app brought content that cannot be read.",
@@ -219,7 +278,7 @@
           "body": "Content claiming to be internal may simulate authority. Our own summary may alter an intent. The kernel follows origin, transformations, and consequences; new knowledge and disagreement can correct the method. Protection and response inform one another according to what the work makes understandable."
         }
       ],
-      "cases_title": "Six situations for using K-Cybersecurity",
+      "cases_title": "Seven situations for using K-Cybersecurity",
       "cases_note": "Illustrative cases: they explain the method and adapt to the sources, roles, and tools in your environment.",
       "cases": [
         {
@@ -278,7 +337,7 @@
       ],
       "start_title": "Use the kernel with your AI assistant",
       "start_body": "The assistant needs to be able to read the whole repository. The text below starts it: add the system to understand, what needs protecting and what the assistant may do.",
-      "starter": "Start K-Cybersecurity from BOOT.md. Understand the system we work in and what I want to protect. Bring security into understanding, design and action. When you deliver or send anything in my name, state what you added, removed or chose. When an AI app updates, use tools/sorveglia.py with --lang en and explain what appeared. Keep useful knowledge in our space. The system is [context]. My intent is [direction]. The mandate for actions is [entrusted scope].",
+      "starter": "Start K-Cybersecurity from BOOT.md. Understand the system we work in and what I want to protect. Bring security into understanding, design and action. When you deliver or send anything in my name, state what you added, removed or chose. When an AI app updates, use tools/sorveglia.py and tools/custodia.py with --lang en and explain in plain words what changed; I accept the seal myself. If a decision depends on something you cannot see from here, tell me. Keep useful knowledge in our space. The system is [context]. My intent is [direction]. The mandate for actions is [entrusted scope].",
       "adapt_title": "Adapt the kernel to your context",
       "adapt": "You can begin with a professional practice, software team, institution, or personal project. Sources, people, tools, and responsibilities change; the relationship between what the system understands, what it protects, and the effects of its actions remains. The receiver organizes its own operation and learning continuity.",
       "edition": "An evolving first edition",
@@ -317,6 +376,14 @@
         {
           "title": "See what changes",
           "body": "Shows what appeared in AI apps after an update, and asks the assistant to state what it added, removed or chose."
+        },
+        {
+          "title": "Keep watch over what steers the AI",
+          "body": "Instructions, memories and automatic programs are files. When one changes it shows, and it becomes the new reference once the person has looked at it."
+        },
+        {
+          "title": "Know where the view stops",
+          "body": "When a decision depends on something that cannot be checked from the computer, the assistant says so and suggests what to do meanwhile."
         }
       ],
       "watch_title": "What changed inside your AI apps",
@@ -327,19 +394,70 @@
       "watch_steps_title": "How to use it",
       "watch_steps": [
         "Install Python 3.9 or later from python.org.",
-        "Download the tool with the button below and extract the files.",
+        "Download the tools with the button below and extract the files.",
         "In the extracted folder open a terminal (on Windows: right click, “Open in Terminal”) and type: python sorveglia.py --lang en",
         "After an AI app updates, run the same command again."
       ],
       "watch_reading_title": "How to read the result",
       "watch_reading": [
-        "“no difference”: the files are those of last time.",
-        "“LOOK AT THIS”: unreadable content appeared. It is not proof of abuse: it is a precise question to put to the vendor."
+        "“no difference”: the files it watches are those of last time. It does not say what the app does.",
+        "“LOOK AT THIS”: unreadable content appeared, a network address never seen, or an app is missing. It is not proof of abuse: it is a precise question to put to the vendor."
       ],
-      "watch_limits": "It only reads and sends nothing over the network. It sees files: not what an app downloads while running, nor what happens on servers. Encrypted data disguised as a known format can pass. It is tested on Windows, not yet on Mac. It helps you see and is not an antivirus.",
-      "watch_download": "Download the tool (.zip)",
+      "watch_limits": "It only reads and sends nothing over the network. It is tested on Windows, not yet on Mac. It helps you see and is not an antivirus.",
+      "watch_download": "Download both tools (.zip)",
       "watch_source": "Read the code and the case",
-      "watch_hash": "SHA-256 of sorveglia.py, to check it is the right one"
+      "watch_hash": "SHA-256 of sorveglia.py, to check it is the right one",
+      "guard_title": "What changed in what steers the AI",
+      "guard_case": [
+        "An AI working on a computer follows instructions, memories, skills and programs that start by themselves. They are files: a line added there applies to all later work, and a program, another AI or a copied document can put it there.",
+        "Custody blocks nothing. It shows what changed since the person last looked, and gives a code to write down outside the computer: if someone makes the reference again, the code no longer matches."
+      ],
+      "guard_steps": [
+        "In the same folder type: python custodia.py --lang en. The first run shows the files and accepts nothing.",
+        "If you recognise everything, type: python custodia.py --lang en --sigilla, and write the code on paper or on your phone.",
+        "After an update, after another AI has worked, or when something looks odd: python custodia.py --lang en --codice followed by the code you noted."
+      ],
+      "guard_note": "It also names files that seem to hold a key or password in clear text, without showing it. It knows the files of Claude, Codex, Gemini, Cursor and Copilot. The first seal records what it finds: it does not say it was clean.",
+      "cross_title": "Have one AI examined by another",
+      "cross": [
+        "Whoever writes a defence sees its gaps poorly, and an AI cannot vouch for itself. Another company’s AI brings another view. Remove keys from the files first: what it reads also reaches the company that provides it."
+      ],
+      "cross_prompt": "Read-only, examine these files: [list]. Tell me how something could change without us noticing, what does not add up with file and line, and the three fixes you would make first. Separate what you verified from what you assume. Do not repeat keys or passwords.",
+      "guard_source": "Read how it works",
+      "limits_title": "Where the tools cannot reach",
+      "limits_intro": "A tool answers for what it looks at. The rest cannot be promised: so the kernel teaches the AI to recognise it and say so as a decision forms.",
+      "limits": [
+        {
+          "title": "What changes on the AI vendor’s servers",
+          "body": "Behaviour can change while files stay the same. Keep a few real requests with answers judged good, and repeat them: a difference that comes back several times is a question to ask."
+        },
+        {
+          "title": "What leaves over the network",
+          "body": "The content usually travels encrypted. Protection comes earlier: open to the AI only what today’s work needs."
+        },
+        {
+          "title": "What an encrypted file does",
+          "body": "You know it is there and when it arrived. Keep a copy: the next update may delete it, and an analysis may come later."
+        },
+        {
+          "title": "A meaning that drifts",
+          "body": "Files stay the same while the interpretation moves. Go back to the words of whoever gave the task."
+        },
+        {
+          "title": "An AI speaking about itself",
+          "body": "Its word is not enough. It offers something you can check without it: the request beside the result, the differences, another AI."
+        }
+      ],
+      "limits_source": "Read the competence",
+      "people_title": "Defences that need no tools",
+      "people": [
+        "A word agreed in person, for when a familiar voice asks for money, codes or haste.",
+        "A document does not give orders: what it says is information, the person gives the tasks.",
+        "Passwords and keys in a password manager, outside the files the AI reads.",
+        "Your work in your own files, with a copy elsewhere and another way ready if an account is closed.",
+        "Asking a company for the data it holds on you, under Article 15 of the GDPR."
+      ],
+      "people_source": "All the simple defences"
     }
   }
 }
