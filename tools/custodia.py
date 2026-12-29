@@ -55,7 +55,7 @@ SALTA = {"__pycache__", ".git", "node_modules"}
 CHIAVE = re.compile(
     rb"""(?:TOKEN|API_?KEY|SECRET|PASSWORD|PASSWD)\w*["']?\s*[=:]\s*["']?(?=[A-Za-z_\-./+]*\d)[A-Za-z0-9_\-./+]{12,}"""
     rb"""|\s-pw\s+\S{6,}|sshpass\s+-p\s*\S{6,}|\bsk-[A-Za-z0-9_\-]{16,}|\bgh[opsu]_[A-Za-z0-9]{20,}"""
-    rb"""|BEGIN [A-Z ]*PRIVATE KEY""", re.I)
+    rb"""|PASSW\w*[ "'`*]*[=:][ "'`*]*[^\s"'`*]{6,}["'`*]*\s*$|BEGIN [A-Z ]*PRIVATE KEY""", re.I | re.M)
 
 TESTI = {
     "it": {
@@ -64,10 +64,12 @@ TESTI = {
         "sigillato": "Sigillati {n} file.",
         "codice": "Codice del sigillo: {c}",
         "annota": "Annotalo FUORI da questo computer (un foglio, il telefono).",
-        "confronta": "È quello che hai annotato? Se è diverso, qualcuno ha rifatto il sigillo.",
+        "confronta": "È quello che hai annotato? Se è diverso, ricontrolla di averlo copiato bene: poi, qualcuno ha rifatto il sigillo.",
         "diverso": "ESITO INDETERMINATO: il sigillo su questo computer NON è quello che hai annotato.",
         "uguale": "Il codice corrisponde a quello annotato.",
-        "come": "Tutto come al sigillo ({n} file).",
+        "come": "Tutto come al sigillo ({n} file).", "come_letti": "Nessuna differenza nei {n} file letti.",
+        "mancati": "ESITO INCOMPLETO, non si riesce a leggere: {n}",
+        "rovinata": "(righe non mostrate: la copia per il confronto è stata cambiata)",
         "CAMBIATI": "CAMBIATI", "COMPARSI": "COMPARSI", "SPARITI": "SPARITI",
         "altre": "… e altre {n} righe", "altri": "… e altri {n}",
         "coperto": "(righe non mostrate: il file sembra contenere una chiave)",
@@ -81,10 +83,12 @@ TESTI = {
         "sigillato": "Sealed {n} files.",
         "codice": "Seal code: {c}",
         "annota": "Write it down OUTSIDE this computer (paper, phone).",
-        "confronta": "Is it the one you wrote down? If not, someone made the seal again.",
+        "confronta": "Is it the one you wrote down? If not, check you copied it well: then, someone made the seal again.",
         "diverso": "UNDETERMINED: the seal on this computer is NOT the one you wrote down.",
         "uguale": "The code matches the one you wrote down.",
-        "come": "Everything matches the seal ({n} files).",
+        "come": "Everything matches the seal ({n} files).", "come_letti": "No difference in the {n} files read.",
+        "mancati": "INCOMPLETE, could not read: {n}",
+        "rovinata": "(lines not shown: the copy used to compare was changed)",
         "CAMBIATI": "CHANGED", "COMPARSI": "APPEARED", "SPARITI": "GONE",
         "altre": "… and {n} more lines", "altri": "… and {n} more",
         "coperto": "(lines not shown: the file seems to contain a key)",
@@ -101,9 +105,9 @@ def apri(percorso: str) -> Path:
 
 def voci(progetti) -> list:
     """(percorso, chiave) dei file e delle cartelle da guardare, se esistono."""
-    modelli = list(CASA) + [f"{Path(p).resolve().as_posix()}/{m}" for p in progetti for m in PROGETTO]
-    trovate = []
-    for modello in modelli:
+    # Il percorso di un progetto si usa com'è: può contenere # o $.
+    trovate = [(Path(p) / m, "") for p in progetti for m in PROGETTO if (Path(p) / m).exists()]
+    for modello in CASA:
         percorso, _, chiave = modello.partition("#")
         p = apri(percorso)
         if "$" in str(p):
@@ -136,15 +140,16 @@ def nome_breve(p: Path) -> str:
         return p.resolve().as_posix()
 
 
-def raccogli(progetti) -> dict:
-    """{nome: contenuto guardato} di tutto ciò che guida le AI."""
-    trovati = {}
+def raccogli(progetti) -> tuple:
+    """({nome: contenuto guardato}, nomi che non si riescono a leggere)."""
+    trovati, mancati = {}, []
+    mancati += [p for p in progetti if not Path(p).is_dir()]
     for radice, chiave in voci(progetti):
         if radice.is_file():
             file = [radice]
         else:
             file = []
-            for cartella, sotto, nomi in os.walk(radice):
+            for cartella, sotto, nomi in os.walk(radice, onerror=lambda e: mancati.append(nome_breve(Path(e.filename)))):
                 sotto[:] = [s for s in sotto if s not in SALTA]
                 file += [Path(cartella) / n for n in nomi]
         for p in file:
@@ -152,8 +157,8 @@ def raccogli(progetti) -> dict:
             try:
                 trovati[nome] = leggi(p, chiave)
             except OSError:
-                trovati[nome] = b"\0non leggibile"
-    return trovati
+                mancati.append(nome)
+    return trovati, sorted(set(mancati))
 
 
 def codice(testo: str) -> str:
@@ -172,6 +177,15 @@ def righe_cambiate(prima: bytes, dopo: bytes, testi: dict, massimo: int = 10) ->
     return righe[:massimo] + ([testi["altre"].format(n=len(righe) - massimo)] if len(righe) > massimo else [])
 
 
+def segnala_mancati(mancati: list, testi: dict) -> None:
+    if mancati:
+        print("\n" + testi["mancati"].format(n=len(mancati)))
+        for n in mancati[:30]:
+            print(f"  {n}")
+        if len(mancati) > 30:
+            print("  " + testi["altri"].format(n=len(mancati) - 30))
+
+
 def segnala_chiavi(ora: dict, testi: dict) -> None:
     con_chiave = sorted(n for n, d in ora.items() if len(d) < 2_000_000 and CHIAVE.search(d))
     if con_chiave:
@@ -188,6 +202,8 @@ def main(argv=None) -> int:
     ap.add_argument("--sigilla", "--seal", action="store_true")
     ap.add_argument("--codice", "--code", metavar="XXXX-XXXX-XXXX-XXXX")
     ap.add_argument("--progetto", "--project", action="append", default=[], metavar="CARTELLA")
+    ap.add_argument("--senza-righe", "--no-lines", action="store_true", dest="senza_righe",
+                    help="con --sigilla: nessuna copia dei testi, si vedono solo i nomi / no text copies, names only")
     ap.add_argument("--dove", default=str(Path.home() / ".sorveglianza-ai" / "custodia"))
     ap.add_argument("--lang", choices=("it", "en"), default="it")
     args = ap.parse_args(argv)
@@ -200,28 +216,31 @@ def main(argv=None) -> int:
             ap.error(f"--progetto: {p}")
 
     sigillo = dove / "sigillo.json"
-    testo = sigillo.read_text(encoding="utf-8") if sigillo.is_file() else ""
+    testo = sigillo.read_bytes().decode("utf-8") if sigillo.is_file() else ""
     prima = json.loads(testo) if testo else {"progetti": [], "file": {}}
     # I progetti scelti fanno parte del sigillo: toglierne uno cambia il codice.
     progetti = sorted(set(prima["progetti"]) | {Path(p).resolve().as_posix() for p in args.progetto})
-    ora = raccogli(progetti)
+    ora, mancati = raccogli(progetti)
     impronte = {n: hashlib.sha256(d).hexdigest() for n, d in ora.items()}
-    if not ora and not prima["file"]:
+    if not ora and not mancati and not prima["file"]:
         print(testi["niente"])
         return 2
 
     if args.sigilla:
         nuovo = json.dumps({"progetti": progetti, "file": impronte}, sort_keys=True, indent=1, ensure_ascii=False)
+        dove.mkdir(parents=True, exist_ok=True)
+        sigillo.write_bytes(nuovo.encode("utf-8"))
         shutil.rmtree(dove / "copie", ignore_errors=True)
-        (dove / "copie").mkdir(parents=True, exist_ok=True)
-        for n, d in ora.items():
-            if os.path.splitext(n)[1].lower() in CON_COPIA and not CHIAVE.search(d):
-                copia_di(dove, n).write_bytes(d)
-        sigillo.write_text(nuovo, encoding="utf-8", newline="\n")
+        if not args.senza_righe:
+            (dove / "copie").mkdir(parents=True, exist_ok=True)
+            for n, d in ora.items():
+                if os.path.splitext(n)[1].lower() in CON_COPIA and not CHIAVE.search(d):
+                    copia_di(dove, n).write_bytes(d)
         print(testi["sigillato"].format(n=len(ora)))
         segnala_chiavi(ora, testi)
+        segnala_mancati(mancati, testi)
         print("\n" + testi["codice"].format(c=codice(nuovo)) + "\n" + testi["annota"])
-        return 0
+        return 2 if mancati else 0
 
     if not testo:
         print(testi["senza"] + "\n")
@@ -230,6 +249,7 @@ def main(argv=None) -> int:
         if len(ora) > 200:
             print("  " + testi["altri"].format(n=len(ora) - 200))
         segnala_chiavi(ora, testi)
+        segnala_mancati(mancati, testi)
         return 2
 
     mio = codice(testo)
@@ -245,11 +265,12 @@ def main(argv=None) -> int:
     vecchie = prima["file"]
     gruppi = (("CAMBIATI", sorted(n for n in impronte.keys() & vecchie.keys() if impronte[n] != vecchie[n])),
               ("COMPARSI", sorted(impronte.keys() - vecchie.keys())),
-              ("SPARITI", sorted(vecchie.keys() - impronte.keys())))
+              ("SPARITI", sorted(vecchie.keys() - impronte.keys() - set(mancati))))
     if not any(elenco for _, elenco in gruppi):
-        print(testi["come"].format(n=len(ora)))
+        print(testi["come_letti" if mancati else "come"].format(n=len(ora)))
         segnala_chiavi(ora, testi)
-        return 2 if incerto else 0
+        segnala_mancati(mancati, testi)
+        return 2 if incerto or mancati else 0
     for titolo, elenco in gruppi:
         if not elenco:
             continue
@@ -259,15 +280,21 @@ def main(argv=None) -> int:
             copia = copia_di(dove, n)
             if titolo == "CAMBIATI" and copia.is_file():
                 # La versione nuova può contenere una chiave che prima non c'era.
-                righe = ([testi["coperto"]] if CHIAVE.search(ora[n])
-                         else righe_cambiate(copia.read_bytes(), ora[n], testi))
+                vecchia = copia.read_bytes()
+                if CHIAVE.search(ora[n]):
+                    righe = [testi["coperto"]]
+                elif hashlib.sha256(vecchia).hexdigest() != vecchie[n]:
+                    righe = [testi["rovinata"]]
+                else:
+                    righe = righe_cambiate(vecchia, ora[n], testi)
                 for r in righe:
                     print(f"      {r}")
         if len(elenco) > 40:
             print("  " + testi["altri"].format(n=len(elenco) - 40))
     segnala_chiavi(ora, testi)
+    segnala_mancati(mancati, testi)
     print("\n" + testi["dopo"])
-    return 2 if incerto else 1
+    return 2 if incerto or mancati else 1
 
 
 if __name__ == "__main__":

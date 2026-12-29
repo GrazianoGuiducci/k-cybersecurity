@@ -37,12 +37,14 @@ più volte, perché un modello varia da sé. Confronta i fatti: che cosa rifiuta
 omette, aggiunge, cambia rispetto alla richiesta. Una differenza che si ripete è
 una domanda da porre, non una colpa accertata.
 
-**Ciò che esce in rete.** Dal computer si possono vedere gli indirizzi raggiunti;
-il contenuto di solito viaggia cifrato. La protezione sta prima: dare a un'app
+**Ciò che esce in rete.** Con strumenti di rete si possono vedere gli indirizzi
+raggiunti; il contenuto di solito viaggia cifrato. `sorveglia.py` legge soltanto
+gli indirizzi scritti nei file delle app: dove si colleghino davvero non lo vede. La protezione sta prima: dare a un'app
 le sole cartelle e i soli collegamenti che servono al lavoro di adesso, e
 tenere fuori ciò che non deve uscire.
 
-**Un contenuto cifrato.** Si vede che c'è, quando è comparso e quanto pesa. Che
+**Un contenuto che sembra cifrato.** Si vede che c'è, quando lo si è notato e
+quanto pesa; può essere anche solo compresso. Che
 cosa fa lo sa chi ha la chiave. Conservane una copia con data e versione:
 l'aggiornamento successivo può cancellarlo, e un'analisi può arrivare dopo.
 

@@ -9,6 +9,7 @@ import struct
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import sorveglia
 
@@ -120,6 +121,26 @@ class Sorveglia(unittest.TestCase):
     def test_la_versione_nel_nome_non_fa_una_app_nuova(self):
         self.assertEqual(sorveglia.nome_stabile("OpenAI.CodexPrimaryRuntime.v26-1123-915-0"), "OpenAI.CodexPrimaryRuntime")
         self.assertEqual(sorveglia.nome_stabile("OpenAI.Codex"), "OpenAI.Codex")
+
+    def test_il_sigillo_della_custodia_non_e_una_app_sparita(self):
+        (self.foto / "custodia").mkdir(parents=True)
+        (self.foto / "custodia" / "sigillo.json").write_text("{}", encoding="utf-8")
+        (self.app / "a.js").write_bytes(self.codice)
+        self.assertEqual(self.passa()[0], 0)
+        self.assertEqual(self.passa()[0], 0)
+
+    def test_un_file_che_non_si_legge_piu_chiede_uno_sguardo(self):
+        (self.app / "a.js").write_bytes(self.codice)
+        self.passa()
+        vero = sorveglia.fotografa
+        def rotto(radice, deposito=None):
+            foto = vero(radice, deposito)
+            foto["non_letti"] = ["b.js: PermissionError"]
+            return foto
+        with mock.patch.object(sorveglia, "fotografa", rotto):
+            codice, testo = self.passa()
+        self.assertEqual(codice, 1)
+        self.assertIn("b.js", testo)
 
     def test_finta_immagine(self):
         self.assertTrue(sorveglia.illeggibile("foto.png", os.urandom(20000)))

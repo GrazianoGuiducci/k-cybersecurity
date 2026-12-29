@@ -185,14 +185,14 @@
       "guard_title": "Che cosa è cambiato in ciò che guida l’AI",
       "guard_case": [
         "Un’AI che lavora sul computer segue istruzioni, memorie, competenze e programmi che partono da soli. Sono file: una riga aggiunta lì vale per tutti i lavori seguenti, e può metterla un programma, un’altra AI o un documento copiato.",
-        "La custodia non blocca nulla. Mostra che cosa è cambiato da quando la persona ha guardato, e dà un codice da annotare fuori dal computer: se qualcuno rifà il riferimento, il codice non corrisponde più."
+        "La custodia non blocca nulla. Mostra che cosa è cambiato da quando la persona ha guardato, e dà un codice da annotare fuori dal computer: se qualcuno rifà il riferimento con file diversi, il codice non corrisponde più."
       ],
       "guard_steps": [
         "Nella stessa cartella scrivere: python custodia.py. La prima volta mostra i file e non accetta nulla.",
         "Se è tutto riconosciuto, scrivere: python custodia.py --sigilla, e annotare il codice su un foglio o sul telefono.",
         "Dopo un aggiornamento, dopo il lavoro di un’altra AI o quando qualcosa sembra strano: python custodia.py --codice seguito dal codice annotato."
       ],
-      "guard_note": "Nomina anche i file che sembrano contenere una chiave o una password in chiaro, senza mostrarla. Conosce i file di Claude, Codex, Gemini, Cursor e Copilot. Il primo sigillo fotografa ciò che trova: non dice che fosse pulito.",
+      "guard_note": "Nomina anche i file che sembrano contenere una chiave o una password in chiaro, e di quelli non mostra le righe; può non riconoscerne una. «Esito incompleto» vuol dire che un file non si è potuto leggere. Conosce i file di Claude, Codex, Gemini, Cursor e Copilot. Il primo sigillo fotografa ciò che trova: non dice che fosse pulito.",
       "cross_title": "Far guardare un’AI da un’altra",
       "cross": [
         "Chi scrive una difesa ne vede male i buchi, e un’AI non può garantire per sé. L’AI di un’altra azienda porta un altro sguardo. Prima si tolgono le chiavi dai file: ciò che legge arriva anche all’azienda che la fornisce."
@@ -410,14 +410,14 @@
       "guard_title": "What changed in what steers the AI",
       "guard_case": [
         "An AI working on a computer follows instructions, memories, skills and programs that start by themselves. They are files: a line added there applies to all later work, and a program, another AI or a copied document can put it there.",
-        "Custody blocks nothing. It shows what changed since the person last looked, and gives a code to write down outside the computer: if someone makes the reference again, the code no longer matches."
+        "Custody blocks nothing. It shows what changed since the person last looked, and gives a code to write down outside the computer: if someone makes the reference again with different files, the code no longer matches."
       ],
       "guard_steps": [
         "In the same folder type: python custodia.py --lang en. The first run shows the files and accepts nothing.",
         "If you recognise everything, type: python custodia.py --lang en --sigilla, and write the code on paper or on your phone.",
         "After an update, after another AI has worked, or when something looks odd: python custodia.py --lang en --codice followed by the code you noted."
       ],
-      "guard_note": "It also names files that seem to hold a key or password in clear text, without showing it. It knows the files of Claude, Codex, Gemini, Cursor and Copilot. The first seal records what it finds: it does not say it was clean.",
+      "guard_note": "It also names files that seem to hold a key or password in clear text and does not show their lines; it can miss one. “Incomplete” means a file could not be read. It knows the files of Claude, Codex, Gemini, Cursor and Copilot. The first seal records what it finds: it does not say it was clean.",
       "cross_title": "Have one AI examined by another",
       "cross": [
         "Whoever writes a defence sees its gaps poorly, and an AI cannot vouch for itself. Another company’s AI brings another view. Remove keys from the files first: what it reads also reaches the company that provides it."

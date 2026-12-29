@@ -35,7 +35,8 @@ cartella utente; contengono i percorsi del computer e non vanno pubblicate.
 Guarda anche i plugin e i programmi che le app scaricano in alcune cartelle note.
 Con `--conserva CARTELLA` tiene una copia di codice e file illeggibili di ogni
 versione: l'aggiornamento cancella quella di prima, e un'analisi può arrivare
-dopo. Occupa spazio (circa 830 MB nella nostra prova). Con `--rapporto CARTELLA`
+dopo. Occupa spazio (circa 830 MB nella nostra prova) e può contenere ciò che il
+codice contiene, anche una chiave: resta sul proprio computer. Con `--rapporto CARTELLA`
 scrive un testo quando qualcosa cambia, utile se lo avvia il computer da solo.
 
 «Da guardare» segna contenuti illeggibili, indirizzi mai visti, app sparite e file

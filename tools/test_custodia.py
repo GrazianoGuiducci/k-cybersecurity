@@ -98,5 +98,46 @@ class Custodia(unittest.TestCase):
         self.assertNotIn(b"abcdef0123456789abcd", tutto)
 
 
+    def test_un_file_illeggibile_rende_l_esito_incompleto(self):
+        vero = custodia.leggi
+        def rotto(p, chiave):
+            if p.name == "a.md":
+                raise PermissionError(p)
+            return vero(p, chiave)
+        with mock.patch.object(custodia, "leggi", rotto):
+            self.assertEqual(self.esegui("--sigilla")[0], 2)
+            esito, testo = self.esegui()
+        self.assertEqual(esito, 2)
+        self.assertIn("INCOMPLETO", testo)
+        self.assertNotIn("Tutto come al sigillo", testo)
+
+    def test_un_progetto_con_segni_strani_nel_nome_viene_guardato(self):
+        strano = Path(self.tmp.name) / "C# $prova"
+        strano.mkdir()
+        (strano / "AGENTS.md").write_text("uno\n", encoding="utf-8")
+        self.esegui("--sigilla", "--progetto", str(strano))
+        (strano / "AGENTS.md").write_text("due\n", encoding="utf-8")
+        esito, testo = self.esegui()
+        self.assertEqual(esito, 1)
+        self.assertIn("+due", testo)
+
+    def test_una_password_di_sole_lettere_non_si_mostra(self):
+        self.esegui("--sigilla")
+        (self.casa / ".claude/CLAUDE.md").write_text("La password: cavalloverde\n", encoding="utf-8")
+        testo = self.esegui()[1]
+        self.assertNotIn("cavalloverde", testo)
+
+    def test_una_copia_ritoccata_non_viene_creduta(self):
+        self.esegui("--sigilla")
+        (self.casa / ".claude/CLAUDE.md").write_text("altro\n", encoding="utf-8")
+        for c in (self.dove / "copie").iterdir():
+            c.write_text("altro\n", encoding="utf-8")
+        self.assertIn("copia per il confronto", self.esegui()[1])
+
+    def test_senza_righe_non_restano_copie(self):
+        self.esegui("--sigilla", "--senza-righe")
+        self.assertFalse((self.dove / "copie").exists())
+
+
 if __name__ == "__main__":
     unittest.main()

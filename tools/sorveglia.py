@@ -49,7 +49,7 @@ APP_MAC = ("Claude", "ChatGPT", "Codex", "Antigravity", "Cursor", "Copilot", "Ge
 TESTI = {
     "it": {
         "non_letti": "non letti", "prima": "prima fotografia: da qui in poi si vede che cosa cambia",
-        "gia": "già presenti e illeggibili", "versione": "versione", "uguale": "nessuna differenza",
+        "gia": "già presenti e illeggibili", "versione": "versione", "uguale": "nessuna differenza", "uguale_letti": "nessuna differenza nei file letti; non letti {n}",
         "conta": "file nuovi {n}, tolti {t}, cambiati {c}", "guarda": "DA GUARDARE, contenuto illeggibile comparso ora",
         "indirizzi": "indirizzi di rete mai visti prima", "nuovi": "file nuovi", "altri": "… e altri {n}",
         "codice": "codice cambiato", "sparite": "DA GUARDARE, app viste prima e ora non trovate",
@@ -59,7 +59,7 @@ TESTI = {
     },
     "en": {
         "non_letti": "could not read", "prima": "first picture: from now on changes are visible",
-        "gia": "already there and unreadable", "versione": "version", "uguale": "no difference",
+        "gia": "already there and unreadable", "versione": "version", "uguale": "no difference", "uguale_letti": "no difference in the files read; not read {n}",
         "conta": "files added {n}, removed {t}, changed {c}", "guarda": "LOOK AT THIS, unreadable content that just appeared",
         "indirizzi": "network addresses never seen before", "nuovi": "new files", "altri": "… and {n} more",
         "codice": "code changed", "sparite": "LOOK AT THIS, apps seen before and now missing",
@@ -302,7 +302,8 @@ def main(argv=None):
                     quando=dt.datetime.now().astimezone().isoformat(timespec="seconds"))
         prima = json.loads(precedenti[-1].read_text(encoding="utf-8")) if precedenti else None
         d = differenze(prima, foto) if prima else None
-        if d is None or any(d.values()) or prima.get("versione") != versione:
+        if (d is None or any(d.values()) or prima.get("versione") != versione
+                or prima.get("non_letti", []) != foto["non_letti"]):
             marca = dt.datetime.now().strftime("%Y%m%dT%H%M%S%f")
             (cartella / f"{marca}.json").write_text(json.dumps(foto, ensure_ascii=False), encoding="utf-8")
 
@@ -315,19 +316,20 @@ def main(argv=None):
             continue
         if prima.get("versione") != versione:
             print(f"  {testi['versione']}: {prima.get('versione') or '?'} -> {versione or '?'}")
-        if not any(d.values()):
-            print("  " + testi["uguale"])
+        persi = sorted(set(foto["non_letti"]) - set(prima.get("non_letti", [])))
+        if not any(d.values()) and not persi:
+            print("  " + (testi["uguale_letti"].format(n=len(foto["non_letti"])) if foto["non_letti"] else testi["uguale"]))
             continue
         print("  " + testi["conta"].format(n=len(d["nuovi"]), t=len(d["tolti"]), c=len(d["cambiati"])))
         stampa_elenco(testi["guarda"], d["illeggibili_nuovi"], testi, foto)
         stampa_elenco(testi["indirizzi_g"], d["indirizzi_nuovi"], testi)
-        persi = sorted(set(foto["non_letti"]) - set(prima.get("non_letti", [])))
         stampa_elenco(testi["illeggibili_n"], persi, testi)
         codice = [k for k in d["cambiati"] if os.path.splitext(k)[1].lower() in CODICE]
         stampa_elenco(testi["codice"], codice, testi, foto, massimo=25)
         stampa_elenco(testi["nuovi"], d["nuovi"], testi, foto, massimo=15)
         da_guardare = da_guardare or bool(d["illeggibili_nuovi"] or d["indirizzi_nuovi"] or persi)
-    viste = {p.parent.name for p in dove.glob("*/*.json")}
+    # Solo le proprie fotografie: nella stessa cartella può vivere altro (custodia).
+    viste = {p.parent.name for p in dove.glob("*/*.json") if re.fullmatch(r"\d{8}T\d+", p.stem)}
     sparite = sorted(viste - {re.sub(r"[^A-Za-z0-9._-]", "_", n) for n in app})
     if sparite:
         print()

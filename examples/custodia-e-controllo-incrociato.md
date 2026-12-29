@@ -27,12 +27,16 @@ qualcosa sembra strano:
 python tools/custodia.py --codice 1a2b-3c4d-5e6f-7a8b
 ```
 
-Dice che cosa è cambiato, comparso o sparito, con le righe. Se il codice non
-corrisponde, qualcuno ha rifatto il sigillo. Per guardare anche un progetto:
+Dice che cosa è cambiato, comparso o sparito; dei testi mostra anche le prime
+righe diverse. Se il codice non corrisponde, prima si ricontrolla di averlo
+copiato bene; poi, qualcuno ha rifatto il sigillo. «Esito incompleto» vuol dire
+che un file non si è potuto leggere. Per guardare anche un progetto:
 `--sigilla --progetto CARTELLA`.
 
 Lo strumento nomina anche i file che sembrano contenere una chiave o una
-password in chiaro, senza mostrarla. Può sbagliare in entrambi i sensi.
+password in chiaro, e di quelli non mostra né copia le righe. Può non riconoscerne
+una: per confrontare i testi ne tiene una copia nella propria cartella utente.
+Chi non la vuole usa `--sigilla --senza-righe` e vede solo i nomi.
 
 L'AI può leggere il risultato e spiegarlo. Il «sì, sigilla» è della persona, e
 vale se le è stato detto in parole semplici che cosa è cambiato.
@@ -57,8 +61,10 @@ L'AI di un'altra azienda porta un altro interesse e un altro sguardo.
 È il modo in cui sono nati questi strumenti: Codex ha esaminato il lavoro di
 Claude e ha trovato controlli che dicevano «bene» senza un riferimento
 attendibile, cartelle non guardate e cambiamenti che non chiedevano attenzione.
-Sono stati corretti. In quel giro alcune chiavi erano ancora nei file letti: il
-punto 1 viene da lì.
+Un secondo giro, su questa versione, ha trovato file illeggibili dati per buoni,
+nomi di cartelle non riconosciuti e un falso allarme fra i due strumenti. Sono
+stati corretti. Nel primo giro alcune chiavi erano ancora nei file letti: il punto
+1 viene da lì.
 
 ### Dove non arriva
 
@@ -82,9 +88,10 @@ python tools/custodia.py --lang en --sigilla    # accepts the present state and 
 python tools/custodia.py --lang en --codice 1a2b-3c4d-5e6f-7a8b
 ```
 
-Write the code down outside the computer. If it stops matching, someone made the
-seal again. Add a project with `--sigilla --progetto FOLDER`. The tool also names
-files that seem to hold a key or password in clear text, without showing it.
+Write the code down outside the computer. If it stops matching, check you copied it
+well; then, someone made the seal again. "Incomplete" means a file could not be
+read. To compare texts it keeps a copy in your user folder; `--no-lines` avoids it. Add a project with `--sigilla --progetto FOLDER`. The tool also names
+files that seem to hold a key or password in clear text, and does not show their lines; it can miss one.
 
 **One AI looks at the other.** Ask an AI from a different company, read-only, with
 a critic's brief. Remove keys first: what that AI reads also reaches the company
