@@ -170,7 +170,7 @@
       "watch_steps": [
         "Installare Python 3.9 o successivo, da python.org.",
         "Scaricare gli strumenti con il pulsante qui sotto ed estrarre i file.",
-        "Nella cartella estratta aprire il terminale (su Windows: clic destro, «Apri nel terminale») e scrivere: python sorveglia.py",
+        "Nella cartella estratta aprire il terminale (su Windows: clic destro, «Apri nel terminale») e scrivere `python sorveglia.py`",
         "Dopo un aggiornamento di un’app AI, ripetere lo stesso comando."
       ],
       "watch_reading_title": "Come si legge il risultato",
@@ -188,9 +188,9 @@
         "La custodia non blocca nulla. Mostra che cosa è cambiato da quando la persona ha guardato, e dà un codice da annotare fuori dal computer: se qualcuno rifà il riferimento con file diversi, il codice non corrisponde più."
       ],
       "guard_steps": [
-        "Nella stessa cartella scrivere: python custodia.py. La prima volta mostra i file e non accetta nulla.",
-        "Se è tutto riconosciuto, scrivere: python custodia.py --sigilla, e annotare il codice su un foglio o sul telefono.",
-        "Dopo un aggiornamento, dopo il lavoro di un’altra AI o quando qualcosa sembra strano: python custodia.py --codice seguito dal codice annotato."
+        "Nella stessa cartella scrivere `python custodia.py`. La prima volta mostra i file e non accetta nulla.",
+        "Se è tutto riconosciuto, scrivere `python custodia.py --sigilla` e annotare il codice su un foglio o sul telefono.",
+        "Dopo un aggiornamento, dopo il lavoro di un’altra AI o quando qualcosa sembra strano, scrivere `python custodia.py --codice` seguito dal codice annotato."
       ],
       "guard_note": "Nomina anche i file che sembrano contenere una chiave o una password in chiaro, e di quelli non mostra le righe; può non riconoscerne una. «Esito incompleto» vuol dire che un file non si è potuto leggere. Conosce i file di Claude, Codex, Gemini, Cursor e Copilot. Il primo sigillo fotografa ciò che trova: non dice che fosse pulito.",
       "cross_title": "Far guardare un’AI da un’altra",
@@ -395,7 +395,7 @@
       "watch_steps": [
         "Install Python 3.9 or later from python.org.",
         "Download the tools with the button below and extract the files.",
-        "In the extracted folder open a terminal (on Windows: right click, “Open in Terminal”) and type: python sorveglia.py --lang en",
+        "In the extracted folder open a terminal (on Windows: right click, “Open in Terminal”) and type `python sorveglia.py --lang en`",
         "After an AI app updates, run the same command again."
       ],
       "watch_reading_title": "How to read the result",
@@ -413,9 +413,9 @@
         "Custody blocks nothing. It shows what changed since the person last looked, and gives a code to write down outside the computer: if someone makes the reference again with different files, the code no longer matches."
       ],
       "guard_steps": [
-        "In the same folder type: python custodia.py --lang en. The first run shows the files and accepts nothing.",
-        "If you recognise everything, type: python custodia.py --lang en --sigilla, and write the code on paper or on your phone.",
-        "After an update, after another AI has worked, or when something looks odd: python custodia.py --lang en --codice followed by the code you noted."
+        "In the same folder type `python custodia.py --lang en`. The first run shows the files and accepts nothing.",
+        "If you recognise everything, type `python custodia.py --lang en --sigilla` and write the code on paper or on your phone.",
+        "After an update, after another AI has worked, or when something looks odd, type `python custodia.py --lang en --codice` followed by the code you noted."
       ],
       "guard_note": "It also names files that seem to hold a key or password in clear text and does not show their lines; it can miss one. “Incomplete” means a file could not be read. It knows the files of Claude, Codex, Gemini, Cursor and Copilot. The first seal records what it finds: it does not say it was clean.",
       "cross_title": "Have one AI examined by another",
