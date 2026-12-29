@@ -5,7 +5,9 @@ Aggiornato: 29 dicembre 2026. Versione del nucleo: **0.2.7**.
 La 0.2.7 aggiunge la [custodia](examples/custodia-e-controllo-incrociato.md) di ciò
 che guida l'AI, la competenza [Dove lo sguardo si ferma](skills/cyber-observation-limits/SKILL.md),
 raggiunta dall'avvio, e le [difese semplici](docs/DIFESE_SEMPLICI.md). Corregge lo
-strumento per le app. L'uso della nuova competenza da parte di AI diverse resta da
+strumento per le app. In una prima prova (una domanda, un modello) l'AI con il
+kernel ha nominato i limiti del controllo, e lo ha fatto anche quella senza: una
+differenza dovuta al kernel non è dimostrata. L'uso da parte di AI diverse resta da
 osservare.
 
 ## 0.2.6

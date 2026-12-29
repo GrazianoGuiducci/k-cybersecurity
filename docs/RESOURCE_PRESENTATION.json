@@ -15,7 +15,7 @@
       "kind": "Kernel funzionale",
       "domain": "Sicurezza",
       "title": "La sicurezza per chi lavora con l’AI",
-      "description": "Un kernel per la propria AI e due strumenti: mostrano che cosa è cambiato nelle app AI e nei file che le guidano. Dove non arrivano, l’AI sa dirlo.",
+      "description": "Un kernel per la propria AI e due strumenti: mostrano che cosa è cambiato nelle app AI e nei file che le guidano. Dove non arrivano, chiede all’AI di dirlo.",
       "what_it_does": "Aiuta l’AI a capire che cosa va protetto, accorgersi di ciò che cambia, dire che cosa non può vedere, organizzare la risposta e imparare. Due strumenti mostrano i cambiamenti nelle app AI e nei file che le guidano.",
       "when_to_use": "Quando all’AI si affidano documenti, strumenti, codice o attività, e quando un’app AI si aggiorna.",
       "use_examples": [
@@ -158,7 +158,7 @@
         },
         {
           "title": "Sapere dove non si vede",
-          "body": "Quando una decisione dipende da qualcosa che dal computer non si può controllare, l’assistente lo dice e propone che cosa fare intanto."
+          "body": "Quando una decisione dipende da qualcosa che dal computer non si può controllare, chiede all’assistente di dirlo e di proporre che cosa fare intanto."
         }
       ],
       "watch_title": "Che cosa è cambiato nelle app AI",
@@ -200,7 +200,7 @@
       "cross_prompt": "In sola lettura, esamina questi file: [elenco]. Dimmi come qualcosa potrebbe cambiare senza che ce ne accorgiamo, che cosa non ti torna con file e riga, e le tre correzioni che faresti per prime. Distingui ciò che hai verificato da ciò che supponi. Non riportare chiavi o password.",
       "guard_source": "Leggere come funziona",
       "limits_title": "Dove gli strumenti non arrivano",
-      "limits_intro": "Uno strumento risponde per ciò che guarda. Il resto non si può promettere: per questo il kernel insegna all’AI a riconoscerlo e a dirlo mentre si decide.",
+      "limits_intro": "Uno strumento risponde per ciò che guarda. Il resto non si può promettere: per questo il kernel chiede all’AI di riconoscerlo e di dirlo mentre si decide.",
       "limits": [
         {
           "title": "Che cosa cambia sui server di chi fornisce l’AI",
@@ -239,7 +239,7 @@
       "kind": "Functional kernel",
       "domain": "Security",
       "title": "Security for people who work with AI",
-      "description": "A kernel for your AI and two tools that show what changed inside AI apps and in the files that steer them. Where they cannot see, the AI says so.",
+      "description": "A kernel for your AI and two tools that show what changed inside AI apps and in the files that steer them. Where they cannot see, it asks the AI to say so.",
       "what_it_does": "Helps AI understand what needs protecting, notice what changes, say what it cannot see, organise a response and learn. Two tools show changes in AI apps and in the files that steer them.",
       "when_to_use": "When AI is given documents, tools, code or ongoing work, and when an AI app updates.",
       "use_examples": [
@@ -383,7 +383,7 @@
         },
         {
           "title": "Know where the view stops",
-          "body": "When a decision depends on something that cannot be checked from the computer, the assistant says so and suggests what to do meanwhile."
+          "body": "When a decision depends on something that cannot be checked from the computer, it asks the assistant to say so and suggest what to do meanwhile."
         }
       ],
       "watch_title": "What changed inside your AI apps",
@@ -425,7 +425,7 @@
       "cross_prompt": "Read-only, examine these files: [list]. Tell me how something could change without us noticing, what does not add up with file and line, and the three fixes you would make first. Separate what you verified from what you assume. Do not repeat keys or passwords.",
       "guard_source": "Read how it works",
       "limits_title": "Where the tools cannot reach",
-      "limits_intro": "A tool answers for what it looks at. The rest cannot be promised: so the kernel teaches the AI to recognise it and say so as a decision forms.",
+      "limits_intro": "A tool answers for what it looks at. The rest cannot be promised: so the kernel asks the AI to recognise it and say so as a decision forms.",
       "limits": [
         {
           "title": "What changes on the AI vendor’s servers",
