@@ -37,5 +37,7 @@
   "post_task_tool_call_example": "examples/compito-e-chiamata-aggiuntiva.md",
   "adaptive_protection_example": "examples/protezioni-che-evolvono.md",
   "input_and_transport_example": "examples/input-e-destinatari-http.md",
-  "information_boundary_example": "examples/delegazione-e-conoscenza.md"
+  "information_boundary_example": "examples/delegazione-e-conoscenza.md",
+  "app_change_example": "examples/app-che-si-aggiornano.md",
+  "app_change_tool": "tools/sorveglia.py"
 }

@@ -4,6 +4,12 @@ K-Cybersecurity porta la capacità di sicurezza **nel modo in cui un sistema com
 
 Questa guida accompagna [l'integrità cognitiva e semantica](../skills/cyber-conceptual-integrity/SKILL.md), la [consapevolezza di sistema](../skills/cyber-system-awareness/SKILL.md), la [difesa e risposta](../skills/cyber-defense/SKILL.md) e la [formazione delle competenze](../skills/cyber-learning/SKILL.md). L'incarnazione effettiva dipende dal ricevente e dai mezzi disponibili.
 
+## Quando cambia ciò che gira, o ciò che viene consegnato
+
+Dopo un aggiornamento di un'app AI guarda che cosa è comparso nei file con
+[`tools/sorveglia.py`](../tools/sorveglia.py). Nel lavoro consegnato o inviato,
+nomina ciò che differisce dalla richiesta. [Caso e limiti](../examples/app-che-si-aggiornano.md).
+
 ## La sicurezza partecipa al lavoro e alla sua evoluzione
 
 La sicurezza dei sistemi AI e la sicurezza attraverso i sistemi AI si alimentano reciprocamente. Un sistema che contribuisce a proteggere persone, dati, infrastrutture, servizi e lavoro deve anche preservare la propria capacità di comprendere, operare e apprendere. La sicurezza partecipa alla formazione delle competenze, delle decisioni e degli strumenti, non soltanto al controllo dei risultati.

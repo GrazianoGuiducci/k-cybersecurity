@@ -1,4 +1,12 @@
-# 0.2.6 — 4 December 2026, candidate
+# 0.2.6 — 29 December 2026
+
+Add a read-only tool that reports what appeared inside installed AI apps after an
+update (Italian and English), with a bilingual case on an encrypted module shipped
+in a desktop assistant and on undeclared changes in delivered work. Includes the
+work prepared on 4 December, listed below. Tested on Windows and on synthetic apps;
+not tested on the package of the case or on macOS. License and manifesto unchanged.
+
+## Prepared on 4 December 2026
 
 R4: generative recognition of protective possibilities, information relationships across delegated tasks, cumulative exposure, manual continuity and an additional bilingual illustrative case. R3: continuity of protection through defensive transformations; distinguish protected property, means, authority and consequence. No runtime, privacy or technical protection evidence.
 

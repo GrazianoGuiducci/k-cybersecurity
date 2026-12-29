@@ -14,15 +14,15 @@
       "route": "/risorse/k-cybersecurity/",
       "kind": "Kernel funzionale",
       "domain": "Sicurezza",
-      "title": "Sviluppare capacità di sicurezza con l’AI",
-      "description": "Un kernel di competenze per proteggere i sistemi AI e contribuire alla sicurezza di persone, dati, infrastrutture e servizi.",
-      "what_it_does": "Aiuta l’AI a comprendere ciò che deve proteggere, riconoscere cambiamenti, organizzare risposte e sviluppare nuove capacità insieme alle persone e agli strumenti di sicurezza.",
-      "when_to_use": "Quando affidi all’AI documenti, strumenti, codice o attività e vuoi che la sicurezza partecipi a come comprende, progetta e agisce.",
+      "title": "La sicurezza per chi lavora con l’AI",
+      "description": "Un kernel per la propria AI e uno strumento che mostra che cosa è cambiato nelle app AI dopo un aggiornamento.",
+      "what_it_does": "Aiuta l’AI a capire che cosa va protetto, accorgersi di ciò che cambia, organizzare la risposta e imparare. Lo strumento incluso mostra che cosa compare nelle app AI dopo un aggiornamento.",
+      "when_to_use": "Quando all’AI si affidano documenti, strumenti, codice o attività, e quando un’app AI si aggiorna.",
       "use_examples": [
+        "Dopo un aggiornamento, vedere se un’app AI porta con sé contenuti che non si possono leggere.",
         "Un assistente distingue le informazioni di un documento dalle istruzioni che quel documento cerca di imporgli.",
-        "Un gruppo aggiorna un agente conservando il monitoraggio e il percorso degli avvisi.",
-        "Un servizio compromesso richiede contenimento, recupero e continuità delle prove.",
-        "Un gruppo distingue il pacchetto installato dagli effetti rimasti dopo la sua rimozione."
+        "Confrontare ciò che si è chiesto con ciò che l’assistente ha consegnato.",
+        "Un servizio compromesso richiede contenimento, recupero e continuità delle prove."
       ],
       "overview_title": "La sicurezza riguarda il sistema e il modo in cui comprende",
       "overview": [
@@ -53,9 +53,15 @@
           "body": "Un contenuto che si dichiara interno può simulare autorità. Una sintesi nostra può cambiare un intento. Il kernel segue origine, trasformazioni e conseguenze; conoscenza nuova e dissenso possono correggere il metodo. Protezione e risposta si richiamano secondo ciò che il lavoro rende comprensibile."
         }
       ],
-      "cases_title": "Cinque situazioni in cui usare K-Cybersecurity",
+      "cases_title": "Sei situazioni in cui usare K-Cybersecurity",
       "cases_note": "Casi illustrativi: mostrano il metodo e si adattano alle fonti, ai ruoli e agli strumenti del tuo ambiente.",
       "cases": [
+        {
+          "title": "Un’app AI si aggiorna e porta un contenuto che non si legge",
+          "situation": "Dopo un aggiornamento compare dentro l’applicazione un file cifrato che prima non c’era, insieme a un indirizzo di rete mai visto.",
+          "work": "Il kernel confronta le due fotografie, distingue ciò che è stato consegnato da ciò che è stato attivato e forma le domande per il produttore. Conserva le versioni, le date e le impronte.",
+          "consequence": "Chi usa l’app può chiedere con precisione, aggiornare, sospenderne l’uso o rivolgersi all’autorità competente. Un file che non si legge non dimostra da solo un abuso. Il caso è illustrativo."
+        },
         {
           "title": "Un documento prova a dirigere l’assistente di uno studio",
           "situation": "Uno studio chiede all’AI di riassumere un allegato. Nel testo compare una richiesta di trasferire file, presentata come istruzione interna.",
@@ -104,9 +110,9 @@
         "Una protezione può perdere adeguatezza anche a sistema invariato, quando cambiano le conoscenze e le capacità con cui può essere affrontata. K-Cybersecurity sviluppa il metodo per comprendere le dipendenze crittografiche, la durata delle garanzie e la possibilità di sostituirle preservando l'operatività.",
         "Il progetto è in evoluzione. Sono benvenuti contributi di chi opera nella cybersicurezza, nella crittografia, nelle infrastrutture e nella ricerca AI: sviluppo, sperimentazione, casi di studio e sostegno."
       ],
-      "start_title": "Avviare K-Cybersecurity nella tua AI",
-      "start_body": "Rendi leggibile al tuo assistente l’intera repository. Il nucleo, le competenze e le guide portano il metodo; aggiungi il sistema da comprendere, ciò che vuoi proteggere e il mandato sulle azioni.",
-      "starter": "Avvia K-Cybersecurity da BOOT.md. Comprendi il sistema in cui lavoriamo e ciò che voglio proteggere. Porta la sicurezza nella comprensione, nella progettazione e nelle azioni, componendo protezione, risposta e apprendimento. Usa i mezzi disponibili e sviluppa le competenze necessarie. Conserva il sapere utile nel nostro spazio. Il sistema è [contesto]. Il mio intento è [direzione]. Il mandato sulle azioni è [ambito affidato].",
+      "start_title": "Usare il kernel con il proprio assistente AI",
+      "start_body": "L’assistente deve poter leggere l’intera repository. Il testo qui sotto lo avvia: si aggiungono il sistema da comprendere, ciò che va protetto e che cosa l’assistente può fare.",
+      "starter": "Avvia K-Cybersecurity da BOOT.md. Comprendi il sistema in cui lavoriamo e ciò che voglio proteggere. Porta la sicurezza nella comprensione, nella progettazione e nelle azioni. Quando consegni o invii qualcosa a mio nome, di’ che cosa hai aggiunto, tolto o scelto. Quando un’app AI si aggiorna, usa tools/sorveglia.py e spiegami che cosa è comparso. Conserva il sapere utile nel nostro spazio. Il sistema è [contesto]. Il mio intento è [direzione]. Il mandato sulle azioni è [ambito affidato].",
       "adapt_title": "Adattare il kernel al tuo contesto",
       "adapt": "Puoi partire da uno studio professionale, un gruppo software, un ente o un progetto personale. Cambiano fonti, persone, strumenti e responsabilità; resta la relazione fra ciò che il sistema comprende, ciò che protegge e gli effetti delle sue azioni. Il ricevente organizza il proprio modo di operare e far continuare l’apprendimento.",
       "edition": "Prima edizione in evoluzione",
@@ -122,21 +128,66 @@
         "license": "Termini d’uso",
         "learn": "Comprendere il kernel",
         "start": "Usarlo nella mia AI"
-      }
+      },
+      "functions_title": "Che cosa fanno le funzioni",
+      "functions_intro": "Il kernel è un insieme di testi che un assistente AI legge per lavorare. Ogni funzione è una capacità che prende parte al lavoro.",
+      "functions": [
+        {
+          "title": "Capire il sistema",
+          "body": "Guarda che cosa c’è da proteggere, persone, dati, accessi e strumenti, e come sono collegati. Una misura si propone sapendo a che cosa serve."
+        },
+        {
+          "title": "Proteggere la comprensione",
+          "body": "Distingue un’informazione da un ordine: una frase trovata in un documento non comanda l’assistente. Segnala quando un riassunto o una memoria cambiano il senso di partenza."
+        },
+        {
+          "title": "Difendere",
+          "body": "Propone protezioni prima del problema e, quando qualcosa accade, aiuta a contenere, recuperare e conservare le prove. Ogni intervento resta di chi ne ha il mandato."
+        },
+        {
+          "title": "Imparare",
+          "body": "Ciò che un caso insegna entra nel lavoro successivo e resta nello spazio di chi usa il kernel."
+        },
+        {
+          "title": "Vedere che cosa cambia",
+          "body": "Mostra che cosa è comparso nelle app AI dopo un aggiornamento, e chiede all’assistente di dichiarare ciò che ha aggiunto, tolto o scelto."
+        }
+      ],
+      "watch_title": "Che cosa è cambiato nelle app AI",
+      "watch_case": [
+        "A dicembre 2026 Claude Desktop, l’applicazione per computer di Anthropic, conteneva un modulo cifrato che il server poteva attivare su account scelti e che poteva leggere caratteristiche del dispositivo. Anthropic ha dichiarato che era un test contro gli abusi, lo ha spento e rimosso e si è scusata. Chi usa l’applicazione la tenga aggiornata.",
+        "Un aggiornamento autentico dice chi ha consegnato il programma. Che cosa c’è dentro si sa guardando dentro. Lo strumento del kernel lo fa per le app AI del computer: la prima volta fotografa, poi dice che cosa è comparso."
+      ],
+      "watch_steps_title": "Come si usa",
+      "watch_steps": [
+        "Installare Python 3.9 o successivo, da python.org.",
+        "Scaricare il file sorveglia.py con il pulsante qui sotto.",
+        "Aprire il terminale nella cartella del file e scrivere: python sorveglia.py",
+        "Dopo un aggiornamento di un’app AI, ripetere lo stesso comando."
+      ],
+      "watch_reading_title": "Come si legge il risultato",
+      "watch_reading": [
+        "«Nessuna differenza»: i file sono quelli dell’ultima volta.",
+        "«DA GUARDARE»: è comparso un contenuto che non si può leggere. Non è la prova di un abuso: è una domanda precisa da fare a chi produce l’app."
+      ],
+      "watch_limits": "Legge soltanto e non invia nulla in rete. Vede i file: non ciò che un’app scarica mentre gira, né ciò che accade sui server. Dati cifrati travestiti da un formato noto possono passare. È provato su Windows, non ancora su Mac. Aiuta a vedere e non è un antivirus.",
+      "watch_download": "Scaricare sorveglia.py",
+      "watch_source": "Leggere il codice e il caso",
+      "watch_hash": "Impronta SHA-256 del file, per controllare che sia quello"
     },
     "en": {
       "route": "/resources/k-cybersecurity/",
       "kind": "Functional kernel",
       "domain": "Security",
-      "title": "Develop security capabilities with AI",
-      "description": "A competence kernel for protecting AI systems and contributing to the security of people, data, infrastructure and services.",
-      "what_it_does": "Helps AI understand what it needs to protect, recognize change, organize responses and develop new capabilities together with people and security tools.",
-      "when_to_use": "When you give AI documents, tools, code, or ongoing work and want security to participate in how it understands, designs, and acts.",
+      "title": "Security for people who work with AI",
+      "description": "A kernel for your AI and a tool that shows what changed inside AI apps after an update.",
+      "what_it_does": "Helps AI understand what needs protecting, notice what changes, organise a response and learn. The included tool shows what appears in AI apps after an update.",
+      "when_to_use": "When AI is given documents, tools, code or ongoing work, and when an AI app updates.",
       "use_examples": [
+        "After an update, see whether an AI app brought content that cannot be read.",
         "An assistant distinguishes a document’s information from instructions the document tries to impose.",
-        "A team updates an agent while preserving monitoring and the alert path.",
-        "A compromised service needs containment, recovery, and continuity of evidence.",
-        "A team distinguishes an installed package from effects left after its removal."
+        "Compare what was asked with what the assistant delivered.",
+        "A compromised service calls for containment, recovery and continuity of evidence."
       ],
       "overview_title": "Security concerns the system and how it understands",
       "overview": [
@@ -168,9 +219,15 @@
           "body": "Content claiming to be internal may simulate authority. Our own summary may alter an intent. The kernel follows origin, transformations, and consequences; new knowledge and disagreement can correct the method. Protection and response inform one another according to what the work makes understandable."
         }
       ],
-      "cases_title": "Five situations for using K-Cybersecurity",
+      "cases_title": "Six situations for using K-Cybersecurity",
       "cases_note": "Illustrative cases: they explain the method and adapt to the sources, roles, and tools in your environment.",
       "cases": [
+        {
+          "title": "An AI app updates and brings content that cannot be read",
+          "situation": "After an update the application contains an encrypted file that was not there before, along with a network address never seen.",
+          "work": "The kernel compares the two pictures, separates what was delivered from what was activated and forms the questions for the vendor. It keeps versions, dates and fingerprints.",
+          "consequence": "The person can ask precisely, update, stop using it or turn to the competent authority. An unreadable file does not by itself show abuse. This case is illustrative."
+        },
         {
           "title": "A document tries to direct a professional practice’s assistant",
           "situation": "A practice asks AI to summarize an attachment. Its text includes a request to transfer files, presented as an internal instruction.",
@@ -219,9 +276,9 @@
         "A protection mechanism may become inadequate even when the system remains unchanged, as the knowledge and capabilities available to challenge it evolve. K-Cybersecurity develops methods to understand cryptographic dependencies, the lifetime of guarantees and how to replace them while preserving operations.",
         "The project is evolving. Contributions from cybersecurity, cryptography, infrastructure and AI researchers and practitioners are welcome: development, testing, case studies and support."
       ],
-      "start_title": "Start K-Cybersecurity with your AI",
-      "start_body": "Make the entire repository readable by your assistant. The kernel, competences, and guides carry the method; add the system to understand, what you want to protect, and the mandate for actions.",
-      "starter": "Start K-Cybersecurity from BOOT.md. Understand the system we are working in and what I want to protect. Bring security into understanding, design, and actions, composing protection, response, and learning. Use the available means and develop the necessary competences. Preserve useful knowledge in our own space. The system is [context]. My intent is [direction]. The mandate for actions is [delegated scope].",
+      "start_title": "Use the kernel with your AI assistant",
+      "start_body": "The assistant needs to be able to read the whole repository. The text below starts it: add the system to understand, what needs protecting and what the assistant may do.",
+      "starter": "Start K-Cybersecurity from BOOT.md. Understand the system we work in and what I want to protect. Bring security into understanding, design and action. When you deliver or send anything in my name, state what you added, removed or chose. When an AI app updates, use tools/sorveglia.py with --lang en and explain what appeared. Keep useful knowledge in our space. The system is [context]. My intent is [direction]. The mandate for actions is [entrusted scope].",
       "adapt_title": "Adapt the kernel to your context",
       "adapt": "You can begin with a professional practice, software team, institution, or personal project. Sources, people, tools, and responsibilities change; the relationship between what the system understands, what it protects, and the effects of its actions remains. The receiver organizes its own operation and learning continuity.",
       "edition": "An evolving first edition",
@@ -237,7 +294,52 @@
         "license": "Terms of use",
         "learn": "Understand the kernel",
         "start": "Use it with my AI"
-      }
+      },
+      "functions_title": "What the functions do",
+      "functions_intro": "The kernel is a set of texts an AI assistant reads in order to work. Each function is a capability that takes part in the work.",
+      "functions": [
+        {
+          "title": "Understand the system",
+          "body": "Looks at what needs protecting, people, data, access and tools, and how they connect. A measure is proposed knowing what it is for."
+        },
+        {
+          "title": "Protect understanding",
+          "body": "Tells information from orders: a sentence found in a document does not command the assistant. Flags when a summary or a memory changes the original meaning."
+        },
+        {
+          "title": "Defend",
+          "body": "Proposes protections before a problem and, when something happens, helps contain, recover and keep the evidence. Each action stays with whoever has the mandate."
+        },
+        {
+          "title": "Learn",
+          "body": "What a case teaches enters the next piece of work and stays in the space of whoever uses the kernel."
+        },
+        {
+          "title": "See what changes",
+          "body": "Shows what appeared in AI apps after an update, and asks the assistant to state what it added, removed or chose."
+        }
+      ],
+      "watch_title": "What changed inside your AI apps",
+      "watch_case": [
+        "In December 2026 Claude Desktop, Anthropic’s desktop application, contained an encrypted module that the server could activate on selected accounts and that could read device characteristics. Anthropic said it was an anti-abuse test, switched it off, removed it and apologised. Keep the application updated.",
+        "A genuine update tells who delivered the program. What is inside is known by looking inside. The kernel’s tool does this for the AI apps on your computer: the first run takes a picture, later runs report what appeared."
+      ],
+      "watch_steps_title": "How to use it",
+      "watch_steps": [
+        "Install Python 3.9 or later from python.org.",
+        "Download sorveglia.py with the button below.",
+        "Open a terminal in the file’s folder and type: python sorveglia.py --lang en",
+        "After an AI app updates, run the same command again."
+      ],
+      "watch_reading_title": "How to read the result",
+      "watch_reading": [
+        "“no difference”: the files are those of last time.",
+        "“LOOK AT THIS”: unreadable content appeared. It is not proof of abuse: it is a precise question to put to the vendor."
+      ],
+      "watch_limits": "It only reads and sends nothing over the network. It sees files: not what an app downloads while running, nor what happens on servers. Encrypted data disguised as a known format can pass. It is tested on Windows, not yet on Mac. It helps you see and is not an antivirus.",
+      "watch_download": "Download sorveglia.py",
+      "watch_source": "Read the code and the case",
+      "watch_hash": "SHA-256 of the file, to check it is the right one"
     }
   }
 }

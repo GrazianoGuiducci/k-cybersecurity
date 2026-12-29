@@ -1,6 +1,13 @@
 # Presente di K-Cybersecurity
 
-Aggiornato: 4 dicembre 2026. **0.2.6 candidata**, non rilasciata su main, sito o runtime.
+Aggiornato: 29 dicembre 2026. Versione del nucleo: **0.2.6**.
+
+L'edizione aggiunge lo sguardo sulle app AI che si aggiornano e sul lavoro
+consegnato: [caso e strumento](examples/app-che-si-aggiornano.md),
+[`tools/sorveglia.py`](tools/sorveglia.py), cinque prove su app costruite per la
+prova. Raccoglie anche il lavoro preparato il 4 dicembre, descritto sotto.
+
+## Preparazione del 4 dicembre
 
 **R4 — generazione della difesa e relazioni informative.** Le competenze esistenti sviluppano possibilità positive prima dell'incidente, distinzione fra formazione della delega e controllo tecnico, esposizione cumulativa e continuità anche manuale. Un nuovo esempio bilingue e sesto caso illustrativo. Nessuna prova tecnica o installazione. R1–R3 conservate.
 

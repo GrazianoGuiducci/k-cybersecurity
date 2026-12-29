@@ -16,6 +16,18 @@ its existing defensive capabilities and potentially counterattack. The horizon
 also includes stopping an attacker and helping bring them to justice. This
 vision guides the development of new capabilities and means.
 
+## What changed inside your AI apps
+
+An update can bring into a program things its user does not see. The included tool
+takes a picture of the AI apps on your computer and, after an update, reports what
+appeared. It only reads and sends nothing over the network.
+
+```bash
+python tools/sorveglia.py --lang en
+```
+
+[The case, how to use it and what it does not see](examples/app-che-si-aggiornano.md).
+
 ## Start in your own environment
 
 Make this folder readable to your assistant and ask:

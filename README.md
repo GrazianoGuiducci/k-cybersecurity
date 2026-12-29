@@ -18,6 +18,18 @@ La visione comprende una difesa attiva capace anche di bloccare l'attaccante
 e fare in modo di assicurarlo alla giustizia. Orienta la formazione di capacità
 e mezzi mentre sistemi e possibilità evolvono.
 
+## Che cosa è cambiato nelle app AI
+
+Un aggiornamento può portare dentro un programma cose che chi lo usa non vede.
+Lo strumento incluso fotografa le app AI del computer e, dopo un aggiornamento,
+dice che cosa è comparso. Legge soltanto e non invia nulla in rete.
+
+```bash
+python tools/sorveglia.py
+```
+
+[Il caso, come si usa e dove non arriva](examples/app-che-si-aggiornano.md).
+
 ## Inizia con il tuo assistente
 
 Rendi questa cartella leggibile al tuo LLM o agente e scrivi:
@@ -112,7 +124,7 @@ controlli durante modifiche e deleghe.
 
 [Compito riuscito e chiamata aggiuntiva: caso e fonte](examples/compito-e-chiamata-aggiuntiva.md).
 
-## 0.2.6 — edizione candidata
+## 0.2.6
 
 [Protezioni che evolvono](examples/protezioni-che-evolvono.md) e [input e destinatari HTTP](examples/input-e-destinatari-http.md): nuove relazioni operative. K-Cybersecurity è in sviluppo; sono benvenuti contributi, sperimentazioni e sostegno da chi opera nella sicurezza, crittografia, infrastrutture e ricerca AI. L'uso commerciale resta soggetto alla licenza separata.
 
