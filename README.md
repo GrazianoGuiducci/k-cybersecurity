@@ -18,6 +18,16 @@ La visione comprende una difesa attiva capace anche di bloccare l'attaccante
 e fare in modo di assicurarlo alla giustizia. Orienta la formazione di capacità
 e mezzi mentre sistemi e possibilità evolvono.
 
+## Quale dei 35 file è cambiato di nuovo?
+
+Una verifica ci ha restituito due volte lo stesso totale. Due file erano cambiati
+ancora. Da quel caso nasce [presidio.py](docs/PRESIDIO.md). Confronta le impronte
+anche con le differenze che hai già esaminato, cerca possibili credenziali nei
+file invariati e su Windows legge lo stato di Defender. Puoi lasciarlo in funzione
+nel terminale. Con l'opzione di controllo app aumenta la frequenza quando emergono
+segnali di rischio. Il [caso Umber Finch](examples/app-che-si-aggiornano.md)
+spiega perché conviene iniziare prima del prossimo aggiornamento.
+
 ## Che cosa è cambiato nelle app AI
 
 Un aggiornamento può portare dentro un programma cose che chi lo usa non vede.
@@ -110,8 +120,8 @@ l'istanza del destinatario conserva contesto e apprendimento locale.
 
 ## Il nucleo disponibile
 
-La versione **0.2.7** contiene il nucleo semantico, il manifesto,
-cinque corpi di competenza, due strumenti e un ingresso utilizzabile come skill. I file
+La versione **0.2.8** contiene il nucleo semantico, il manifesto,
+cinque corpi di competenza, tre strumenti e un ingresso utilizzabile come skill. I file
 portano logiche e conoscenza attraverso cui il ricevente può organizzarsi.
 Strumenti di analisi, sistemi di controllo e processi esecutivi si compongono
 nel suo ambiente. [Presente e direzione](CURRENT.md).

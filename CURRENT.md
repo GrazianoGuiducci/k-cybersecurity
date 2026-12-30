@@ -1,6 +1,11 @@
 # Presente di K-Cybersecurity
 
-Aggiornato: 29 dicembre 2026. Versione del nucleo: **0.2.7**.
+Aggiornato: 30 dicembre 2026. Versione del nucleo: **0.2.8**.
+
+La [0.2.8](docs/PRESIDIO.md) aggiunge il presidio locale. Quando il fornitore
+distribuisce una capacità, distingui consegna, attivazione, dati effettivamente
+ricevuti e decisione. Se una differenza si ripete, verifica l'impronta. Una nuova
+istruzione può sostituirne un'altra senza muovere il totale.
 
 La 0.2.7 aggiunge la [custodia](examples/custodia-e-controllo-incrociato.md) di ciò
 che guida l'AI, la competenza [Dove lo sguardo si ferma](skills/cyber-observation-limits/SKILL.md),

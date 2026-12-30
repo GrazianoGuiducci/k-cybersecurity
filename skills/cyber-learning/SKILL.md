@@ -88,3 +88,15 @@ la capacità di comprendere, agire e continuare che ha acquisito.
 ## Far emergere capacità prima dell'incidente
 
 L'organizzazione del sapere rende percepibili relazioni e possibilità, non soltanto fonti per una domanda già formulata. La conoscenza acquisita può far nascere un mezzo di osservazione, una protezione o un diverso modo di lavorare. Formane il saper fare, distingui il contributo semantico dalla protezione esercitata e conserva prove circoscritte alla risultante. [Esempio](../../examples/delegazione-e-conoscenza.md).
+
+## Quando il totale tace
+
+Un [aggiornamento del fornitore](../../examples/app-che-si-aggiornano.md) può cambiare
+ciò che l'AI è in grado di osservare. Prima di attribuirgli un effetto distingui file
+distribuito, attivazione sul dispositivo e dati effettivamente ricevuti. Conserva il
+riferimento anteriore e l'identità di quello che hai controllato. Se il totale resta
+uguale, confronta i singoli contenuti. Quando un oggetto sembra sparito controlla
+anche le esclusioni e il campo letto. Se una possibile credenziale era già presente,
+il confronto da solo la perde. Da qui il [presidio](../../docs/PRESIDIO.md).
+Fai seguire alla scoperta una prova ripetibile su dati innocui. Indica che cosa
+può ora fare da solo il software e ciò che richiede ancora l'intervento della persona.

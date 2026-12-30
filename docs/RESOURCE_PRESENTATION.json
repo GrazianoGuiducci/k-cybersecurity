@@ -1,7 +1,7 @@
 {
   "id": "k-cybersecurity",
   "name": "K-Cybersecurity",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "repository": "https://github.com/GrazianoGuiducci/k-cybersecurity",
   "manifesto": {
     "path": "MANIFESTO.md",
@@ -14,11 +14,12 @@
       "route": "/risorse/k-cybersecurity/",
       "kind": "Kernel funzionale",
       "domain": "Sicurezza",
-      "title": "La sicurezza per chi lavora con l’AI",
-      "description": "Un kernel per la propria AI e due strumenti: mostrano che cosa è cambiato nelle app AI e nei file che le guidano. Dove non arrivano, chiede all’AI di dirlo.",
-      "what_it_does": "Aiuta l’AI a capire che cosa va protetto, accorgersi di ciò che cambia, dire che cosa non può vedere, organizzare la risposta e imparare. Due strumenti mostrano i cambiamenti nelle app AI e nei file che le guidano.",
-      "when_to_use": "Quando all’AI si affidano documenti, strumenti, codice o attività, e quando un’app AI si aggiorna.",
+      "title": "Quando a osservarti è l’app che hai scelto",
+      "description": "Il caso Umber Finch in Claude Desktop e le difese di K-Cybersecurity 0.2.8. Tre strumenti locali per controllare app AI, istruzioni e cambiamenti successivi.",
+      "what_it_does": "Aiuta a proteggere il lavoro con l’AI. Confronta le versioni delle app, tiene sotto controllo le istruzioni dell’assistente e segnala quando cambia di nuovo un file già esaminato.",
+      "when_to_use": "Prima e dopo un aggiornamento, quando aggiungi un plugin o affidi all’AI documenti e strumenti.",
       "use_examples": [
+        "Riconoscere il file che è cambiato una seconda volta, anche se il totale resta identico.",
         "Dopo un aggiornamento, vedere se un’app AI porta con sé contenuti che non si possono leggere.",
         "Un assistente distingue le informazioni di un documento dalle istruzioni che quel documento cerca di imporgli.",
         "Confrontare ciò che si è chiesto con ciò che l’assistente ha consegnato.",
@@ -133,6 +134,10 @@
       "functions_intro": "Il kernel è un insieme di testi che un assistente AI legge per lavorare. Ogni funzione è una capacità che prende parte al lavoro.",
       "functions": [
         {
+          "title": "Riaprire un caso",
+          "body": "Il presidio ricorda le impronte già esaminate. Se una cambia, riapre il caso. L’AI aiuta a ricostruire chi ha introdotto la modifica e quale controllo aggiungere. La persona decide se accettarla."
+        },
+        {
           "title": "Capire il sistema",
           "body": "Guarda che cosa c’è da proteggere, persone, dati, accessi e strumenti, e come sono collegati. Una misura si propone sapendo a che cosa serve."
         },
@@ -161,27 +166,28 @@
           "body": "Quando una decisione dipende da qualcosa che dal computer non si può controllare, chiede all’assistente di dirlo e di proporre che cosa fare intanto."
         }
       ],
-      "watch_title": "Che cosa è cambiato nelle app AI",
+      "watch_title": "Umber Finch e l’aggiornamento di Claude Desktop",
       "watch_case": [
-        "A dicembre 2026 Claude Desktop, l’applicazione per computer di Anthropic, conteneva un modulo cifrato che il server poteva attivare su account scelti e che poteva leggere caratteristiche del dispositivo. Anthropic ha dichiarato che era un test contro gli abusi, lo ha spento e rimosso e si è scusata. Chi usa l’applicazione la tenga aggiornata.",
-        "Un aggiornamento autentico dice chi ha consegnato il programma. Che cosa c’è dentro si sa guardando dentro. Lo strumento del kernel lo fa per le app AI del computer: la prima volta fotografa, poi dice che cosa è comparso."
+        "Il 29 dicembre 2026 Symbolic Software ha pubblicato l’analisi di Umber Finch, un modulo cifrato di Claude Desktop. I ricercatori lo hanno definito spyware. Il software poteva controllare, fra le altre cose, se lo schermo era bloccato e se il disco era cifrato.",
+        "Anthropic ha dichiarato che il test antifrode ha riguardato meno del 10% degli account desktop Free, Pro, Max e Ultra. Dice di averlo disattivato e di aver distribuito un aggiornamento che rimuove il codice. La percentuale riguarda il test. Per capire che cosa il fornitore abbia ricevuto da un singolo PC occorrono altre prove.",
+        "Questa vicenda ha cambiato la domanda che ci facciamo quando arriva un aggiornamento. Conosciamo chi lo distribuisce. Come facciamo a vedere che cosa abbiamo appena installato e a riconoscere una seconda modifica domani?"
       ],
       "watch_steps_title": "Come si usa",
       "watch_steps": [
-        "Installare Python 3.9 o successivo, da python.org.",
-        "Scaricare gli strumenti con il pulsante qui sotto ed estrarre i file.",
-        "Nella cartella estratta aprire il terminale (su Windows: clic destro, «Apri nel terminale») e scrivere `python sorveglia.py`",
-        "Dopo un aggiornamento di un’app AI, ripetere lo stesso comando."
+        "Installa Python 3.9 o successivo da python.org. Per l’aggiornamento di Claude Desktop segui le indicazioni di Anthropic.",
+        "Scarica i tre strumenti dal pulsante qui sotto ed estrai i file in una cartella privata.",
+        "Apri il terminale nella cartella estratta e scrivi `python sorveglia.py`",
+        "Dopo il prossimo aggiornamento di un’app AI ripeti lo stesso comando."
       ],
       "watch_reading_title": "Come si legge il risultato",
       "watch_reading": [
         "«Nessuna differenza»: i file guardati sono quelli dell’ultima volta. Non dice che cosa l’app faccia.",
-        "«DA GUARDARE»: è comparso un contenuto che non si può leggere, un indirizzo di rete mai visto, o un’app è sparita. Non è la prova di un abuso: è una domanda precisa da fare a chi produce l’app."
+        "Un nuovo indirizzo nel codice indica una destinazione possibile. Per stabilire se l’app l’ha contattata servono i registri del traffico."
       ],
-      "watch_limits": "Legge soltanto e non invia nulla in rete. È provato su Windows, non ancora su Mac. Aiuta a vedere e non è un antivirus.",
-      "watch_download": "Scaricare i due strumenti (.zip)",
-      "watch_source": "Leggere il codice e il caso",
-      "watch_hash": "Impronta SHA-256 di sorveglia.py, per controllare che sia quello",
+      "watch_limits": "Il confronto legge i file locali delle app riconosciute. La prima fotografia mostra anche i contenuti già illeggibili. Se hai già aggiornato, serve una copia precedente per ricostruire la differenza. Le prove hanno riguardato Windows e casi simulati. Il modulo originale e macOS restano da provare. Se Windows o l’app ne impedisce la lettura, resta una lacuna. Abbiamo simulato la comparsa di un blocco cifrato dentro un’app.",
+      "watch_download": "Scarica i tre strumenti (.zip)",
+      "watch_source": "Leggi il caso e il codice del confronto",
+      "watch_hash": "Impronte SHA-256 dei tre programmi",
       "guard_title": "Che cosa è cambiato in ciò che guida l’AI",
       "guard_case": [
         "Un’AI che lavora sul computer segue istruzioni, memorie, competenze e programmi che partono da soli. Sono file: una riga aggiunta lì vale per tutti i lavori seguenti, e può metterla un programma, un’altra AI o un documento copiato.",
@@ -189,7 +195,7 @@
       ],
       "guard_steps": [
         "Nella stessa cartella scrivere `python custodia.py`. La prima volta mostra i file e non accetta nulla.",
-        "Se è tutto riconosciuto, scrivere `python custodia.py --sigilla` e annotare il codice su un foglio o sul telefono.",
+        "Se è tutto riconosciuto, scrivere `python custodia.py --sigilla --senza-righe` e annotare il codice su un foglio o sul telefono.",
         "Dopo un aggiornamento, dopo il lavoro di un’altra AI o quando qualcosa sembra strano, scrivere `python custodia.py --codice` seguito dal codice annotato."
       ],
       "guard_note": "Nomina anche i file che sembrano contenere una chiave o una password in chiaro, e di quelli non mostra le righe; può non riconoscerne una. «Esito incompleto» vuol dire che un file non si è potuto leggere. Conosce i file di Claude, Codex, Gemini, Cursor e Copilot. Il primo sigillo fotografa ciò che trova: non dice che fosse pulito.",
@@ -232,17 +238,47 @@
         "Il proprio lavoro in file propri, con una copia altrove, e un’altra strada già pronta se un account viene chiuso.",
         "La richiesta dei propri dati a un’azienda, prevista dall’art. 15 del GDPR."
       ],
-      "people_source": "Tutte le difese semplici"
+      "people_source": "Tutte le difese semplici",
+      "monitor": {
+        "title": "35 differenze. E domani, ancora 35.",
+        "reason": "Nella nostra verifica il numero era rimasto identico e due file erano cambiati di nuovo. Abbiamo anche ritrovato due file che sembravano spariti. Il programma aveva smesso di contarli. Da qui nasce il terzo strumento di K-Cybersecurity 0.2.8.",
+        "example": "Puoi ripetere la prova con 35 file di esempio. Dopo averli controllati, annoti la versione che hai visto. Modifichi una sola riga in uno di quei file. Il totale rimane 35 e il presidio ti indica quale file richiede di nuovo attenzione. Il sigillo originale resta il termine di confronto.",
+        "specs": [
+          [
+            "Ogni 5 minuti a ciclo attivo",
+            "Rilegge i file che guidano l’AI e cerca possibili credenziali anche in quelli rimasti uguali. Su Windows interroga Defender sullo stato delle protezioni e sulle rilevazioni attive."
+          ],
+          [
+            "Se cresce il rischio",
+            "Con --apps il confronto delle app parte subito, poi ogni 12 ore. Una variazione da chiarire o un segnale di rischio riduce l’attesa a 15 minuti per un’ora dall’ultimo segnale. La lettura delle app può richiedere tempo."
+          ],
+          [
+            "La memoria della verifica",
+            "Il presidio ricorda le impronte già esaminate. Se una cambia, riapre il caso. L’AI aiuta a ricostruire chi ha introdotto la modifica e quale controllo aggiungere. La persona decide se accettarla."
+          ]
+        ],
+        "start": "Come attivare i controlli periodici",
+        "steps": [
+          "Estrai lo ZIP e apri il terminale nella cartella. Usa Python 3.9 o successivo. Verifica prima i file con `python custodia.py`.",
+          "Al primo utilizzo, dopo aver esaminato i file, esegui `python custodia.py --sigilla --senza-righe`. Conserva il codice fuori dal PC. Se hai già un sigillo, usa il codice originale.",
+          "Sostituisci CODICE con quel codice ed esegui `python presidio.py --codice CODICE --watch --apps`. Il primo giro parte subito. Con Ctrl+C interrompi i controlli.",
+          "Per registrare le differenze che hai esaminato, ferma il ciclo e usa `python presidio.py --codice CODICE --remember`. Riavvia il ciclo. Se nel frattempo cambia qualcosa, ripeti il controllo prima di annotare."
+        ],
+        "limits": "Il programma scrive presidio.json in .sorveglianza-ai/custodia nella tua cartella utente. Proteggilo perché contiene percorsi e impronte. Funziona a terminale aperto. Lascia a te la decisione di intervenire sui file. Una corrispondenza col sigillo può includere una password già esposta il primo giorno.",
+        "field": "Sul PC di sviluppo abbiamo anche provato l’avvio pianificato di Windows, il controllo dei programmi che partono all’accesso e le scansioni mirate. Queste integrazioni appartengono alla configurazione locale di prova. Il pacchetto pubblico esegue i controlli descritti qui sopra.",
+        "guide": "Guida al presidio e alle prove"
+      }
     },
     "en": {
       "route": "/resources/k-cybersecurity/",
       "kind": "Functional kernel",
       "domain": "Security",
-      "title": "Security for people who work with AI",
-      "description": "A kernel for your AI and two tools that show what changed inside AI apps and in the files that steer them. Where they cannot see, it asks the AI to say so.",
-      "what_it_does": "Helps AI understand what needs protecting, notice what changes, say what it cannot see, organise a response and learn. Two tools show changes in AI apps and in the files that steer them.",
-      "when_to_use": "When AI is given documents, tools, code or ongoing work, and when an AI app updates.",
+      "title": "When the app you chose can watch you",
+      "description": "Umber Finch in Claude Desktop and the changes behind K-Cybersecurity 0.2.8. Three local tools check AI apps, instructions and repeat changes.",
+      "what_it_does": "Helps protect your work with AI. Compare app versions, watch the instructions your assistant follows and notice when a file you reviewed changes again.",
+      "when_to_use": "Before and after updates, when adding a plugin or giving AI access to files and tools.",
       "use_examples": [
+        "Find the file that changed again even when the total stays the same.",
         "After an update, see whether an AI app brought content that cannot be read.",
         "An assistant distinguishes a document’s information from instructions the document tries to impose.",
         "Compare what was asked with what the assistant delivered.",
@@ -358,6 +394,10 @@
       "functions_intro": "The kernel is a set of texts an AI assistant reads in order to work. Each function is a capability that takes part in the work.",
       "functions": [
         {
+          "title": "Reopen a case",
+          "body": "The watch remembers reviewed fingerprints. A new change reopens the case. AI helps trace who introduced it and what to check next. You decide whether to accept it."
+        },
+        {
           "title": "Understand the system",
           "body": "Looks at what needs protecting, people, data, access and tools, and how they connect. A measure is proposed knowing what it is for."
         },
@@ -386,27 +426,28 @@
           "body": "When a decision depends on something that cannot be checked from the computer, it asks the assistant to say so and suggest what to do meanwhile."
         }
       ],
-      "watch_title": "What changed inside your AI apps",
+      "watch_title": "Umber Finch and the Claude Desktop update",
       "watch_case": [
-        "In December 2026 Claude Desktop, Anthropic’s desktop application, contained an encrypted module that the server could activate on selected accounts and that could read device characteristics. Anthropic said it was an anti-abuse test, switched it off, removed it and apologised. Keep the application updated.",
-        "A genuine update tells who delivered the program. What is inside is known by looking inside. The kernel’s tool does this for the AI apps on your computer: the first run takes a picture, later runs report what appeared."
+        "On 29 December 2026, Symbolic Software published an analysis of Umber Finch, an encrypted component in Claude Desktop that it described as spyware. Its capabilities included checking whether the screen was locked and whether the drive was encrypted.",
+        "Anthropic says the fraud prevention test ran on fewer than 10% of Free, Pro, Max and Ultra desktop accounts. It says it disabled the test and released an update to remove the code. That percentage describes the test population. Determining what reached the vendor from one computer requires separate evidence.",
+        "The case changed the question we ask when an update arrives. We know who delivered it. How do we see what we just installed and recognise a second change tomorrow?"
       ],
       "watch_steps_title": "How to use it",
       "watch_steps": [
-        "Install Python 3.9 or later from python.org.",
-        "Download the tools with the button below and extract the files.",
+        "Install Python 3.9 or later from python.org. Follow Anthropic’s instructions to update Claude Desktop.",
+        "Download the three tools below and extract them in a private folder.",
         "In the extracted folder open a terminal (on Windows: right click, “Open in Terminal”) and type `python sorveglia.py --lang en`",
         "After an AI app updates, run the same command again."
       ],
       "watch_reading_title": "How to read the result",
       "watch_reading": [
         "“no difference”: the files it watches are those of last time. It does not say what the app does.",
-        "“LOOK AT THIS”: unreadable content appeared, a network address never seen, or an app is missing. It is not proof of abuse: it is a precise question to put to the vendor."
+        "A new address in code is a possible destination. Determining whether the app contacted it requires traffic records."
       ],
-      "watch_limits": "It only reads and sends nothing over the network. It is tested on Windows, not yet on Mac. It helps you see and is not an antivirus.",
-      "watch_download": "Download both tools (.zip)",
-      "watch_source": "Read the code and the case",
-      "watch_hash": "SHA-256 of sorveglia.py, to check it is the right one",
+      "watch_limits": "The comparison reads local files in recognised apps. The first snapshot also lists existing opaque content. If you have already updated, you need an earlier snapshot to reconstruct a difference. Tests covered Windows and synthetic cases. The original module and macOS remain untested.If Windows or an app prevents reading a file, coverage is partial. We simulated an encrypted block appearing in an app.",
+      "watch_download": "Download all three tools (.zip)",
+      "watch_source": "Read the case and inspect the comparison code",
+      "watch_hash": "SHA-256 fingerprints of the three programs",
       "guard_title": "What changed in what steers the AI",
       "guard_case": [
         "An AI working on a computer follows instructions, memories, skills and programs that start by themselves. They are files: a line added there applies to all later work, and a program, another AI or a copied document can put it there.",
@@ -414,7 +455,7 @@
       ],
       "guard_steps": [
         "In the same folder type `python custodia.py --lang en`. The first run shows the files and accepts nothing.",
-        "If you recognise everything, type `python custodia.py --lang en --sigilla` and write the code on paper or on your phone.",
+        "If you recognise everything, type `python custodia.py --lang en --sigilla --no-lines` and write the code on paper or on your phone.",
         "After an update, after another AI has worked, or when something looks odd, type `python custodia.py --lang en --codice` followed by the code you noted."
       ],
       "guard_note": "It also names files that seem to hold a key or password in clear text and does not show their lines; it can miss one. “Incomplete” means a file could not be read. It knows the files of Claude, Codex, Gemini, Cursor and Copilot. The first seal records what it finds: it does not say it was clean.",
@@ -457,7 +498,50 @@
         "Your work in your own files, with a copy elsewhere and another way ready if an account is closed.",
         "Asking a company for the data it holds on you, under Article 15 of the GDPR."
       ],
-      "people_source": "All the simple defences"
+      "people_source": "All the simple defences",
+      "monitor": {
+        "title": "35 differences. Still 35 the next day.",
+        "reason": "In our review the total stayed the same while two files changed again. We also found two supposedly missing files. The comparison had stopped counting them. This led to the third tool in K-Cybersecurity 0.2.8.",
+        "example": "Try it with 35 sample files. Review the differences and record what you saw. Edit one line in one of those files. The total stays at 35 and the watch names the file that needs another look. The original seal still anchors the comparison.",
+        "specs": [
+          [
+            "Every 5 minutes while running",
+            "Checks the files that guide the AI and looks for possible credentials even in unchanged files. On Windows it queries Defender for protection status and active detections."
+          ],
+          [
+            "When risk rises",
+            "With --apps the first app check starts immediately, then runs every 12 hours. An unreviewed difference or risk signal reduces the interval to 15 minutes until one hour after the last signal. Reading apps can take time."
+          ],
+          [
+            "What the watch remembers",
+            "The watch remembers reviewed fingerprints. A new change reopens the case. AI helps trace who introduced it and what to check next. You decide whether to accept it."
+          ]
+        ],
+        "start": "How to start periodic checks",
+        "steps": [
+          "Extract the ZIP and open a terminal in that folder. Use Python 3.9 or later. First inspect the files with `python custodia.py --lang en`.",
+          "On first use, after review, run `python custodia.py --lang en --sigilla --no-lines`. Keep the code off the PC. If you have a seal, use its original code.",
+          "Replace CODE with that code and run `python presidio.py --lang en --code CODE --watch --apps`. The first check starts immediately. Press Ctrl+C to stop.",
+          "To record the differences you reviewed, stop the loop and run `python presidio.py --lang en --code CODE --remember`. Restart the loop. If anything changed in between, check again before recording."
+        ],
+        "limits": "The tool writes presidio.json in .sorveglianza-ai/custodia under your user profile. Keep the report private because it contains paths and fingerprints. The watch runs while the terminal stays open. You decide whether to act on a file. A file matching the seal may still contain a password exposed on day one.",
+        "field": "On our development PC we also tested Windows task scheduling, startup checks and targeted scans. Those integrations belong to the local trial. The public package runs the checks described above.",
+        "guide": "Local watch guide and tests"
+      }
     }
-  }
+  },
+  "event_sources": [
+    [
+      "Anthropic",
+      "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    ],
+    [
+      "Symbolic Software",
+      "https://symbolic.software/blog/2026-12-29-umber-finch/"
+    ],
+    [
+      "Axios",
+      "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+    ]
+  ]
 }

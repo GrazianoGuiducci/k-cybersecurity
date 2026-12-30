@@ -16,6 +16,16 @@ its existing defensive capabilities and potentially counterattack. The horizon
 also includes stopping an attacker and helping bring them to justice. This
 vision guides the development of new capabilities and means.
 
+## Which of the 35 files changed again?
+
+Two reviews gave us the same total. Two files had changed again. That observation
+led to [presidio.py](docs/PRESIDIO.md#english). It compares fingerprints with
+reviewed differences, flags possible credentials in unchanged files and reads
+Defender status on Windows. You can leave it running in a terminal. With app
+checks enabled, it reviews apps more frequently after a risk signal.
+[Umber Finch](examples/app-che-si-aggiornano.md) illustrates why the first
+snapshot matters before the next update.
+
 ## What changed inside your AI apps
 
 An update can bring into a program things its user does not see. The included tool
@@ -64,7 +74,7 @@ carries reusable knowledge and can learn from suitable contributions.
 - [Companies and consulting](docs/COMPANIES.md) connects adoption to real work.
 - [Sources](sources/SOURCE_MAP.md) makes external resources reachable.
 
-Version **0.2.5** develops the initial LLM-first core, expressed in readable Markdown
+Version **0.2.8** develops the initial LLM-first core, expressed in readable Markdown
 and a small discovery manifest. Its detailed operating documents are currently in Italian.
 [Italian entry](README.md) · [Current direction](CURRENT.md)
 

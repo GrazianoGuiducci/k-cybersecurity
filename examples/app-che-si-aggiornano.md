@@ -1,6 +1,16 @@
+**Aggiornamento / Update · 0.2.8** — [Presidio locale · Local watch](../docs/PRESIDIO.md).
+[Anthropic](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · [Symbolic Software](https://symbolic.software/blog/2026-12-29-umber-finch/) · [Axios](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool).
+
 # App che si aggiornano, lavoro che cambia / Apps that update, work that changes
 
 ## Italiano
+
+### La prima cosa da fare
+
+Aggiorna Claude Desktop attraverso il canale ufficiale. Una versione vecchia
+conservata al solo scopo di indagare va tenuta separata dal lavoro quotidiano.
+Chiedi al fornitore quali dati ha ricevuto per il tuo account se questo cambia
+le tue decisioni. Per le prossime versioni, conserva un confronto prima dell’aggiornamento.
 
 ### Il caso
 

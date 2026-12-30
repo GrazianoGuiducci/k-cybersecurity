@@ -1,3 +1,12 @@
+# 0.2.8 — 30 December 2026
+
+A third local tool, [presidio.py](docs/PRESIDIO.md), checks a user-held seal,
+tracks repeat changes without resealing, flags possible credentials in unchanged
+files, reads Windows Defender status and adapts the app inventory interval during
+an optional foreground watch. The Umber Finch case links supplier statements and
+independent analysis. Windows trial with synthetic files, no claim of detecting
+the original module. No change to license or manifesto.
+
 # 0.2.7 — 29 December 2026
 
 Add a custody tool for the files that steer an AI, with a seal code kept outside
